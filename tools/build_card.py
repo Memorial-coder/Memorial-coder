@@ -10,7 +10,10 @@ from __future__ import annotations
 
 import html
 import json
+import random
 from pathlib import Path
+
+from PIL import Image
 
 ROOT = Path(__file__).resolve().parent.parent
 PROFILE_SRC = ROOT / "profile.json"
@@ -49,6 +52,88 @@ THEMES = {
         "add": "#1a7f37", "delete": "#cf222e", "border": "#d0d7de",
     },
 }
+
+# --- Matrix whale -----------------------------------------------------------
+# profile.json sets "art": "whale-matrix" to replace the portrait with the
+# DeepSeek whale rendered as flickering random characters. All frames are
+# precomputed here (SMIL cannot randomise), then cycled with discrete
+# visibility switches on one master clock.
+MATRIX_COLS = 72
+MATRIX_POOL = "@#$%&*+=<>/\\|01?^~:-."
+MATRIX_PERIOD = 3.6          # s per loop
+MATRIX_NOISE_END = 0.9       # full-rect static noise before the shape forms
+MATRIX_FLICKER = 0.09        # s per random frame
+MATRIX_FRAMES = 20
+WHALE_BLUE = {"dark": "#6E97FF", "light": "#4D6BFE"}
+
+
+def whale_grid(cols: int) -> list[list[bool]]:
+    """Boolean cell grid of the whale silhouette at the art resolution."""
+    with Image.open(ROOT / "assets" / "whale-render.png") as img:
+        rgb = img.convert("RGB")
+    width, height = rgb.size
+    pixels = rgb.load()
+    mask = Image.new("L", (width, height), 0)
+    mp = mask.load()
+    for y in range(height):
+        for x in range(width):
+            r, g, b = pixels[x, y]
+            if b > 140 and b > r + 30 and g >= r:
+                mp[x, y] = 255
+    mask = mask.crop(mask.getbbox())
+    rows = round(cols * mask.height / mask.width * 0.52)
+    small = mask.resize((cols, rows), Image.Resampling.LANCZOS)
+    sp = small.load()
+    return [[sp[x, y] >= 110 for x in range(cols)] for y in range(rows)]
+
+
+def visibility_anim(windows: list[tuple[float, float]], period: float) -> tuple[str, str]:
+    """Initial visibility + a discrete SMIL switch for the given windows."""
+    initial = "visible" if windows[0][0] == 0.0 else "hidden"
+    values = [initial]
+    times = [0.0]
+    for start, end in windows:
+        if start > 0:
+            values.append("visible")
+            times.append(start)
+        if end < period:
+            values.append("hidden")
+            times.append(end)
+    key_times = ";".join(f"{t / period:.5f}" for t in times)
+    anim = (f'<animate attributeName="visibility" values="{";".join(values)}" '
+            f'keyTimes="{key_times}" dur="{period:g}s" calcMode="discrete" '
+            f'repeatCount="indefinite"/>')
+    return initial, anim
+
+
+def matrix_text(lines: list[str], fill: str, font: float, y0: float, line_h: float,
+                windows: list[tuple[float, float]]) -> str:
+    tspans = "\n".join(
+        f'<tspan x="{MARGIN}" y="{y0 + i * line_h:.2f}">{esc(line)}</tspan>'
+        for i, line in enumerate(lines)
+    )
+    initial, anim = visibility_anim(windows, MATRIX_PERIOD)
+    return (f'<text fill="{fill}" font-size="{font:.2f}px" class="ascii" '
+            f'visibility="{initial}">{anim}\n{tspans}\n</text>')
+
+
+def build_matrix_art(theme_name: str, grid: list[list[bool]], font: float,
+                     y0: float, line_h: float) -> str:
+    cols, rows = len(grid[0]), len(grid)
+    rng = random.Random(20261217)
+    noise = ["".join(rng.choice(MATRIX_POOL) if rng.random() < 0.55 else " "
+                    for _ in range(cols)) for _ in range(rows)]
+    parts = [matrix_text(noise, THEMES[theme_name]["dots"], font, y0, line_h,
+                         [(0.0, MATRIX_NOISE_END)])]
+    for index in range(MATRIX_FRAMES):
+        frame_rng = random.Random(20261217 * 31 + index)
+        start = MATRIX_NOISE_END + index * MATRIX_FLICKER
+        end = MATRIX_PERIOD if index == MATRIX_FRAMES - 1 else start + MATRIX_FLICKER
+        lines = ["".join(frame_rng.choice(MATRIX_POOL) if cell else " " for cell in row)
+                 for row in grid]
+        parts.append(matrix_text(lines, WHALE_BLUE[theme_name], font, y0, line_h,
+                                 [(start, end)]))
+    return "\n".join(parts)
 
 
 def esc(text: object) -> str:
@@ -262,13 +347,19 @@ def build_panel(profile: dict, x: float, y0: float) -> tuple[list[str], int]:
 
 def build(theme_name: str, profile: dict) -> str:
     theme = THEMES[theme_name]
-    art = load_art(theme["art_src"])
-    art_font, art_line = art_metrics(max(len(line) for line in art))
+    matrix_mode = profile.get("art") == "whale-matrix"
+    if matrix_mode:
+        grid = whale_grid(MATRIX_COLS)
+        art_rows, art_cols = len(grid), MATRIX_COLS
+    else:
+        art = load_art(theme["art_src"])
+        art_rows, art_cols = len(art), max(len(line) for line in art)
+    art_font, art_line = art_metrics(art_cols)
     panel_x = MARGIN + ART_COL_WIDTH + GUTTER
 
     _, panel_rows = build_panel(profile, panel_x, 0)
     panel_span = (panel_rows - 1) * PANEL_LINE
-    art_span = (len(art) - 1) * art_line
+    art_span = (art_rows - 1) * art_line
     half = max(panel_span / 2 + LINE_PAD * PANEL_FONT,
                art_span / 2 + LINE_PAD * art_font)
     axis = MARGIN + half
@@ -278,7 +369,10 @@ def build(theme_name: str, profile: dict) -> str:
     width = CANVAS_W
     height = round(2 * axis)
 
-    art_svg = build_art(theme, art, art_font, art_y0, art_line)
+    if matrix_mode:
+        art_svg = build_matrix_art(theme_name, grid, art_font, art_y0, art_line)
+    else:
+        art_svg = build_art(theme, art, art_font, art_y0, art_line)
 
     return f"""<?xml version='1.0' encoding='UTF-8'?>
 <svg xmlns="http://www.w3.org/2000/svg" width="{width}px" height="{height}px"
