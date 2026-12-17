@@ -232,7 +232,7 @@ def fetch_calendar() -> dict:
                 "level": LEVELS[day["contributionLevel"]],
             }
         weeks.append(slots)
-    return {"total": cal["total"], "weeks": weeks}
+    return {"total": cal["totalContributions"], "weeks": weeks}
 
 
 def main() -> None:
