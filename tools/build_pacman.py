@@ -27,6 +27,7 @@ Usage:
 
 from __future__ import annotations
 
+import argparse
 import datetime as dt
 import json
 import re
@@ -200,6 +201,75 @@ CLAWD_PX = (1.5, 1.5)
 # for graphics, so the light theme takes the darker terracotta at 4.2:1.
 CLAUDE_CORAL = {"dark": "#D97757", "light": "#C15F3C"}
 
+# --- DeepSeek whale ---------------------------------------------------------
+# Pixelated from the official DeepSeek mark (Simple Icons, CC0), 30 columns.
+# The whale keeps the same animation rig as the Claudes: tail swish on the
+# stride clock, one blinker, one spouter, one hopper.
+WHALE_BODY = """
+..............##....#.........
+.......#########....##........
+....###########.....###......#
+...#############....####.#####
+..###############...##########
+.#################...########.
+.##################...######..
+####################..####....
+##.....##################.....
+##.......#######..#######.....
+##........#######..######.....
+###........######...#####.....
+###.........######..####......
+###..........###########......
+.###..........#########.......
+.####.........#########.......
+..###.....##...#######........
+..#####...###...#####.........
+...#####..####...######.......
+.....###################......
+......############............
+........########..............
+"""
+WHALE_PX = (1.05, 1.05)
+WHALE_BLUE = {"dark": "#6E97FF", "light": "#4D6BFE"}
+WHALE_EYE = (9, 16)          # (row, col) left blank in the body for the eye
+WHALE_PAD_TOP = 3            # headroom for the water spout
+
+
+def whale_layers() -> dict[str, str]:
+    """Split the whale into body / two tail frames / spout / eyelid paths."""
+    grid = [list(row) for row in bitmap(WHALE_BODY)]
+    tail_a = [["." for _ in row] for row in grid]
+    for y, row in enumerate(grid):
+        for x, ch in enumerate(row):
+            if ch == "#" and y <= 7 and x >= 19:   # the raised tail fluke
+                tail_a[y][x] = "#"
+                grid[y][x] = "."
+    tail_b = [["." for _ in row] for row in tail_a]
+    for y in range(len(tail_a) - 1):               # one-pixel swish downward
+        for x, ch in enumerate(tail_a[y]):
+            if ch == "#":
+                tail_b[y + 1][x] = "#"
+
+    def pad(rows: list[list[str]]) -> list[str]:
+        blank = ["." * len(rows[0])] * WHALE_PAD_TOP
+        return ["".join(r) for r in blank + rows]
+
+    spout = [["." for _ in grid[0]] for _ in range(WHALE_PAD_TOP)]
+    spout[0][12] = spout[0][13] = "#"
+    spout[1][11] = spout[1][14] = "#"
+    spout[2][11] = spout[2][14] = "#"
+    lids = [["." for _ in row] for row in grid]
+    lids[WHALE_EYE[0]][WHALE_EYE[1]] = "#"
+
+    paths = {
+        "body": pad(grid),
+        "tail_a": pad(tail_a),
+        "tail_b": pad(tail_b),
+        "lids": pad(lids),
+        "spout": ["".join(r) for r in spout] + ["." * len(grid[0])] * len(grid),
+    }
+    return {name: sprite_path(rows, *WHALE_PX) for name, rows in paths.items()}
+
 
 def bitmap(art: str) -> list[str]:
     return [r for r in art.strip("\n").split("\n") if r]
@@ -343,7 +413,7 @@ def month_labels(weeks: list[list]) -> list[tuple[int, str]]:
 
 
 # --- Render -----------------------------------------------------------------
-def build(theme: str, cal: dict) -> str:
+def build(theme: str, cal: dict, character: str = "whale") -> str:
     c = THEMES[theme]
     weeks = cal["weeks"]
     ramp = [mix(c["bg"], c["fg"], t) for t in LEVEL_MIX]
@@ -382,11 +452,16 @@ def build(theme: str, cal: dict) -> str:
                 f'{anim_discrete(tl, "visibility", ["visible", "hidden"], [0.0, t])}</use>'
             )
 
-    # The Claudes, then Pac-Man on top.
-    layer = {name: sprite_path(bitmap(art), *CLAWD_PX) for name, art in (
-        ("body", CLAWD_BODY), ("arms_down", CLAWD_ARMS_DOWN), ("arms_up", CLAWD_ARMS_UP),
-        ("legs_a", CLAWD_LEGS_A), ("legs_b", CLAWD_LEGS_B), ("lids", CLAWD_LIDS),
-    )}
+    # The chasers (DeepSeek whales by default, Claudes optional), then Pac-Man.
+    if character == "whale":
+        layer = whale_layers()
+        chaser_color = WHALE_BLUE[theme]
+    else:
+        layer = {name: sprite_path(bitmap(art), *CLAWD_PX) for name, art in (
+            ("body", CLAWD_BODY), ("arms_down", CLAWD_ARMS_DOWN), ("arms_up", CLAWD_ARMS_UP),
+            ("legs_a", CLAWD_LEGS_A), ("legs_b", CLAWD_LEGS_B), ("lids", CLAWD_LIDS),
+        )}
+        chaser_color = CLAUDE_CORAL[theme]
 
     def flip(a: str, b: str, dur: float) -> str:
         """Two layers taking turns: a shows first, then b, on a dur-second cycle."""
@@ -395,9 +470,16 @@ def build(theme: str, cal: dict) -> str:
 
     for lag, trait, stride in CAST:
         keys, _ = tl.motion(lag)
-        parts = [f'<path d="{layer["body"]}"/>', flip("legs_a", "legs_b", stride)]
-        parts.append(flip("arms_down", "arms_up", WAVE) if trait == "wave"
-                     else f'<path d="{layer["arms_down"]}"/>')
+        if character == "whale":
+            parts = [f'<path d="{layer["body"]}"/>', flip("tail_a", "tail_b", stride)]
+            if trait == "wave":
+                # The spout is a slow occasional puff, not a fast arm wave.
+                parts.append(f'<path d="{layer["spout"]}" opacity="0">'
+                             f'{loop("opacity", ["0", "1"], 1.8)}</path>')
+        else:
+            parts = [f'<path d="{layer["body"]}"/>', flip("legs_a", "legs_b", stride)]
+            parts.append(flip("arms_down", "arms_up", WAVE) if trait == "wave"
+                         else f'<path d="{layer["arms_down"]}"/>')
         if trait == "blink":
             parts.append(
                 f'<path d="{layer["lids"]}" opacity="0"><animate attributeName="opacity" '
@@ -410,7 +492,7 @@ def build(theme: str, cal: dict) -> str:
             body = (f'<g><animateTransform attributeName="transform" type="translate" '
                     f'values="0,0;0,{-CLAWD_PX[1]:g}" keyTimes="0;0.5" dur="{stride}s" '
                     f'calcMode="discrete" repeatCount="indefinite"/>{body}</g>')
-        sprites.append(f'<g>{anim_translate(tl, keys)}<g fill="{CLAUDE_CORAL[theme]}">{body}</g></g>')
+        sprites.append(f'<g>{anim_translate(tl, keys)}<g fill="{chaser_color}">{body}</g></g>')
 
     keys, heads = tl.motion(0)
     rot = (f'<animateTransform attributeName="transform" type="rotate" '
@@ -530,13 +612,20 @@ def validate_smil(svg: str) -> int:
 
 
 def main() -> None:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--character", choices=("whale", "claude"), default="whale")
+    parser.add_argument("--suffix", default="",
+                        help="Append to output names, e.g. _claude for comparison renders")
+    args = parser.parse_args()
+
     cal = load_calendar()
     days = sum(1 for w in cal["weeks"] for d in w if d)
-    print(f"calendar : {len(cal['weeks'])} weeks, {days} days, {cal['total']} contributions")
+    print(f"calendar : {len(cal['weeks'])} weeks, {days} days, {cal['total']} contributions"
+          f" | character: {args.character}")
     for name in THEMES:
-        svg = build(name, cal)
+        svg = build(name, cal, character=args.character)
         checked = validate_smil(svg)
-        out = ROOT / f"pacman_{name}.svg"
+        out = ROOT / f"pacman{args.suffix}_{name}.svg"
         out.write_text(svg, encoding="utf-8")
         print(f"wrote {out.name} ({out.stat().st_size:,} bytes, {checked} animations validated)")
 

@@ -47,6 +47,16 @@ python tools/build_links.py      # 生成三个链接按钮
 
 吃豆人图和链接按钮依赖 `cache/calendar.json`（贡献日历）和 `cache/stats.json`（统计）。本地没有这两份缓存时，可以先从 GitHub 仓库里拉下来，或者跑一次 `GITHUB_TOKEN=... python tools/fetch_stats.py`。
 
+追赶 Pac-Man 的角色默认是 DeepSeek 蓝色鲸鱼（30 列像素位图，源文件 `assets/whale-src.svg` 来自 Simple Icons 的 DeepSeek 官方标志）。想换回 Claude 珊瑚色小人：
+
+```bash
+python tools/build_pacman.py --character claude
+```
+
+本地对比两版：`python tools/build_pacman.py --character claude --suffix _claude` 会生成 `pacman_claude_*.svg`（已 gitignore），浏览器打开 `compare.html` 即可 A/B 对比。
+
+头像字符画是「清晰帧 2.6 秒 + 三档乱码闪烁约 0.5 秒」的循环动画；乱码帧由 `tools/image_to_ascii.py` 一并生成，比例在 `GLITCH_RATIOS`，节奏在 `tools/build_card.py` 的 `ART_WINDOWS`。
+
 字符画效果可调：`python tools/image_to_ascii.py --columns 96 --gamma 1.3`。
 `--columns` 控制精度（24-160），`--gamma` 大于 1 时中间调更暗、背景更干净。
 
