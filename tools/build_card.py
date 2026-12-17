@@ -1,0 +1,258 @@
+"""Build dark_mode.svg and light_mode.svg from local profile data.
+
+Requires Python 3.10+ only. Generate the ASCII files first with:
+    python tools/image_to_ascii.py
+Then run:
+    python tools/build_card.py
+"""
+
+from __future__ import annotations
+
+import html
+import json
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+PROFILE_SRC = ROOT / "profile.json"
+STATS_SRC = ROOT / "cache" / "stats.json"
+
+# Consolas normally advances 0.55em. size-adjust:109% below makes its advance
+# match the generic 0.60em monospace fallback to avoid cross-platform drift.
+ADVANCE = 0.5995
+ART_COL_WIDTH = 414.0
+ART_CELL_ASPECT = 0.52
+PANEL_FONT = 16.0
+PANEL_LINE = 20.0
+PANEL_COLS = 58
+MARGIN = 16
+GUTTER = 20
+LINE_MID = 0.35
+LINE_PAD = 0.65
+
+THEMES = {
+    "dark": {
+        "art_src": ROOT / "assets" / "ascii-art.txt",
+        "bg": "#0d1117", "fg": "#c9d1d9", "art": "#c9d1d9",
+        "key": "#f76e0a", "value": "#a5d6ff", "dots": "#616e7f",
+        "add": "#3fb950", "delete": "#f85149", "border": "#30363d",
+    },
+    "light": {
+        "art_src": ROOT / "assets" / "ascii-art-light.txt",
+        "bg": "#ffffff", "fg": "#24292f", "art": "#24292f",
+        "key": "#bc4c00", "value": "#0550ae", "dots": "#8c959f",
+        "add": "#1a7f37", "delete": "#cf222e", "border": "#d0d7de",
+    },
+}
+
+
+def esc(text: object) -> str:
+    return html.escape(str(text), quote=False)
+
+
+class Row:
+    """Build one fixed-width panel row with elastic dot leaders."""
+
+    def __init__(self) -> None:
+        self.segments: list[dict] = []
+
+    def text(self, value: object, cls: str | None = None) -> "Row":
+        self.segments.append({"kind": "text", "value": str(value), "class": cls})
+        return self
+
+    def key(self, value: str) -> "Row":
+        for index, part in enumerate(value.split(".")):
+            if index:
+                self.text(".")
+            self.text(part, "key")
+        return self
+
+    def value(self, value: object) -> "Row":
+        return self.text(value, "value")
+
+    def fill(self, char: str = ".") -> "Row":
+        self.segments.append({"kind": "fill", "char": char})
+        return self
+
+    def fill_widths(self, width: int) -> list[int]:
+        fixed = sum(len(s["value"]) for s in self.segments if s["kind"] == "text")
+        fills = [s for s in self.segments if s["kind"] == "fill"]
+        slack = width - fixed
+        if slack < len(fills):
+            plain = "".join(s.get("value", "~") for s in self.segments)
+            raise ValueError(f"Row needs more than {width} columns: {plain!r}")
+        base, extra = divmod(slack, len(fills))
+        return [base + (1 if i < extra else 0) for i in range(len(fills))]
+
+    def render(self, x: float, y: float, width: int) -> str:
+        fill_widths = self.fill_widths(width)
+        fill_index = 0
+        total = 0
+        output = []
+        for segment in self.segments:
+            if segment["kind"] == "fill":
+                body = segment["char"] * fill_widths[fill_index]
+                fill_index += 1
+                cls = "cc"
+            else:
+                body = segment["value"]
+                cls = segment["class"]
+            total += len(body)
+            if cls:
+                output.append(f'<tspan class="{cls}">{esc(body)}</tspan>')
+            else:
+                output.append(esc(body))
+        assert total == width, f"Expected {width} columns, rendered {total}"
+        return f'<tspan x="{x:g}" y="{y:g}">{"".join(output)}</tspan>'
+
+
+def info_row(key: str, value: object) -> Row:
+    return (
+        Row().text(". ", "cc").key(key).text(":").text(" ", "cc")
+        .fill().text(" ", "cc").value(value)
+    )
+
+
+def rule_row(label: str, bold: bool = False) -> Row:
+    row = Row().text(label, "title" if bold else None)
+    return row.text(" -").fill("—").text("-")
+
+
+def load_art(path: Path) -> list[str]:
+    if not path.exists():
+        raise SystemExit(f"Missing {path}. Run tools/image_to_ascii.py first.")
+    lines = path.read_text(encoding="utf-8").splitlines()
+    if not lines:
+        raise SystemExit(f"No ASCII art in {path}")
+    filled = [i for i, line in enumerate(lines) if line.strip()]
+    if not filled:
+        raise SystemExit(f"No ASCII art in {path}")
+    lines = lines[filled[0]:filled[-1] + 1]
+    width = max(len(line) for line in lines)
+    return [line.ljust(width) for line in lines]
+
+
+def load_stats() -> dict[str, str]:
+    fields = ("repos", "contrib", "stars", "commits", "followers", "loc", "added", "deleted")
+    blank = {key: "--" for key in fields}
+    if not STATS_SRC.exists():
+        return blank
+    raw = json.loads(STATS_SRC.read_text(encoding="utf-8"))
+    return {
+        key: f"{raw[key]:,}" if isinstance(raw.get(key), int) else blank[key]
+        for key in fields
+    }
+
+
+def art_metrics(columns: int) -> tuple[float, float]:
+    font_size = ART_COL_WIDTH / (columns * ADVANCE)
+    return font_size, font_size * ADVANCE / ART_CELL_ASPECT
+
+
+def build_panel(profile: dict, x: float, y0: float) -> tuple[list[str], int]:
+    stats = load_stats()
+    rows: list[Row | None] = [rule_row(profile["title"], bold=True)]
+    for item in profile["info"]:
+        rows.append(None if item is None else info_row(item[0], item[1]))
+    rows.extend([None, rule_row("- Contact")])
+    rows.extend(info_row(key, value) for key, value in profile["contact"])
+    rows.extend([None, rule_row("- GitHub Stats")])
+
+    rows.append(
+        Row().text(". ", "cc").key("Repos").text(":").text(" ", "cc").fill()
+        .text(" ", "cc").value(stats["repos"]).text(" {")
+        .text("Contributed", "key").text(": ").value(stats["contrib"])
+        .text("} | ").key("Stars").text(":").text(" ", "cc").fill()
+        .text(" ", "cc").value(stats["stars"])
+    )
+    rows.append(
+        Row().text(". ", "cc").key("Commits").text(":").text(" ", "cc").fill()
+        .text(" ", "cc").value(stats["commits"]).text(" | ")
+        .key("Followers").text(":").text(" ", "cc").fill()
+        .text(" ", "cc").value(stats["followers"])
+    )
+    rows.append(
+        Row().text(". ", "cc").key("Lines of Code").text(":").text(" ", "cc")
+        .fill().text(" ", "cc").value(stats["loc"]).text(" ( ")
+        .text(stats["added"], "addColor").text("++", "addColor").text(", ")
+        .text(stats["deleted"], "delColor").text("--", "delColor").text(" )")
+    )
+
+    output = []
+    for index, row in enumerate(rows):
+        y = y0 + index * PANEL_LINE
+        output.append(f'<tspan x="{x:g}" y="{y:g}" class="cc">.</tspan>' if row is None
+                      else row.render(x, y, PANEL_COLS))
+
+    cursor_y = y0 + (len(rows) + 1) * PANEL_LINE
+    output.append(
+        f'<tspan x="{x:g}" y="{cursor_y:g}"><tspan class="key">&gt; </tspan>'
+        '<tspan class="value">█<animate attributeName="opacity" values="1;0" '
+        'dur="1.06s" calcMode="discrete" repeatCount="indefinite"/></tspan></tspan>'
+    )
+    return output, len(rows) + 2
+
+
+def build(theme_name: str, profile: dict) -> str:
+    theme = THEMES[theme_name]
+    art = load_art(theme["art_src"])
+    art_font, art_line = art_metrics(max(len(line) for line in art))
+    panel_x = MARGIN + ART_COL_WIDTH + GUTTER
+
+    _, panel_rows = build_panel(profile, panel_x, 0)
+    panel_span = (panel_rows - 1) * PANEL_LINE
+    art_span = (len(art) - 1) * art_line
+    half = max(panel_span / 2 + LINE_PAD * PANEL_FONT,
+               art_span / 2 + LINE_PAD * art_font)
+    axis = MARGIN + half
+    panel_lines, _ = build_panel(profile, panel_x,
+                                 axis - panel_span / 2 + LINE_MID * PANEL_FONT)
+    art_y0 = axis - art_span / 2 + LINE_MID * art_font
+    width = round(panel_x + PANEL_COLS * PANEL_FONT * ADVANCE + MARGIN)
+    height = round(2 * axis)
+
+    art_tspans = "\n".join(
+        f'<tspan x="{MARGIN}" y="{art_y0 + index * art_line:.2f}">{esc(line)}</tspan>'
+        for index, line in enumerate(art)
+    )
+
+    return f"""<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="{width}px" height="{height}px"
+     viewBox="0 0 {width} {height}" role="img" aria-label="{esc(profile['title'])} profile card"
+     font-family="ConsolasFallback,Consolas,Menlo,monospace">
+<style>
+@font-face {{
+  src: local('Consolas'), local('Consolas Bold');
+  font-family: 'ConsolasFallback';
+  font-display: swap;
+  size-adjust: 109%;
+}}
+.key {{fill: {theme['key']};}}
+.value {{fill: {theme['value']};}}
+.title {{fill: {theme['key']}; font-weight: bold;}}
+.addColor {{fill: {theme['add']};}}
+.delColor {{fill: {theme['delete']};}}
+.cc {{fill: {theme['dots']};}}
+text, tspan {{white-space: pre;}}
+</style>
+<rect x="0.5" y="0.5" width="{width - 1}" height="{height - 1}" rx="15"
+      fill="{theme['bg']}" stroke="{theme['border']}"/>
+<text fill="{theme['art']}" font-size="{art_font:.2f}px" class="ascii">
+{art_tspans}
+</text>
+<text fill="{theme['fg']}" font-size="{PANEL_FONT:g}px">
+{chr(10).join(panel_lines)}
+</text>
+</svg>
+"""
+
+
+def main() -> None:
+    profile = json.loads(PROFILE_SRC.read_text(encoding="utf-8"))
+    for theme in THEMES:
+        output = ROOT / f"{theme}_mode.svg"
+        output.write_text(build(theme, profile), encoding="utf-8")
+        print(f"wrote {output.name} ({output.stat().st_size:,} bytes)")
+
+
+if __name__ == "__main__":
+    main()

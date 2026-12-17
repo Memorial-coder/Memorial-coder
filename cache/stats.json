@@ -1,0 +1,12 @@
+{
+  "repos": 10,
+  "contrib": "--",
+  "stars": 116,
+  "commits": "--",
+  "followers": 3,
+  "loc": "--",
+  "added": "--",
+  "deleted": "--",
+  "updated": "2026-12-17T04:00:00+00:00",
+  "note": "Manual snapshot from public API; tools/fetch_stats.py overwrites this via GitHub GraphQL."
+}

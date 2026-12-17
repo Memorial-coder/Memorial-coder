@@ -1,0 +1,23 @@
+{
+  "github_username": "Memorial-coder",
+  "title": "memorial@coder",
+  "info": [
+    ["OS", "Windows, Android, Linux"],
+    ["Host", "remote.ymzcc.com"],
+    ["Kernel", "Full Stack Developer"],
+    ["IDE", "VS Code"],
+    null,
+    ["Languages.Code", "TypeScript, JavaScript, Python, Go"],
+    ["Languages.Web", "React, Next.js, Node.js"],
+    ["Languages.Human", "Chinese, English"],
+    null,
+    ["Focus.Remote", "DSH Remote, FRP Tunneling"],
+    ["Focus.Game", "TaoyuanXiang Indie Game"],
+    ["Focus.Blog", "Portfolio Blog System"]
+  ],
+  "contact": [
+    ["Email", "2401809969@qq.com"],
+    ["Product", "remote.ymzcc.com"],
+    ["Game", "taoyuanxiang.ymzcc.com"]
+  ]
+}
