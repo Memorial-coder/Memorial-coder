@@ -19,7 +19,7 @@ text, tspan {white-space: pre;}
 </style>
 <rect x="0.5" y="0.5" width="1017" height="532" rx="15"
       fill="#ffffff" stroke="#d0d7de"/>
-<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="visible"><animate attributeName="visibility" values="visible;hidden" keyTimes="0.00000;0.01562" dur="7.04s" calcMode="discrete" repeatCount="indefinite"/>
+<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="visible"><animate attributeName="visibility" values="visible;hidden" keyTimes="0.00000;0.01316" dur="8.36s" calcMode="discrete" repeatCount="indefinite"/>
 <tspan x="16" y="64.57"><tspan fill="#4D6BFE"></tspan></tspan>
 <tspan x="16" y="78.79"><tspan fill="#4D6BFE"></tspan></tspan>
 <tspan x="16" y="93.00"><tspan fill="#4D6BFE"></tspan></tspan>
@@ -51,7 +51,7 @@ text, tspan {white-space: pre;}
 <tspan x="16" y="462.65"><tspan fill="#4D6BFE"></tspan></tspan>
 <tspan x="16" y="476.86"><tspan fill="#4D6BFE"></tspan></tspan>
 </text></g>
-<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.01562;0.03125" dur="7.04s" calcMode="discrete" repeatCount="indefinite"/>
+<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.01316;0.02632" dur="8.36s" calcMode="discrete" repeatCount="indefinite"/>
 <tspan x="16" y="64.57"><tspan fill="#4D6BFE"></tspan></tspan>
 <tspan x="16" y="78.79"><tspan fill="#4D6BFE"></tspan></tspan>
 <tspan x="16" y="93.00"><tspan fill="#4D6BFE"></tspan></tspan>
@@ -83,7 +83,7 @@ text, tspan {white-space: pre;}
 <tspan x="16" y="462.65"><tspan fill="#4D6BFE"></tspan></tspan>
 <tspan x="16" y="476.86"><tspan fill="#4D6BFE"></tspan></tspan>
 </text></g>
-<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.03125;0.04688" dur="7.04s" calcMode="discrete" repeatCount="indefinite"/>
+<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.02632;0.03947" dur="8.36s" calcMode="discrete" repeatCount="indefinite"/>
 <tspan x="16" y="64.57"><tspan fill="#4D6BFE"></tspan></tspan>
 <tspan x="16" y="78.79"><tspan fill="#4D6BFE"></tspan></tspan>
 <tspan x="16" y="93.00"><tspan fill="#4D6BFE"></tspan></tspan>
@@ -115,7 +115,7 @@ text, tspan {white-space: pre;}
 <tspan x="16" y="462.65"><tspan fill="#4D6BFE"></tspan></tspan>
 <tspan x="16" y="476.86"><tspan fill="#4D6BFE"></tspan></tspan>
 </text></g>
-<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.04688;0.06250" dur="7.04s" calcMode="discrete" repeatCount="indefinite"/>
+<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.03947;0.05263" dur="8.36s" calcMode="discrete" repeatCount="indefinite"/>
 <tspan x="16" y="64.57"><tspan fill="#4D6BFE"></tspan></tspan>
 <tspan x="16" y="78.79"><tspan fill="#4D6BFE"></tspan></tspan>
 <tspan x="16" y="93.00"><tspan fill="#4D6BFE"></tspan></tspan>
@@ -147,7 +147,7 @@ text, tspan {white-space: pre;}
 <tspan x="16" y="462.65"><tspan fill="#4D6BFE"></tspan></tspan>
 <tspan x="16" y="476.86"><tspan fill="#4D6BFE"></tspan></tspan>
 </text></g>
-<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.06250;0.07812" dur="7.04s" calcMode="discrete" repeatCount="indefinite"/>
+<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.05263;0.06579" dur="8.36s" calcMode="discrete" repeatCount="indefinite"/>
 <tspan x="16" y="64.57"><tspan fill="#4D6BFE"></tspan></tspan>
 <tspan x="16" y="78.79"><tspan fill="#4D6BFE"></tspan></tspan>
 <tspan x="16" y="93.00"><tspan fill="#4D6BFE"></tspan></tspan>
@@ -179,7 +179,7 @@ text, tspan {white-space: pre;}
 <tspan x="16" y="462.65"><tspan fill="#4D6BFE"></tspan></tspan>
 <tspan x="16" y="476.86"><tspan fill="#4D6BFE"></tspan></tspan>
 </text></g>
-<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.07812;0.09375" dur="7.04s" calcMode="discrete" repeatCount="indefinite"/>
+<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.06579;0.07895" dur="8.36s" calcMode="discrete" repeatCount="indefinite"/>
 <tspan x="16" y="64.57"><tspan fill="#4D6BFE"></tspan></tspan>
 <tspan x="16" y="78.79"><tspan fill="#4D6BFE"></tspan></tspan>
 <tspan x="16" y="93.00"><tspan fill="#4D6BFE"></tspan></tspan>
@@ -211,7 +211,7 @@ text, tspan {white-space: pre;}
 <tspan x="16" y="462.65"><tspan fill="#4D6BFE"></tspan></tspan>
 <tspan x="16" y="476.86"><tspan fill="#4D6BFE"></tspan></tspan>
 </text></g>
-<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.09375;0.10938" dur="7.04s" calcMode="discrete" repeatCount="indefinite"/>
+<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.07895;0.09211" dur="8.36s" calcMode="discrete" repeatCount="indefinite"/>
 <tspan x="16" y="64.57"><tspan fill="#4D6BFE"></tspan></tspan>
 <tspan x="16" y="78.79"><tspan fill="#4D6BFE"></tspan></tspan>
 <tspan x="16" y="93.00"><tspan fill="#4D6BFE"></tspan></tspan>
@@ -243,7 +243,7 @@ text, tspan {white-space: pre;}
 <tspan x="16" y="462.65"><tspan fill="#4D6BFE"></tspan></tspan>
 <tspan x="16" y="476.86"><tspan fill="#4D6BFE"></tspan></tspan>
 </text></g>
-<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.10938;0.12500" dur="7.04s" calcMode="discrete" repeatCount="indefinite"/>
+<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.09211;0.10526" dur="8.36s" calcMode="discrete" repeatCount="indefinite"/>
 <tspan x="16" y="64.57"><tspan fill="#4D6BFE"></tspan></tspan>
 <tspan x="16" y="78.79"><tspan fill="#4D6BFE"></tspan></tspan>
 <tspan x="16" y="93.00"><tspan fill="#4D6BFE"></tspan></tspan>
@@ -275,7 +275,7 @@ text, tspan {white-space: pre;}
 <tspan x="16" y="462.65"><tspan fill="#4D6BFE"></tspan></tspan>
 <tspan x="16" y="476.86"><tspan fill="#4D6BFE"></tspan></tspan>
 </text></g>
-<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.12500;0.14062" dur="7.04s" calcMode="discrete" repeatCount="indefinite"/>
+<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.10526;0.11842" dur="8.36s" calcMode="discrete" repeatCount="indefinite"/>
 <tspan x="16" y="64.57"><tspan fill="#4D6BFE"></tspan></tspan>
 <tspan x="16" y="78.79"><tspan fill="#4D6BFE"></tspan></tspan>
 <tspan x="16" y="93.00"><tspan fill="#4D6BFE"></tspan></tspan>
@@ -307,7 +307,7 @@ text, tspan {white-space: pre;}
 <tspan x="16" y="462.65"><tspan fill="#4D6BFE"></tspan></tspan>
 <tspan x="16" y="476.86"><tspan fill="#4D6BFE"></tspan></tspan>
 </text></g>
-<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.14062;0.15625" dur="7.04s" calcMode="discrete" repeatCount="indefinite"/>
+<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.11842;0.13158" dur="8.36s" calcMode="discrete" repeatCount="indefinite"/>
 <tspan x="16" y="64.57"><tspan fill="#4D6BFE"></tspan></tspan>
 <tspan x="16" y="78.79"><tspan fill="#4D6BFE"></tspan></tspan>
 <tspan x="16" y="93.00"><tspan fill="#4D6BFE"></tspan></tspan>
@@ -339,7 +339,7 @@ text, tspan {white-space: pre;}
 <tspan x="16" y="462.65"><tspan fill="#4D6BFE"></tspan></tspan>
 <tspan x="16" y="476.86"><tspan fill="#4D6BFE"></tspan></tspan>
 </text></g>
-<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.15625;0.17188" dur="7.04s" calcMode="discrete" repeatCount="indefinite"/>
+<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.13158;0.14474" dur="8.36s" calcMode="discrete" repeatCount="indefinite"/>
 <tspan x="16" y="64.57"><tspan fill="#4D6BFE"></tspan></tspan>
 <tspan x="16" y="78.79"><tspan fill="#4D6BFE"></tspan></tspan>
 <tspan x="16" y="93.00"><tspan fill="#4D6BFE"></tspan></tspan>
@@ -371,7 +371,7 @@ text, tspan {white-space: pre;}
 <tspan x="16" y="462.65"><tspan fill="#4D6BFE"></tspan></tspan>
 <tspan x="16" y="476.86"><tspan fill="#4D6BFE"></tspan></tspan>
 </text></g>
-<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.17188;0.18750" dur="7.04s" calcMode="discrete" repeatCount="indefinite"/>
+<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.14474;0.15789" dur="8.36s" calcMode="discrete" repeatCount="indefinite"/>
 <tspan x="16" y="64.57"><tspan fill="#4D6BFE"></tspan></tspan>
 <tspan x="16" y="78.79"><tspan fill="#4D6BFE"></tspan></tspan>
 <tspan x="16" y="93.00"><tspan fill="#4D6BFE"></tspan></tspan>
@@ -403,7 +403,7 @@ text, tspan {white-space: pre;}
 <tspan x="16" y="462.65"><tspan fill="#4D6BFE"></tspan></tspan>
 <tspan x="16" y="476.86"><tspan fill="#4D6BFE"></tspan></tspan>
 </text></g>
-<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.18750;0.20313" dur="7.04s" calcMode="discrete" repeatCount="indefinite"/>
+<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.15789;0.17105" dur="8.36s" calcMode="discrete" repeatCount="indefinite"/>
 <tspan x="16" y="64.57"><tspan fill="#4D6BFE"></tspan></tspan>
 <tspan x="16" y="78.79"><tspan fill="#4D6BFE"></tspan></tspan>
 <tspan x="16" y="93.00"><tspan fill="#4D6BFE"></tspan></tspan>
@@ -435,7 +435,7 @@ text, tspan {white-space: pre;}
 <tspan x="16" y="462.65"><tspan fill="#4D6BFE"></tspan></tspan>
 <tspan x="16" y="476.86"><tspan fill="#4D6BFE"></tspan></tspan>
 </text></g>
-<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.20312;0.21875" dur="7.04s" calcMode="discrete" repeatCount="indefinite"/>
+<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.17105;0.18421" dur="8.36s" calcMode="discrete" repeatCount="indefinite"/>
 <tspan x="16" y="64.57"><tspan fill="#4D6BFE"></tspan></tspan>
 <tspan x="16" y="78.79"><tspan fill="#4D6BFE"></tspan></tspan>
 <tspan x="16" y="93.00"><tspan fill="#4D6BFE"></tspan></tspan>
@@ -467,7 +467,7 @@ text, tspan {white-space: pre;}
 <tspan x="16" y="462.65"><tspan fill="#4D6BFE"></tspan></tspan>
 <tspan x="16" y="476.86"><tspan fill="#4D6BFE"></tspan></tspan>
 </text></g>
-<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.21875;0.23438" dur="7.04s" calcMode="discrete" repeatCount="indefinite"/>
+<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.18421;0.19737" dur="8.36s" calcMode="discrete" repeatCount="indefinite"/>
 <tspan x="16" y="64.57"><tspan fill="#4D6BFE"></tspan></tspan>
 <tspan x="16" y="78.79"><tspan fill="#4D6BFE"></tspan></tspan>
 <tspan x="16" y="93.00"><tspan fill="#4D6BFE"></tspan></tspan>
@@ -499,7 +499,7 @@ text, tspan {white-space: pre;}
 <tspan x="16" y="462.65"><tspan fill="#4D6BFE"></tspan></tspan>
 <tspan x="16" y="476.86"><tspan fill="#4D6BFE"></tspan></tspan>
 </text></g>
-<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.23438;0.25000" dur="7.04s" calcMode="discrete" repeatCount="indefinite"/>
+<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.19737;0.21053" dur="8.36s" calcMode="discrete" repeatCount="indefinite"/>
 <tspan x="16" y="64.57"><tspan fill="#4D6BFE"></tspan></tspan>
 <tspan x="16" y="78.79"><tspan fill="#4D6BFE"></tspan></tspan>
 <tspan x="16" y="93.00"><tspan fill="#4D6BFE"></tspan></tspan>
@@ -531,7 +531,103 @@ text, tspan {white-space: pre;}
 <tspan x="16" y="462.65"><tspan fill="#4D6BFE"></tspan></tspan>
 <tspan x="16" y="476.86"><tspan fill="#4D6BFE"></tspan></tspan>
 </text></g>
-<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.25000;0.26562" dur="7.04s" calcMode="discrete" repeatCount="indefinite"/>
+<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.21053;0.22368" dur="8.36s" calcMode="discrete" repeatCount="indefinite"/>
+<tspan x="16" y="64.57"><tspan fill="#8c959f"> @   00* :|  &gt;  . ^&lt; @$   =  *$/        %$&lt; \    &amp;$    :</tspan></tspan>
+<tspan x="16" y="78.79"><tspan fill="#8c959f">|          :  &amp;+ # *:= =   1 =  ? /    ~  0\     &lt;.  1</tspan></tspan>
+<tspan x="16" y="93.00"><tspan fill="#8c959f">     &lt; = %=  @ &gt; &amp; % \ \  0 0++\  .  .  / :.   --&amp;: #:</tspan></tspan>
+<tspan x="16" y="107.22"><tspan fill="#8c959f">  \   #1\   @??*.       %&lt; * .  @?   =  &amp; ~+ &gt;  1 ~ :**</tspan></tspan>
+<tspan x="16" y="121.44"><tspan fill="#8c959f">-%.\/  %&lt; &lt;.    *&amp;?  ~% 1$  &amp; \|:   &amp;/ * % +  |$   ~:0</tspan></tspan>
+<tspan x="16" y="135.65"><tspan fill="#8c959f">  $  %@ &lt;  */.  &amp;           #            ~  +$  1 |% &gt;/</tspan></tspan>
+<tspan x="16" y="149.87"><tspan fill="#8c959f">  + * :  * -*        #-\= ^    &gt; :   \^  +@*  &gt; ?  .  1&amp;</tspan></tspan>
+<tspan x="16" y="164.09"><tspan fill="#8c959f"> +1 | ^:1 $%  + % \0    &gt;/ \ *1  &amp;@ :=| &amp;0 &amp;  *.$ &lt; +# *</tspan></tspan>
+<tspan x="16" y="178.31"><tspan fill="#8c959f">%/1 $?=  +1 &lt;+\ &amp;* : /-&gt;   *  \^  0?  % %@  \  $ &lt; /%~</tspan></tspan>
+<tspan x="16" y="192.52"><tspan fill="#8c959f">~ &amp;*1   &amp; -- &lt;| +#?  -~#&lt;  ???0 /-%        ? * \    &lt;~ |</tspan></tspan>
+<tspan x="16" y="206.74"><tspan fill="#8c959f">&lt;@% + +~  @- ?    * |:? ~ *:  . -             .0   ^   1</tspan></tspan>
+<tspan x="16" y="220.96"><tspan fill="#8c959f">1 | |^ 1 =  :?\ *^ =  *- :     *@     \ ==/@=1 - *</tspan></tspan>
+<tspan x="16" y="235.17"><tspan fill="#8c959f">  \  &gt;#     \&lt;  |  # @ ~| ~ $ ? ++\     &amp;  +.-11#. #  \</tspan></tspan>
+<tspan x="16" y="249.39"><tspan fill="#8c959f">&gt;      =   =   #~:   0   0 ~   + ?$&lt; |%   ?   #^  .#?+ *</tspan></tspan>
+<tspan x="16" y="263.61"><tspan fill="#8c959f">   / $     :  @ /    0   . +1     &lt;$      &lt;  # =   .   ?</tspan></tspan>
+<tspan x="16" y="277.82"><tspan fill="#8c959f">   = 0  $ =  ^     1./    &amp;$.:   :^.  \   &gt;= &amp;:  ^\   |$</tspan></tspan>
+<tspan x="16" y="292.04"><tspan fill="#8c959f"> *  ~  &lt; $&gt;1 =:1~ ?- -^@~.1\^   0.     \%=- &lt;1 |~?1 /  /</tspan></tspan>
+<tspan x="16" y="306.26"><tspan fill="#8c959f">0 \/  =+ $#% %|  &gt;~+  ~^ 0  ~ 0?          + \# |   ~  *@</tspan></tspan>
+<tspan x="16" y="320.48"><tspan fill="#8c959f">. ^    0&amp;@ \ = /  @  %==  %  ^  1    $# - .%^  @#   1.=</tspan></tspan>
+<tspan x="16" y="334.69"><tspan fill="#8c959f">  .           $|. ^    /\   #   \:&lt; : ~   %. # #     *:</tspan></tspan>
+<tspan x="16" y="348.91"><tspan fill="#8c959f">  ~   @ \^    -  &lt;#  .&amp; : 0=- |  @   /  ^   1     @$</tspan></tspan>
+<tspan x="16" y="363.13"><tspan fill="#8c959f"> |&gt;&lt;  +  @ %\  | &gt;.-&amp;. |  &lt;  &amp;:|~  ^  +   &amp;&lt;^+$ + *</tspan></tspan>
+<tspan x="16" y="377.34"><tspan fill="#8c959f">    |   %   &amp; +  =.      $ /# | &gt; &amp;=  /     -::?   ^   =</tspan></tspan>
+<tspan x="16" y="391.56"><tspan fill="#8c959f">: ~.       ^ //*&lt;       @ / $*  &lt;$   |    *@:  \@% +</tspan></tspan>
+<tspan x="16" y="405.78"><tspan fill="#8c959f">*:       ^&gt;|   .&amp;^^   *$ :@ % %+ | &gt;?:$|     ? &gt;| * ?&amp;&amp;\</tspan></tspan>
+<tspan x="16" y="419.99"><tspan fill="#8c959f">%    %&gt; *   |  +&lt;@ =&amp;     0   /$ # @ ~  $%:/ .    &lt;\0.~</tspan></tspan>
+<tspan x="16" y="434.21"><tspan fill="#8c959f"> &gt; &lt;| #:&gt;  | +   |+ : %1    ~  : ~ &gt;:  *  +=@- /.$  &amp; &lt;@</tspan></tspan>
+<tspan x="16" y="448.43"><tspan fill="#8c959f">    @ ^ :  \ &lt;  0  -      #  +  $ 0%  =0%01 #   $/ * ?</tspan></tspan>
+<tspan x="16" y="462.65"><tspan fill="#8c959f"> ~ :-.  @1: 0   &gt; &gt;  ?^ = ^  .0? =  =. @  1   -* 1^ +</tspan></tspan>
+<tspan x="16" y="476.86"><tspan fill="#8c959f"> ^ |@/    :1~0%|:  &gt; : /  .    0 ~^./      ? /%.*&amp;  ~</tspan></tspan>
+</text></g>
+<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.22368;0.23684" dur="8.36s" calcMode="discrete" repeatCount="indefinite"/>
+<tspan x="16" y="64.57"><tspan fill="#8c959f"> $ + *^  &amp;~| - $&amp;*  &gt; .:&amp;$&amp;$ :^^&amp;*^  &gt; % = =&amp;@ -1~ =  #</tspan></tspan>
+<tspan x="16" y="78.79"><tspan fill="#8c959f">-#~ &gt;1     \ =   =% 1: 0 $\/?~/?\  :     &lt;: + @ &amp;.*1+%&gt;~</tspan></tspan>
+<tspan x="16" y="93.00"><tspan fill="#8c959f">&gt;&amp;-^&lt;= &gt;.*^^&lt;-.&gt;:+&lt; \  $#$\  ~~%~&lt;&gt;~ /1&amp;   -  &lt;\ ?&amp;%^\|&gt;</tspan></tspan>
+<tspan x="16" y="107.22"><tspan fill="#8c959f">| | #  \0 ?:&gt;| / :*:? %&gt;- &amp;:| : :   *&amp; 1 #&gt;+%#1&gt;| |% ^&lt;|</tspan></tspan>
+<tspan x="16" y="121.44"><tspan fill="#8c959f">  $*-+ ?$ -* *   % + ^ #-&gt;.^/ #|/1 @%~  ~/ =:=%+   ~/:\\</tspan></tspan>
+<tspan x="16" y="135.65"><tspan fill="#8c959f">&gt; |&gt; ./ .^   ?#= : -/ *~ &amp; / |/*/&lt;&gt;&gt;~  &amp;/@   :-/%*  &lt;1&gt;~</tspan></tspan>
+<tspan x="16" y="149.87"><tspan fill="#8c959f">+ = &lt;  :? @@ ~\1= 0&amp;&amp;  ~ ^-^:&amp;  ~1  &amp;#-&lt;* &amp;+@ &gt;@\#   /0#</tspan></tspan>
+<tspan x="16" y="164.09"><tspan fill="#8c959f"> =*+*   0+ \  01 \    0\-$ /@ %=&gt;$     &lt;&amp; ^.:1\  .  .# &lt;</tspan></tspan>
+<tspan x="16" y="178.31"><tspan fill="#8c959f">-%=&amp;@*~|+| *1~\  ?&amp;1 :&amp;%0:? $  =  ?~~ +@ ?\&amp;-#0  &gt;   ~0</tspan></tspan>
+<tspan x="16" y="192.52"><tspan fill="#8c959f">   &gt;#= &amp;+ /   1:/#. ~+/:~%/+ %&amp;#&lt;  *=/ \#$  * :|-&gt;   -#:</tspan></tspan>
+<tspan x="16" y="206.74"><tspan fill="#8c959f">#=?#&lt;/ \   = % @  0&lt; :-1 ~ *| .= =  -\ &lt;&lt;= *%% @% #\=* ?</tspan></tspan>
+<tspan x="16" y="220.96"><tspan fill="#8c959f">+.  - @ ~|  *^  ~#$&lt;@ &lt;&amp;    |  %  @/+  @ .= / -?~0</tspan></tspan>
+<tspan x="16" y="235.17"><tspan fill="#8c959f">&amp;+@ # +~|*:   @  #-&lt;/% $ /$&gt;$~  &gt;&lt;/: * 1  ^   -~   0.#</tspan></tspan>
+<tspan x="16" y="249.39"><tspan fill="#8c959f">+-/ @   +* .$+\1 /1 $$%^/ @ &amp;:=.  %  ~^&gt;?  0  &amp;* &lt;#:  &amp;^</tspan></tspan>
+<tspan x="16" y="263.61"><tspan fill="#8c959f">   #/ %1 | 0/@=&lt;+:? 0^    \ @% #?% &lt;   &gt;: %&amp;1- :1   ~-#</tspan></tspan>
+<tspan x="16" y="277.82"><tspan fill="#8c959f">#  $/&lt;&lt;+ &gt;: ~\   %* @ + ? #~-  :/* /~/@  #:  &gt; 0 /     /</tspan></tspan>
+<tspan x="16" y="292.04"><tspan fill="#8c959f">~&amp; 1&lt; #  &lt;\ | %  .   #&lt;.%\1*0# &amp;~|/  =$&amp;$ $^  &lt; =1~ .  ?</tspan></tspan>
+<tspan x="16" y="306.26"><tspan fill="#8c959f">@ .?%*&amp;+1\+ $&amp;  $~/&amp;|0   : ~.#%  - * &gt;%% /=-1$^/ % * - ^</tspan></tspan>
+<tspan x="16" y="320.48"><tspan fill="#8c959f">  -&lt; /$% 1-&gt;1 -^&gt;: |:/*  =:  ?%%      .%   ? :/0 ./  \ =</tspan></tspan>
+<tspan x="16" y="334.69"><tspan fill="#8c959f">*  1 &gt;#&lt; &lt;&lt; +&gt;  -^?\$^:$/#\&gt;   @&gt; .*&lt;@1 /@ &amp;@ ^ ?0&amp;  ^*</tspan></tspan>
+<tspan x="16" y="348.91"><tspan fill="#8c959f"> \0 /&lt;#/%0$ 1$~&gt;|.. 0  #0 1 &gt;* %   -@0 |  % # @ :.%$%&amp;</tspan></tspan>
+<tspan x="16" y="363.13"><tspan fill="#8c959f">=-: =#&gt;^  .*@&gt;1.0~  ?1 -  1- /1&amp;1    # &lt;|| $\&gt;+&gt;@~+ &lt;:1#</tspan></tspan>
+<tspan x="16" y="377.34"><tspan fill="#8c959f">&amp;$~ ^ ?+0 &amp;@/    ./ $ * .   - #&amp;@  &gt;^ &lt;  $ ~  %   %1%&amp;?</tspan></tspan>
+<tspan x="16" y="391.56"><tspan fill="#8c959f">  ?=1$*/ #     1&lt;?|&amp; $0.1 ?^? + :$0\0  -   \ ?*+\/.$ /?&gt;</tspan></tspan>
+<tspan x="16" y="405.78"><tspan fill="#8c959f">   % |$|:&gt; 0  .&amp;&lt;.1 @|=|&gt;@|-=:0*&gt;&lt; $  /&gt;  # | &gt;+ ^ #:^:.</tspan></tspan>
+<tspan x="16" y="419.99"><tspan fill="#8c959f">  ^.+0 /  / . ^&lt;= * 0 &amp;= 1 /@1&lt; - ?#%-| #  ^ #/     #/.</tspan></tspan>
+<tspan x="16" y="434.21"><tspan fill="#8c959f"> ^0*#+| ^=:&lt;=.&lt; -1. &amp;1 :^ $=^   \^- +&lt;^0:~0      /. -</tspan></tspan>
+<tspan x="16" y="448.43"><tspan fill="#8c959f">#&lt;|1#  -% *~?@  1  ?.&amp;| 00 *&amp;$   ?|1.#% \+1 = &gt; 0+= =  @</tspan></tspan>
+<tspan x="16" y="462.65"><tspan fill="#8c959f">&gt;\&lt; :\  #&amp; &amp; *?=1~1.0^. ~ 0@  &amp;$=1&gt;\ .~. .@&amp;+^*+1&amp; &lt;. /:</tspan></tspan>
+<tspan x="16" y="476.86"><tspan fill="#8c959f">     # .&amp;\ &gt;:*  =? &lt;~% . =%*:#  . +   &gt;/ &amp;?  &amp;*^#|~  -+#</tspan></tspan>
+</text></g>
+<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.23684;0.25000" dur="8.36s" calcMode="discrete" repeatCount="indefinite"/>
+<tspan x="16" y="64.57"><tspan fill="#8c959f">| &amp;&lt;:?$#$%@ .=./#+/ &lt;*~|\$ . =1&gt;\0@#=$%*&gt;%+. @?0?&gt;\^&amp;+@%</tspan></tspan>
+<tspan x="16" y="78.79"><tspan fill="#8c959f">0~ %$#*$-:|=\ |#^$$*# 1 %-**&amp;:+/@ ^  -#.&amp;@|.+^* - &gt;0&lt;1 1</tspan></tspan>
+<tspan x="16" y="93.00"><tspan fill="#8c959f">?*&lt;&gt;~:0 0%=+&amp;+ + &lt;?\ ^- 1&lt;&amp;/+~ #.. &gt;#&gt;+@&lt;$ 0~*==%&lt;0&gt;&lt;|.~</tspan></tspan>
+<tspan x="16" y="107.22"><tspan fill="#8c959f">+&amp;- :@-:|:&amp;*&amp;0=/1&lt;=/ ~ =%:.~.=^ ~|1 %&lt;&lt;%= $  1$..0|.?^.&lt;</tspan></tspan>
+<tspan x="16" y="121.44"><tspan fill="#8c959f">$$~@1 @&lt;.~&gt;|&amp; | --\  ?. :|~&gt;&lt;\^   - &amp; =/:$&lt; 0\?-$*~@ &gt;+-</tspan></tspan>
+<tspan x="16" y="135.65"><tspan fill="#8c959f">#:?1.1*?*&lt;=%  */*:&amp;$**1:-@|\&gt;/@@.0=^|#1\$#&gt;$00%.&amp; # @ .\</tspan></tspan>
+<tspan x="16" y="149.87"><tspan fill="#8c959f">/ \^\&lt;\||&amp;-.: |%&lt;*^^-?&amp;1=%/1 &lt;#0?~ *\=?$&lt;   |=$ /&gt;.^$:=^</tspan></tspan>
+<tspan x="16" y="164.09"><tspan fill="#8c959f">*=* &gt;%%&gt;@/%$0:* + -#?-&gt;|^|0~&gt; =/^0 $#=: ^.1 @+%\#=1?*/-1</tspan></tspan>
+<tspan x="16" y="178.31"><tspan fill="#8c959f">@ .\|:%^1 ^ \&gt;:+&lt; 0 \0:$^@.*$00 ?&amp;=+&amp;1+: -~@ =+1?&lt;|/#+\@</tspan></tspan>
+<tspan x="16" y="192.52"><tspan fill="#8c959f">~&lt;$-/\-@^ -?+\#0./:|^~$ | -=@+.+^@&amp; ~%:| :/~$:+  .@#** :</tspan></tspan>
+<tspan x="16" y="206.74"><tspan fill="#8c959f">&lt;?%* /&lt;0= &lt;^ ^+1* 0~=&lt; @ *##@:@\   @$~.\: 0+--|: \ &gt;0-:&amp;</tspan></tspan>
+<tspan x="16" y="220.96"><tspan fill="#8c959f">^&amp;%0&amp;0/-1&gt;|=|.0+\&lt;|$&amp;1- 11 -.&lt; : ~.+#1&amp;++%.&amp;#~ =#\&amp;&gt;|=+%</tspan></tspan>
+<tspan x="16" y="235.17"><tspan fill="#8c959f">&lt;^-&lt;=?$^&gt;|&amp; /~.%0&lt;1+&amp;~~.^$.- @ $- &lt;$0-~## ~ \ .#=^?  #*$</tspan></tspan>
+<tspan x="16" y="249.39"><tspan fill="#8c959f">&amp;*=~ :/&lt; /   %&lt;/*\~|&gt;  ?$0 / ?.01 /% 0$|&lt; \=-~^^#\|?$~&gt;%</tspan></tspan>
+<tspan x="16" y="263.61"><tspan fill="#8c959f">%%1&gt;*%-:+- ^|^/ \\#..#/?&gt; 1 ??.&amp;1 /~&amp;:@?$ -+~ 11&gt;0? +|+|</tspan></tspan>
+<tspan x="16" y="277.82"><tspan fill="#8c959f">@|^@ :+-:&lt;&lt;.^:@&gt;%  /.  |&lt;0%% &gt;01 \&gt;%&gt;==@ &amp;* ^=1#/1%: &gt;\|</tspan></tspan>
+<tspan x="16" y="292.04"><tspan fill="#8c959f">|1&amp;@$ -^&amp;#&lt; &gt;-|&gt;^10=&amp;:&lt;\1\:~0\^+$ &gt;=$-| ?%?=/|&lt;@@\&gt;#$= =</tspan></tspan>
+<tspan x="16" y="306.26"><tspan fill="#8c959f">?%%+&lt;| ~:--|1~\  *#*^&amp; &amp;&amp;@+= 0^&lt;~%: &gt;|%%&amp;1$\-?|$=@^#%%/@</tspan></tspan>
+<tspan x="16" y="320.48"><tspan fill="#8c959f">/:0 %|--0&gt;@ @ = @ -1*&lt;$^10++1&gt;?1 \@$&amp;-1 ^#0$:?&gt;| . :&amp;%.\</tspan></tspan>
+<tspan x="16" y="334.69"><tspan fill="#8c959f">0: 1=|=|-&lt;  #|@|.\&gt; #% 0&amp;\&lt; @\*~ #\^ *&amp;?&lt;1&gt;:# +: ? &amp;-| =</tspan></tspan>
+<tspan x="16" y="348.91"><tspan fill="#8c959f">: .@*|@: \1 ^@#\&amp;~&lt;  00?    ^*  ? &gt;/.1|~# *=|0|*&amp;\&gt; @+@~</tspan></tspan>
+<tspan x="16" y="363.13"><tspan fill="#8c959f"> %&gt;/ @^1 %+~-#///\: +~%%&amp;$\.\: %/ ~ #:-&lt; =?\11=@ @$~#^1</tspan></tspan>
+<tspan x="16" y="377.34"><tspan fill="#8c959f">&amp;|&amp;@ :.\ %@&lt;-$# -00#1+^%^# *0?+&lt;:*@*@&lt;%&amp;&lt;+#|   : - @1 \:</tspan></tspan>
+<tspan x="16" y="391.56"><tspan fill="#8c959f"> &lt;/? -=~\&gt;/&gt;.^=&lt;0%1...| *#&gt;%0+  /::= %  *+ ~?1\&gt;/%.#/01?</tspan></tspan>
+<tspan x="16" y="405.78"><tspan fill="#8c959f">&lt;-$$~&gt;~0:?$\\&lt;?  -$: /&lt;\0\ &gt;$-  -1 $^@~~  &gt;\%?. /~0~&amp; &lt;~</tspan></tspan>
+<tspan x="16" y="419.99"><tspan fill="#8c959f">&gt;-&amp; $|&gt;.&lt;.&lt;@&lt; &lt; &amp;#...#* /~1=#\0=&lt;%&amp;&gt;@1 1 ?1+&amp;@&lt;\&gt;  @1:&gt;~</tspan></tspan>
+<tspan x="16" y="434.21"><tspan fill="#8c959f">0-\$$ ?*||+&lt;* ^  1\+\+%=&amp;&lt;+=\@:  %%&amp;./%? =@@@.?&gt;| /*|.|&gt;</tspan></tspan>
+<tspan x="16" y="448.43"><tspan fill="#8c959f">=&gt;\ &lt;^&amp;1^\-~ ^:/1/?~ :&amp;$ :$%/-#1| &amp;^: &amp;%&amp;&amp;/ &gt; **  \|^  |</tspan></tspan>
+<tspan x="16" y="462.65"><tspan fill="#8c959f">&lt;0 ?^?$  - /0\ &lt;%?+-+ @11-&amp;0%&lt; +&amp;&gt;/  ~+#-*-|&lt; *%&gt;1#.&amp;&gt;~^</tspan></tspan>
+<tspan x="16" y="476.86"><tspan fill="#8c959f">&amp; *=~%-^%\ |@:*#~ +$1\ /@&amp;#~|&gt;$ 0@~/ 0?1 &lt;*~+&amp;? 10+~./.&gt;</tspan></tspan>
+</text></g>
+<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.25000;0.26316" dur="8.36s" calcMode="discrete" repeatCount="indefinite"/>
 <tspan x="16" y="64.57"><tspan fill="#24292f">                   ^&amp;&lt;^0$&gt;:#~?^</tspan></tspan>
 <tspan x="16" y="78.79"><tspan fill="#24292f">                *||\/#&gt;$&gt;=\~%+&amp;-+/</tspan></tspan>
 <tspan x="16" y="93.00"><tspan fill="#24292f">              %%#00&amp;=        #&lt;?~$&gt;#~*&lt;%&amp;|</tspan></tspan>
@@ -563,7 +659,7 @@ text, tspan {white-space: pre;}
 <tspan x="16" y="462.65"><tspan fill="#24292f">                      .&lt;:%%%%0.1:&lt;#?$$/+</tspan></tspan>
 <tspan x="16" y="476.86"><tspan fill="#24292f">                         |#@/0.$&gt;&amp;\&lt;~</tspan></tspan>
 </text></g>
-<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.26562;0.28125" dur="7.04s" calcMode="discrete" repeatCount="indefinite"/>
+<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.26316;0.27632" dur="8.36s" calcMode="discrete" repeatCount="indefinite"/>
 <tspan x="16" y="64.57"><tspan fill="#24292f">                   $&amp;%^*^~&amp;%?#&gt;</tspan></tspan>
 <tspan x="16" y="78.79"><tspan fill="#24292f">                1*=#1\~&lt;+%#=.=.\#&amp;</tspan></tspan>
 <tspan x="16" y="93.00"><tspan fill="#24292f">              |~#0~&amp;1        +./-?#~&lt;-=&lt;*#</tspan></tspan>
@@ -595,7 +691,7 @@ text, tspan {white-space: pre;}
 <tspan x="16" y="462.65"><tspan fill="#24292f">                      0:*&lt;11&lt;*0.\@?/~@-|</tspan></tspan>
 <tspan x="16" y="476.86"><tspan fill="#24292f">                         ?@^-\#%=\%&gt;&lt;</tspan></tspan>
 </text></g>
-<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.28125;0.29688" dur="7.04s" calcMode="discrete" repeatCount="indefinite"/>
+<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.27632;0.28947" dur="8.36s" calcMode="discrete" repeatCount="indefinite"/>
 <tspan x="16" y="64.57"><tspan fill="#24292f">                   /1~:|=^*&lt;1@^</tspan></tspan>
 <tspan x="16" y="78.79"><tspan fill="#24292f">                .&lt;1:.&lt;&gt;\0*?-#1*^.@</tspan></tspan>
 <tspan x="16" y="93.00"><tspan fill="#24292f">              *~/&lt;#/\        $\0\^~*#@&gt;&gt;&lt;/</tspan></tspan>
@@ -627,7 +723,7 @@ text, tspan {white-space: pre;}
 <tspan x="16" y="462.65"><tspan fill="#24292f">                      ?/%~*=&gt;^%\=?\#%=%+</tspan></tspan>
 <tspan x="16" y="476.86"><tspan fill="#24292f">                         ?&amp;/&amp;~|+-&lt;&lt;$1</tspan></tspan>
 </text></g>
-<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.29688;0.31250" dur="7.04s" calcMode="discrete" repeatCount="indefinite"/>
+<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.28947;0.30263" dur="8.36s" calcMode="discrete" repeatCount="indefinite"/>
 <tspan x="16" y="64.57"><tspan fill="#24292f">                   ^/\$/+.@=1|%</tspan></tspan>
 <tspan x="16" y="78.79"><tspan fill="#24292f">                ?%-@?.=|0&gt;-&gt;:\:.|*</tspan></tspan>
 <tspan x="16" y="93.00"><tspan fill="#24292f">              $.$=\:%        -&gt;-%||1|^+&lt;0*</tspan></tspan>
@@ -659,7 +755,7 @@ text, tspan {white-space: pre;}
 <tspan x="16" y="462.65"><tspan fill="#24292f">                      *=@:~#@&gt;~1&amp;1?=@++?</tspan></tspan>
 <tspan x="16" y="476.86"><tspan fill="#24292f">                         10:@.-0=\*^=</tspan></tspan>
 </text></g>
-<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.31250;0.32812" dur="7.04s" calcMode="discrete" repeatCount="indefinite"/>
+<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.30263;0.31579" dur="8.36s" calcMode="discrete" repeatCount="indefinite"/>
 <tspan x="16" y="64.57"><tspan fill="#24292f">                   ++**@?+-\.@0</tspan></tspan>
 <tspan x="16" y="78.79"><tspan fill="#24292f">                ~-\1?@|$.^^.\\?~&amp;&lt;</tspan></tspan>
 <tspan x="16" y="93.00"><tspan fill="#24292f">              $@=:++&gt;        |\:$&gt;~%@%^?@^</tspan></tspan>
@@ -691,7 +787,7 @@ text, tspan {white-space: pre;}
 <tspan x="16" y="462.65"><tspan fill="#24292f">                      :#&gt;@+0@\&gt;*1#&amp;=1~=?</tspan></tspan>
 <tspan x="16" y="476.86"><tspan fill="#24292f">                         \/#+$&gt;?\?/-~</tspan></tspan>
 </text></g>
-<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.32812;0.34375" dur="7.04s" calcMode="discrete" repeatCount="indefinite"/>
+<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.31579;0.32895" dur="8.36s" calcMode="discrete" repeatCount="indefinite"/>
 <tspan x="16" y="64.57"><tspan fill="#24292f">                   :0*001.&lt;/#1.</tspan></tspan>
 <tspan x="16" y="78.79"><tspan fill="#24292f">                :#0&lt;&lt;&gt;-&amp;=~&gt;~0~*/&lt;~</tspan></tspan>
 <tspan x="16" y="93.00"><tspan fill="#24292f">              /+?:||:        +|.=+*?&amp;1:|&lt;*</tspan></tspan>
@@ -723,7 +819,7 @@ text, tspan {white-space: pre;}
 <tspan x="16" y="462.65"><tspan fill="#24292f">                      $.^&gt;=~=#$-:^~?@=*:</tspan></tspan>
 <tspan x="16" y="476.86"><tspan fill="#24292f">                         1~?=&amp;&amp;?^?#~*</tspan></tspan>
 </text></g>
-<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.34375;0.35937" dur="7.04s" calcMode="discrete" repeatCount="indefinite"/>
+<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.32895;0.34211" dur="8.36s" calcMode="discrete" repeatCount="indefinite"/>
 <tspan x="16" y="64.57"><tspan fill="#24292f">                   :@|&amp;^%1\&amp;-#|</tspan></tspan>
 <tspan x="16" y="78.79"><tspan fill="#24292f">                ^.-&lt;1#~?^:*$-&lt;#%?%</tspan></tspan>
 <tspan x="16" y="93.00"><tspan fill="#24292f">              &amp;=1&gt;&amp;%-        &lt;=?:%#~-?:^.&lt;</tspan></tspan>
@@ -755,7 +851,7 @@ text, tspan {white-space: pre;}
 <tspan x="16" y="462.65"><tspan fill="#24292f">                      .&lt;&gt;#-|\?~:-&gt;:@-~$*</tspan></tspan>
 <tspan x="16" y="476.86"><tspan fill="#24292f">                         +^#&lt;~:~%.\$0</tspan></tspan>
 </text></g>
-<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.35938;0.37500" dur="7.04s" calcMode="discrete" repeatCount="indefinite"/>
+<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.34211;0.35526" dur="8.36s" calcMode="discrete" repeatCount="indefinite"/>
 <tspan x="16" y="64.57"><tspan fill="#24292f">                   .=#^~\&gt;&amp;|&gt;=&amp;</tspan></tspan>
 <tspan x="16" y="78.79"><tspan fill="#24292f">                &amp;-|--*%1^+|//0-.@/</tspan></tspan>
 <tspan x="16" y="93.00"><tspan fill="#24292f">              0&gt;~^|01        0/|*#$&gt;~&gt;0@#/</tspan></tspan>
@@ -787,7 +883,7 @@ text, tspan {white-space: pre;}
 <tspan x="16" y="462.65"><tspan fill="#24292f">                      :/#?&amp;?#&lt;^&amp;&gt;~$=\~^&amp;</tspan></tspan>
 <tspan x="16" y="476.86"><tspan fill="#24292f">                         ^1?^*?@&gt;@.+:</tspan></tspan>
 </text></g>
-<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.37500;0.39062" dur="7.04s" calcMode="discrete" repeatCount="indefinite"/>
+<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.35526;0.36842" dur="8.36s" calcMode="discrete" repeatCount="indefinite"/>
 <tspan x="16" y="64.57"><tspan fill="#24292f">                   -&gt;/&amp;|&lt;.@\##&amp;</tspan></tspan>
 <tspan x="16" y="78.79"><tspan fill="#24292f">                %+/&amp;?@&lt;~&gt;?1&gt;^0/^%~</tspan></tspan>
 <tspan x="16" y="93.00"><tspan fill="#24292f">              @:*/00@        /^-%\1?1&gt;&amp;&lt;?#</tspan></tspan>
@@ -819,7 +915,7 @@ text, tspan {white-space: pre;}
 <tspan x="16" y="462.65"><tspan fill="#24292f">                      *-&amp;~%&gt;#&amp;/%$$\$/#:^</tspan></tspan>
 <tspan x="16" y="476.86"><tspan fill="#24292f">                         1:01|+/-*++&amp;</tspan></tspan>
 </text></g>
-<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.39062;0.40625" dur="7.04s" calcMode="discrete" repeatCount="indefinite"/>
+<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.36842;0.38158" dur="8.36s" calcMode="discrete" repeatCount="indefinite"/>
 <tspan x="16" y="64.57"><tspan fill="#24292f">                   |-/.=&amp;|^/%&lt;0</tspan></tspan>
 <tspan x="16" y="78.79"><tspan fill="#24292f">                ~@/&lt;=$.1&amp;&lt;&amp;&lt;&lt;.-/=.</tspan></tspan>
 <tspan x="16" y="93.00"><tspan fill="#24292f">              &amp;@0-|$@        ?~+&lt;:%??&lt;?+0%</tspan></tspan>
@@ -851,7 +947,7 @@ text, tspan {white-space: pre;}
 <tspan x="16" y="462.65"><tspan fill="#24292f">                      :%&lt;&lt;?%:#&amp;.@=+%10--</tspan></tspan>
 <tspan x="16" y="476.86"><tspan fill="#24292f">                         \+*^\:.=0#=&lt;</tspan></tspan>
 </text></g>
-<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.40625;0.42188" dur="7.04s" calcMode="discrete" repeatCount="indefinite"/>
+<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.38158;0.39474" dur="8.36s" calcMode="discrete" repeatCount="indefinite"/>
 <tspan x="16" y="64.57"><tspan fill="#24292f">                   :.=&lt;:@.%#1%#</tspan></tspan>
 <tspan x="16" y="78.79"><tspan fill="#24292f">                #//&gt;%?0/1&gt;*~?\10.%</tspan></tspan>
 <tspan x="16" y="93.00"><tspan fill="#24292f">              -&lt;=.:#&lt;        0?~&lt;.:+?&gt;^0#&amp;</tspan></tspan>
@@ -883,7 +979,7 @@ text, tspan {white-space: pre;}
 <tspan x="16" y="462.65"><tspan fill="#24292f">                      %/+?=#%~*\^1@&gt;#&amp;~:</tspan></tspan>
 <tspan x="16" y="476.86"><tspan fill="#24292f">                         \%^1-\&gt;+=?+#</tspan></tspan>
 </text></g>
-<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.42187;0.43750" dur="7.04s" calcMode="discrete" repeatCount="indefinite"/>
+<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.39474;0.40789" dur="8.36s" calcMode="discrete" repeatCount="indefinite"/>
 <tspan x="16" y="64.57"><tspan fill="#24292f">                   /=@&gt;^?@1-&lt;?:</tspan></tspan>
 <tspan x="16" y="78.79"><tspan fill="#24292f">                \^^&gt;&amp;:/|100-/-*+?=</tspan></tspan>
 <tspan x="16" y="93.00"><tspan fill="#24292f">              :&gt;&lt;+*\0        @&lt;$~#=^&lt;:/$%%</tspan></tspan>
@@ -915,7 +1011,7 @@ text, tspan {white-space: pre;}
 <tspan x="16" y="462.65"><tspan fill="#24292f">                      1@?$&lt;#%-&gt;&gt;&gt;&gt;^*-1\-</tspan></tspan>
 <tspan x="16" y="476.86"><tspan fill="#24292f">                         -^:=0#*&gt;\@|1</tspan></tspan>
 </text></g>
-<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.43750;0.45312" dur="7.04s" calcMode="discrete" repeatCount="indefinite"/>
+<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.40789;0.42105" dur="8.36s" calcMode="discrete" repeatCount="indefinite"/>
 <tspan x="16" y="64.57"><tspan fill="#24292f">                   ~-:00^/#=&lt;~0</tspan></tspan>
 <tspan x="16" y="78.79"><tspan fill="#24292f">                .^^=??:*0$*0&lt;+&amp;.&amp;\</tspan></tspan>
 <tspan x="16" y="93.00"><tspan fill="#24292f">              #.+&lt;|%-        1@&lt;~=^/=$+&lt;@%</tspan></tspan>
@@ -947,7 +1043,7 @@ text, tspan {white-space: pre;}
 <tspan x="16" y="462.65"><tspan fill="#24292f">                      1:@+&lt;^=\&amp;&gt;^&lt;%/^&gt;+$</tspan></tspan>
 <tspan x="16" y="476.86"><tspan fill="#24292f">                         :#%=1+~+|&gt;-=</tspan></tspan>
 </text></g>
-<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.45312;0.46875" dur="7.04s" calcMode="discrete" repeatCount="indefinite"/>
+<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.42105;0.43421" dur="8.36s" calcMode="discrete" repeatCount="indefinite"/>
 <tspan x="16" y="64.57"><tspan fill="#24292f">                   @%@:/^@0&gt;1%.</tspan></tspan>
 <tspan x="16" y="78.79"><tspan fill="#24292f">                @.1^*&lt;.@&lt;/1&amp;~@+^/&lt;</tspan></tspan>
 <tspan x="16" y="93.00"><tspan fill="#24292f">              \&gt;#?%~~        ?$^~\#+1+-//%</tspan></tspan>
@@ -979,7 +1075,7 @@ text, tspan {white-space: pre;}
 <tspan x="16" y="462.65"><tspan fill="#24292f">                      /1&gt;&lt;*=+|&lt;~0.?&amp;0@0.</tspan></tspan>
 <tspan x="16" y="476.86"><tspan fill="#24292f">                         0|&lt;&lt;&gt;?&lt;\1-0*</tspan></tspan>
 </text></g>
-<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.46875;0.48437" dur="7.04s" calcMode="discrete" repeatCount="indefinite"/>
+<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.43421;0.44737" dur="8.36s" calcMode="discrete" repeatCount="indefinite"/>
 <tspan x="16" y="64.57"><tspan fill="#24292f">                   *%+?00&gt;.-$?@</tspan></tspan>
 <tspan x="16" y="78.79"><tspan fill="#24292f">                :1\/&amp;^+/:\&amp;-$#+0=&lt;</tspan></tspan>
 <tspan x="16" y="93.00"><tspan fill="#24292f">              0&lt;:&lt;&gt;#?        +=&gt;|?1\?\&amp;-*:</tspan></tspan>
@@ -1011,7 +1107,7 @@ text, tspan {white-space: pre;}
 <tspan x="16" y="462.65"><tspan fill="#24292f">                      \&amp;#.*011?:0#-$00*|</tspan></tspan>
 <tspan x="16" y="476.86"><tspan fill="#24292f">                         &amp;&amp;/\?@1*%&amp;\#</tspan></tspan>
 </text></g>
-<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.48438;0.50000" dur="7.04s" calcMode="discrete" repeatCount="indefinite"/>
+<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.44737;0.46053" dur="8.36s" calcMode="discrete" repeatCount="indefinite"/>
 <tspan x="16" y="64.57"><tspan fill="#24292f">                   %0~\#/1\=%*&lt;</tspan></tspan>
 <tspan x="16" y="78.79"><tspan fill="#24292f">                &gt;//~$?.\:=&amp;:$&lt;:?&lt;&amp;</tspan></tspan>
 <tspan x="16" y="93.00"><tspan fill="#24292f">              *#+*&gt;\#        \?*$11&amp;\:0*%-</tspan></tspan>
@@ -1043,7 +1139,103 @@ text, tspan {white-space: pre;}
 <tspan x="16" y="462.65"><tspan fill="#24292f">                      /?&lt;:^&gt;%/|#@@-+|~|&amp;</tspan></tspan>
 <tspan x="16" y="476.86"><tspan fill="#24292f">                         |\=0=/?&gt;0-/\</tspan></tspan>
 </text></g>
-<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.50000;0.51562" dur="7.04s" calcMode="discrete" repeatCount="indefinite"/>
+<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.46053;0.47368" dur="8.36s" calcMode="discrete" repeatCount="indefinite"/>
+<tspan x="16" y="64.57"><tspan fill="#8c959f">^  *  %$*+  +/&lt; |      &gt; - +    %+   \ $1 \  +%%   \0</tspan></tspan>
+<tspan x="16" y="78.79"><tspan fill="#8c959f">/  0 #:.  ?% ? \  *   | \&amp; 1  &amp;# . =    |&gt;+  : +  \% &gt; ?</tspan></tspan>
+<tspan x="16" y="93.00"><tspan fill="#8c959f">#^ ?+&amp; \/    ? 0  $   #^:\  *? 0&gt;   - #/=   @1^      &lt; 0</tspan></tspan>
+<tspan x="16" y="107.22"><tspan fill="#8c959f">1     *   +   +? &amp;  &lt;= %   .+ 0/ /     :0=* =   - @1</tspan></tspan>
+<tspan x="16" y="121.44"><tspan fill="#8c959f">/ 1&amp;/    &amp;  $$? ^ \   0\ .*   .\1  -*  0  @+:   /\  &amp;&gt;</tspan></tspan>
+<tspan x="16" y="135.65"><tspan fill="#8c959f">    =           &lt;    /\:&lt;\$ +     #\0~/  &amp;&amp;~|%:  &amp; /0</tspan></tspan>
+<tspan x="16" y="149.87"><tspan fill="#8c959f">   0     ^: ~     ~1* ~ =   0@  \     :  # $   . .    +~</tspan></tspan>
+<tspan x="16" y="164.09"><tspan fill="#8c959f">   &gt; 0\?  :=/     |   @| @$  .  :\ #    | % 1 . |1 *@  *</tspan></tspan>
+<tspan x="16" y="178.31"><tspan fill="#8c959f">     &amp; &gt;   -/# @     ~ =% /      \/?1% :   0  :#%    1</tspan></tspan>
+<tspan x="16" y="192.52"><tspan fill="#8c959f">??  |^~  &lt; : .|$  |^ ~  0 . $ \*@ @ ^   +@&lt;:$ $ @ %   1-</tspan></tspan>
+<tspan x="16" y="206.74"><tspan fill="#8c959f">      &lt;\&lt; |  ~    #  1 -      . =1|-*  1+  1#   #| ?^&gt;</tspan></tspan>
+<tspan x="16" y="220.96"><tspan fill="#8c959f">  &amp;   =  0  \&lt;-      %  ## #*  &gt;||   @&amp;+   +&gt; &lt;&amp; . ^% *^</tspan></tspan>
+<tspan x="16" y="235.17"><tspan fill="#8c959f">  =/ ~| 0@    |    =  =:   @&gt;  = % 0  0/+%$   ##~  |+/1</tspan></tspan>
+<tspan x="16" y="249.39"><tspan fill="#8c959f">  *  ?/   |? ~ $&amp; 0   .1#    10 /+0  -1|   /- 1 |   1</tspan></tspan>
+<tspan x="16" y="263.61"><tspan fill="#8c959f">     &gt;  $         \1 :/   . ^&lt;   %*&gt; @~ \     0\. *-  %</tspan></tspan>
+<tspan x="16" y="277.82"><tspan fill="#8c959f"> &amp;~ - ## \#&amp; 1 =        ^   -    :&gt; 1      @.:= $   : +</tspan></tspan>
+<tspan x="16" y="292.04"><tspan fill="#8c959f">  &lt;*    &amp;%  =^=~:0  \= ^.#  # +  +$: @/  @#&lt;@+|  #  &lt; &gt;+</tspan></tspan>
+<tspan x="16" y="306.26"><tspan fill="#8c959f">  /  1 %    &lt;          @  0 ~ ^ 0=    \&lt;#   |*&amp; :  /$ +</tspan></tspan>
+<tspan x="16" y="320.48"><tspan fill="#8c959f">.\  1.%  -^  =+| &gt;  /@*1+ +#%~  \ 1   \+^\  1#  &lt;&gt;\&lt;/:^</tspan></tspan>
+<tspan x="16" y="334.69"><tspan fill="#8c959f">: $|+&lt;     /#   ~     \^       .&gt;+ /  %&gt;           &amp;\=#</tspan></tspan>
+<tspan x="16" y="348.91"><tspan fill="#8c959f">   ~ + \     # \  ^ .@    /|      * 1 \ &lt;&gt;     ^?   #.</tspan></tspan>
+<tspan x="16" y="363.13"><tspan fill="#8c959f">\  ~#^ &gt; / &amp;\=?   #? * 1        :    $ @  1       1% -?</tspan></tspan>
+<tspan x="16" y="377.34"><tspan fill="#8c959f">./    # \=0~+  *&amp;   ^  ^.&lt; -= %~  $$%:/ \ %?+=* &gt;:~1&gt;/@</tspan></tspan>
+<tspan x="16" y="391.56"><tspan fill="#8c959f">      +$  $%   @*   -         *^   #\   * #.+1%|  &amp;#^&gt;?|</tspan></tspan>
+<tspan x="16" y="405.78"><tspan fill="#8c959f">#   0   / +=     \&amp;+ ^\   1 ^\ =|        |  :\ -</tspan></tspan>
+<tspan x="16" y="419.99"><tspan fill="#8c959f">     &gt;1\   |  &gt;   .    = @  :  00 #&amp;+   $~  #=     :@</tspan></tspan>
+<tspan x="16" y="434.21"><tspan fill="#8c959f"> #:+//\  &gt;~ *:| 0  =.+-&gt;    &lt;  = ~          #  .% # -@ 0</tspan></tspan>
+<tspan x="16" y="448.43"><tspan fill="#8c959f">0#~%. # / $  |.  /    ~  0?  . ^#     0 ?/%+   $ &gt;</tspan></tspan>
+<tspan x="16" y="462.65"><tspan fill="#8c959f">/@   /$%0 - *    &lt;&lt;::      %  #   |  :.^&gt;   &lt;? \  -?+&amp; .</tspan></tspan>
+<tspan x="16" y="476.86"><tspan fill="#8c959f">?   #&amp; /  +   +@     1   ?-1 | &gt;|  # .    &gt;&amp; .\ &gt;/ 1  &lt;\</tspan></tspan>
+</text></g>
+<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.47368;0.48684" dur="8.36s" calcMode="discrete" repeatCount="indefinite"/>
+<tspan x="16" y="64.57"><tspan fill="#8c959f">| 0$: 0* ~- -  ^%~ .@\#=^/+*^  |-0\      0\  .== -^  \</tspan></tspan>
+<tspan x="16" y="78.79"><tspan fill="#8c959f">$ = ~0|1 - &gt;|. #@  # &gt;||0 ?\# ?      $%.-/ &gt;  |*?1 .$ 10</tspan></tspan>
+<tspan x="16" y="93.00"><tspan fill="#8c959f">&amp; .~.$~  $ 1 /? 1 ~ ## :#&lt;  &amp;&amp;$ +-0   /=0@ |.#=   = +  @</tspan></tspan>
+<tspan x="16" y="107.22"><tspan fill="#8c959f">      &gt;&amp;%:.?^       1&lt;^.|-/^=%0   + +  # : |# +&amp;   $: ~</tspan></tspan>
+<tspan x="16" y="121.44"><tspan fill="#8c959f">-# $&lt;1 &amp; #/0    -\.0@&lt; $|.\  +#\&lt;~*&gt;-&gt;#*^: 1|^=&amp;|   ~0&amp;-</tspan></tspan>
+<tspan x="16" y="135.65"><tspan fill="#8c959f">&gt;1~-. *0 % &lt; @ ~/&gt;=&gt; 0&lt;&lt; ~ &amp; ~10~@ / =1\ ^ -+# &lt; ~:?&amp;% %</tspan></tspan>
+<tspan x="16" y="149.87"><tspan fill="#8c959f">^:&lt; *$&amp;?$ |11-* .&lt;:1  :^ =|\&amp;- *&amp;   %*   ?\  ^% ?*   +||</tspan></tspan>
+<tspan x="16" y="164.09"><tspan fill="#8c959f">%*-|&amp;%&lt;=~|#    \  &lt;~\ $&amp;-~ \%\$  0@ &gt;. @*\#   =|&gt;&amp;&gt;\&gt;|/|</tspan></tspan>
+<tspan x="16" y="178.31"><tspan fill="#8c959f">  @\&amp;$ &amp;+ ?  \$ &amp;# \//@ =|*@*#^ %?+ ?.$+   ?#   #$~= &lt;-&amp;</tspan></tspan>
+<tspan x="16" y="192.52"><tspan fill="#8c959f">#^ $*?**  #~+?  *^1 +&lt; -@1~0-&gt;@ \0=* ^ @..  ~$+    # + $</tspan></tspan>
+<tspan x="16" y="206.74"><tspan fill="#8c959f"> |%-- %  = /@ ^$~+  |:  ? ~/ =0*|~*1 &lt;1@&gt;&lt;*0 ? /? \|0 /^</tspan></tspan>
+<tspan x="16" y="220.96"><tspan fill="#8c959f">   1^@ ^ &lt;/.     #/-^ + | = \+  +~+@   /  \=~/  &amp;$@.$ &lt;/</tspan></tspan>
+<tspan x="16" y="235.17"><tspan fill="#8c959f">: /?     . ?~*?$ %+=: 0\    &amp; %\  ..%?   |~$ %?+&gt; &amp; #~ /</tspan></tspan>
+<tspan x="16" y="249.39"><tspan fill="#8c959f">~ &gt;-~+  - :&amp; ~|*  @   %     &gt;  =+|~\^== &gt;&amp;@&gt;?=  -:&amp;  /</tspan></tspan>
+<tspan x="16" y="263.61"><tspan fill="#8c959f"> = :1  &lt; /+  # ~ 0&lt; /=~-/ &gt;1 %1/      - 1/  ^  .\  = .:.</tspan></tspan>
+<tspan x="16" y="277.82"><tspan fill="#8c959f">1  &amp;$ :?# :\-  \ \@  1*&gt;.#  &amp; ~ |&amp; /&gt;   -|  = &amp;&amp;/\  ~@^:</tspan></tspan>
+<tspan x="16" y="292.04"><tspan fill="#8c959f"> 1/   =&amp;    . 1  +0$   ~.-1=   1  | ??|~#@#+0 &gt;%  &lt;  |1-</tspan></tspan>
+<tspan x="16" y="306.26"><tspan fill="#8c959f">&lt;@   *1# 1  &lt;-*\/#  0 *@~^- $:&gt;? .$#\*\??=%/&lt;    #/? &gt;</tspan></tspan>
+<tspan x="16" y="320.48"><tspan fill="#8c959f"> &amp;+ 0/   | |  1 ^-@@  :# &lt;  * &lt;   $&lt;^&amp; %0 0?#--&lt;|   0 0|</tspan></tspan>
+<tspan x="16" y="334.69"><tspan fill="#8c959f">\#*$&gt;0?* 1%   /0 11  = |$=  ~ # ?  &amp;&lt; ^1 / % |&amp;- *&amp;-/+&lt;~</tspan></tspan>
+<tspan x="16" y="348.91"><tspan fill="#8c959f"> -  = \&gt;.1* &amp;-:-@@ 1/-: *&amp; #/  - / : ^# %0 &gt;? 1=1&lt;   /</tspan></tspan>
+<tspan x="16" y="363.13"><tspan fill="#8c959f">\  ~% &amp;1/&amp;%$&lt;  &gt; - -  &lt; * @ *#  %$* \  : &gt;/*:&amp; . %\:-</tspan></tspan>
+<tspan x="16" y="377.34"><tspan fill="#8c959f">:     /    ~&lt;&gt;# \&lt; &gt;$ 0+= . 0 +\  - * &gt;@#+ ?$@:&gt;=+ .+=^&gt;</tspan></tspan>
+<tspan x="16" y="391.56"><tspan fill="#8c959f">#$^=1+  ^ @ - ~?  $&lt; ~  ?%# % /=*~0- %\ . %: @- \ ? &lt;1?</tspan></tspan>
+<tspan x="16" y="405.78"><tspan fill="#8c959f">$ : ^ ~&lt; .\#$ ?^  &amp;?\ # +  ^*^+~  \ *    -  1 ^@ +%| :\=</tspan></tspan>
+<tspan x="16" y="419.99"><tspan fill="#8c959f">=\/|-$#?&amp; ?&amp;|  * :@&lt;  * ^  /&amp;  1 ##%0%+   | *\ \##\0~:.|</tspan></tspan>
+<tspan x="16" y="434.21"><tspan fill="#8c959f">:=.1\0&amp;. &amp;@ ^^?$1=|^+%&gt;^~: |0&lt;   ^  &amp; &amp;$@ ^*1.+ $=  &lt;?$</tspan></tspan>
+<tspan x="16" y="448.43"><tspan fill="#8c959f"> ?/%  &lt;  0  + ::|\^?&gt; 1\==&lt; 1*&lt;+|:#@  /|*#  \*+@*:1 +/$.</tspan></tspan>
+<tspan x="16" y="462.65"><tspan fill="#8c959f">*1# %#  ?/ @  :~ \&amp;/  0\  ^   +&amp;&gt;.=^0|** &gt; $1&gt;~ ~ ? +1</tspan></tspan>
+<tspan x="16" y="476.86"><tspan fill="#8c959f">&gt; =+1 ^&lt; =&amp;  ?@@&lt; ^.@1%%\^# &amp; =# ./&amp;&gt; -^ +$ ? %@  -|=&gt; ?</tspan></tspan>
+</text></g>
+<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.48684;0.50000" dur="8.36s" calcMode="discrete" repeatCount="indefinite"/>
+<tspan x="16" y="64.57"><tspan fill="#8c959f">% ~@+^  =*\^%\%. *~  $ ~\ \.? |&lt;.  0\-&lt;- &lt;=?\|1@\*  :~ ?</tspan></tspan>
+<tspan x="16" y="78.79"><tspan fill="#8c959f">%&amp;0%@  -: :^~%$0&amp;=~@= ^&amp;$@@ @0 ##%&gt;|#~%#&lt;$&amp;#$|? /: &lt;|@~^</tspan></tspan>
+<tspan x="16" y="93.00"><tspan fill="#8c959f">%| - @  @=&lt;=.  -&amp;&gt;*/~1%- &gt;&gt;~\#*:&lt;\+&gt;.|$|  +% &amp;0%^++0&amp;%:&gt;</tspan></tspan>
+<tspan x="16" y="107.22"><tspan fill="#8c959f">/. ?/&amp;|#\.&gt;1=@\   .0&amp;1 0 ?$~\+ # $ $.&gt;$+=\&amp;.&gt;^-+1  +  ?#</tspan></tspan>
+<tspan x="16" y="121.44"><tspan fill="#8c959f">+$=~&amp;&amp;+ +.-%= ?&amp;. 0 ~*.$.: &amp;?$.+  ##^ &amp; 1*&gt;.#%&lt;-?1%/&lt;1$%</tspan></tspan>
+<tspan x="16" y="135.65"><tspan fill="#8c959f">^%  .&amp;+.$\1$#&gt;.:$~=-/@+::$ $#~--/&lt;&lt;%*~ /&gt;+:*^?@&gt;/*&lt;:&gt;%|/</tspan></tspan>
+<tspan x="16" y="149.87"><tspan fill="#8c959f">-=0&gt;--&lt;* =+|0~\+:-*?&amp;1^ ~@-.@\^&amp;$&lt;:0&amp; .0&lt;~-% ..$^1@\&lt;# ^</tspan></tspan>
+<tspan x="16" y="164.09"><tspan fill="#8c959f">.+\~&amp;+&amp;%--.  +|1 //.~.--&gt;?~0%%&gt;%:? ^/|--\&gt;.&amp;@*&gt;\/@&gt;0#&lt;-&amp;</tspan></tspan>
+<tspan x="16" y="178.31"><tspan fill="#8c959f"> =++*\^#1&lt;^:?:1-&amp;-= *1. 0.@%|*^@-+$0~| ?\/&amp;$$*&lt;/: 0#++=-</tspan></tspan>
+<tspan x="16" y="192.52"><tspan fill="#8c959f">=\#+*  % -&amp; +| @%|-0/#=^-~+^&lt;:**/?\*=??1&lt; ?$^ #-&lt;$++~&gt; .</tspan></tspan>
+<tspan x="16" y="206.74"><tspan fill="#8c959f">/\=^&lt;/&amp;+ ^#&amp;/&lt; -?/$ + 1\-\ **:?&lt;|&lt;^?|0 *&amp;?&amp;^=|?:@&amp;?&gt;.\-0</tspan></tspan>
+<tspan x="16" y="220.96"><tspan fill="#8c959f">&amp;0~ \#\1 #$1\&lt;&amp;@~%&amp;?%=-@?@/=@=:# 0#&lt;&gt;| #\:$/&amp;#\\$&lt;1?#1\=</tspan></tspan>
+<tspan x="16" y="235.17"><tspan fill="#8c959f">-:&gt; $@* $1#==*= #^~^/=&gt;~ @\$ |&lt;$&lt;:1 ~0\0%?@+  @|/^%%+=</tspan></tspan>
+<tspan x="16" y="249.39"><tspan fill="#8c959f">|^+  +%*.= *1  ~/%+ ==\1 @% &amp;*+.%$1#^//=~\ ?&lt;0$&amp;#:*~ /.$</tspan></tspan>
+<tspan x="16" y="263.61"><tspan fill="#8c959f">0 ?\0 ~1 &lt;&amp; $%~ |1  &gt;.~ \&lt;$&amp;&amp; $^ &amp;&gt;&gt;? @-\| ~&gt;%?|/=&lt;~=1^\</tspan></tspan>
+<tspan x="16" y="277.82"><tspan fill="#8c959f">: &amp;/\$*1?=^$~ &gt;+0&lt;- /*=/1#|.-0%*+*@&amp;/| .&lt;::.&amp;%%|? ?-=&gt;*?</tspan></tspan>
+<tspan x="16" y="292.04"><tspan fill="#8c959f">&amp;&gt;  /# ^-?&gt;# ~&gt;&lt;$&gt;~@|@*=.&lt;$&amp;1/1| .%1 :~. @1&gt;&amp;1\ ^=0~^ &gt;\</tspan></tspan>
+<tspan x="16" y="306.26"><tspan fill="#8c959f">?$#*+ .&amp;.?=+.|$=$1-/$@+* &lt;$.^~.&lt;-=:$/  :+| =?\*//-?.0/@</tspan></tspan>
+<tspan x="16" y="320.48"><tspan fill="#8c959f">-?^@#/|?\/\-%%%:: ?&amp;/@@?\+&gt;+|1\. $~^? ~$/$#-:#^\1* &gt;~+=%</tspan></tspan>
+<tspan x="16" y="334.69"><tspan fill="#8c959f">&gt;&amp;+= 1 ^ ^@$@ 1&gt; &gt; $%*| .=* ^*|:=\. =&lt;.@&lt;&gt; ?$^.%&gt; /1~|=$</tspan></tspan>
+<tspan x="16" y="348.91"><tspan fill="#8c959f">~: :1&lt; @=&amp; @/@ 1-# &amp;| &gt;0?&lt;^ ?%1&lt;=#\*&lt;@/ &gt;.*^~1&gt; ..~~%^#1</tspan></tspan>
+<tspan x="16" y="363.13"><tspan fill="#8c959f">0 |#&gt;0&lt;//+&lt;*%.~=*@# ~%*/ 1$.#0 $ &amp;%&amp;&lt;&lt;&amp;=&gt; #*#  + &lt;/0|@ /</tspan></tspan>
+<tspan x="16" y="377.34"><tspan fill="#8c959f">0 ^ 01. &amp;||*=\&lt;*/+&lt;%&lt;^&gt;-&gt;&gt;@.1&gt;**|&amp;#*- +##:*&gt;:^ ^.:.-***?</tspan></tspan>
+<tspan x="16" y="391.56"><tspan fill="#8c959f">@$1|%$&gt; =@0$~.^~\1%#^10^&lt; ~&gt;\-&lt;:1?#%+%00%$  ~&lt;#0 -+0 0.%</tspan></tspan>
+<tspan x="16" y="405.78"><tspan fill="#8c959f">?-#\^0+# #1=#.:|^ :$ .~$~&amp;|*@+&gt;~%@:.:: %*+|1#~&amp;^^11# 0:</tspan></tspan>
+<tspan x="16" y="419.99"><tspan fill="#8c959f"> %-+.|.&gt; .?  &amp; %?/&gt;-0#&amp;&gt;/+&lt;* +~&gt;~ .  &lt;?+&lt;1.&amp;~? @&gt;/@:$0*0</tspan></tspan>
+<tspan x="16" y="434.21"><tspan fill="#8c959f">*&amp;&lt;?#+&amp;&lt; %=%&amp;&amp;&gt;:+~ &lt;&lt;? &lt;-=  &gt;0#$*&lt;//\1  :0 %\ \&gt;\  -%%^0</tspan></tspan>
+<tspan x="16" y="448.43"><tspan fill="#8c959f">:=~* $0&lt; /*0-/. *@-1=../*\ 1\ |%0&lt;&amp;\110&gt;^^-0/&lt;^\+~&gt;-0\$</tspan></tspan>
+<tspan x="16" y="462.65"><tspan fill="#8c959f">&gt;1&gt;&amp;- &amp;-%=1@..11&lt; &gt;\$%?%@/%= 1|*##&amp;^0^ :&lt;1#/&lt;:~  : +@:?</tspan></tspan>
+<tspan x="16" y="476.86"><tspan fill="#8c959f">0~ \*$1 $.1@~1&lt;&lt;|1\&lt;$++%&amp;-^1\$ @1#.~:  &amp;%:1/%&gt;@?+&amp;? &lt;?\$</tspan></tspan>
+</text></g>
+<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.50000;0.51316" dur="8.36s" calcMode="discrete" repeatCount="indefinite"/>
 <tspan x="16" y="64.57"><tspan fill="#C15F3C">              10=*.             -*</tspan></tspan>
 <tspan x="16" y="78.79"><tspan fill="#C15F3C">             &lt;~&gt;$&lt;\&lt;           ^$-=</tspan></tspan>
 <tspan x="16" y="93.00"><tspan fill="#C15F3C">             .--/\001         :&amp;+\/</tspan></tspan>
@@ -1075,7 +1267,7 @@ text, tspan {white-space: pre;}
 <tspan x="16" y="462.65"><tspan fill="#C15F3C">                         $:\&gt;</tspan></tspan>
 <tspan x="16" y="476.86"><tspan fill="#C15F3C"></tspan></tspan>
 </text></g>
-<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.51562;0.53125" dur="7.04s" calcMode="discrete" repeatCount="indefinite"/>
+<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.51316;0.52632" dur="8.36s" calcMode="discrete" repeatCount="indefinite"/>
 <tspan x="16" y="64.57"><tspan fill="#C15F3C">              &lt;1*|1             |.</tspan></tspan>
 <tspan x="16" y="78.79"><tspan fill="#C15F3C">             ?-%&gt;0#&lt;           ||\#</tspan></tspan>
 <tspan x="16" y="93.00"><tspan fill="#C15F3C">             #^*:&amp;?*%         ?^++1</tspan></tspan>
@@ -1107,7 +1299,7 @@ text, tspan {white-space: pre;}
 <tspan x="16" y="462.65"><tspan fill="#C15F3C">                         \+\=</tspan></tspan>
 <tspan x="16" y="476.86"><tspan fill="#C15F3C"></tspan></tspan>
 </text></g>
-<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.53125;0.54688" dur="7.04s" calcMode="discrete" repeatCount="indefinite"/>
+<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.52632;0.53947" dur="8.36s" calcMode="discrete" repeatCount="indefinite"/>
 <tspan x="16" y="64.57"><tspan fill="#C15F3C">              &lt;*~+0             ^/</tspan></tspan>
 <tspan x="16" y="78.79"><tspan fill="#C15F3C">             /^#01|^           ~-1#</tspan></tspan>
 <tspan x="16" y="93.00"><tspan fill="#C15F3C">             %|=&lt;&amp;&amp;/?         %:1-/</tspan></tspan>
@@ -1139,7 +1331,7 @@ text, tspan {white-space: pre;}
 <tspan x="16" y="462.65"><tspan fill="#C15F3C">                         -+\+</tspan></tspan>
 <tspan x="16" y="476.86"><tspan fill="#C15F3C"></tspan></tspan>
 </text></g>
-<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.54688;0.56250" dur="7.04s" calcMode="discrete" repeatCount="indefinite"/>
+<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.53947;0.55263" dur="8.36s" calcMode="discrete" repeatCount="indefinite"/>
 <tspan x="16" y="64.57"><tspan fill="#C15F3C">              1|%\=             ^^</tspan></tspan>
 <tspan x="16" y="78.79"><tspan fill="#C15F3C">             \-|&lt;|&gt;|           .#|1</tspan></tspan>
 <tspan x="16" y="93.00"><tspan fill="#C15F3C">             /\$=+\01         -&amp;#.^</tspan></tspan>
@@ -1171,7 +1363,7 @@ text, tspan {white-space: pre;}
 <tspan x="16" y="462.65"><tspan fill="#C15F3C">                         01=/</tspan></tspan>
 <tspan x="16" y="476.86"><tspan fill="#C15F3C"></tspan></tspan>
 </text></g>
-<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.56250;0.57812" dur="7.04s" calcMode="discrete" repeatCount="indefinite"/>
+<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.55263;0.56579" dur="8.36s" calcMode="discrete" repeatCount="indefinite"/>
 <tspan x="16" y="64.57"><tspan fill="#C15F3C">              0~1#&amp;             0$</tspan></tspan>
 <tspan x="16" y="78.79"><tspan fill="#C15F3C">             -0~&gt;^-.           ^?1~</tspan></tspan>
 <tspan x="16" y="93.00"><tspan fill="#C15F3C">             /.&amp;+0+&amp;+         0&amp;$=&amp;</tspan></tspan>
@@ -1203,7 +1395,7 @@ text, tspan {white-space: pre;}
 <tspan x="16" y="462.65"><tspan fill="#C15F3C">                         +&gt;&lt;#</tspan></tspan>
 <tspan x="16" y="476.86"><tspan fill="#C15F3C"></tspan></tspan>
 </text></g>
-<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.57812;0.59375" dur="7.04s" calcMode="discrete" repeatCount="indefinite"/>
+<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.56579;0.57895" dur="8.36s" calcMode="discrete" repeatCount="indefinite"/>
 <tspan x="16" y="64.57"><tspan fill="#C15F3C">              ~^..=             *.</tspan></tspan>
 <tspan x="16" y="78.79"><tspan fill="#C15F3C">             -^*$1^\           -?/&amp;</tspan></tspan>
 <tspan x="16" y="93.00"><tspan fill="#C15F3C">             &gt;+^:.&gt;&gt;1         =&gt;#\%</tspan></tspan>
@@ -1235,7 +1427,7 @@ text, tspan {white-space: pre;}
 <tspan x="16" y="462.65"><tspan fill="#C15F3C">                         *&lt;0-</tspan></tspan>
 <tspan x="16" y="476.86"><tspan fill="#C15F3C"></tspan></tspan>
 </text></g>
-<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.59375;0.60938" dur="7.04s" calcMode="discrete" repeatCount="indefinite"/>
+<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.57895;0.59211" dur="8.36s" calcMode="discrete" repeatCount="indefinite"/>
 <tspan x="16" y="64.57"><tspan fill="#C15F3C">              .|%\-             .1</tspan></tspan>
 <tspan x="16" y="78.79"><tspan fill="#C15F3C">             |^/#@^#           -&gt;.*</tspan></tspan>
 <tspan x="16" y="93.00"><tspan fill="#C15F3C">             @11|-/^&lt;         /%&amp;#&lt;</tspan></tspan>
@@ -1267,7 +1459,7 @@ text, tspan {white-space: pre;}
 <tspan x="16" y="462.65"><tspan fill="#C15F3C">                         &amp;+~?</tspan></tspan>
 <tspan x="16" y="476.86"><tspan fill="#C15F3C"></tspan></tspan>
 </text></g>
-<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.60938;0.62500" dur="7.04s" calcMode="discrete" repeatCount="indefinite"/>
+<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.59211;0.60526" dur="8.36s" calcMode="discrete" repeatCount="indefinite"/>
 <tspan x="16" y="64.57"><tspan fill="#C15F3C">              &gt;$:&gt;$             %-</tspan></tspan>
 <tspan x="16" y="78.79"><tspan fill="#C15F3C">             $1+?0*:           0*10</tspan></tspan>
 <tspan x="16" y="93.00"><tspan fill="#C15F3C">             :|&gt;.#?&amp;.         %?::=</tspan></tspan>
@@ -1299,7 +1491,7 @@ text, tspan {white-space: pre;}
 <tspan x="16" y="462.65"><tspan fill="#C15F3C">                         *+/|</tspan></tspan>
 <tspan x="16" y="476.86"><tspan fill="#C15F3C"></tspan></tspan>
 </text></g>
-<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.62500;0.64063" dur="7.04s" calcMode="discrete" repeatCount="indefinite"/>
+<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.60526;0.61842" dur="8.36s" calcMode="discrete" repeatCount="indefinite"/>
 <tspan x="16" y="64.57"><tspan fill="#C15F3C">              @\/+&amp;             #@</tspan></tspan>
 <tspan x="16" y="78.79"><tspan fill="#C15F3C">             %#&lt;=@::           ~@+=</tspan></tspan>
 <tspan x="16" y="93.00"><tspan fill="#C15F3C">             :&gt;1@|.-:         0\/1$</tspan></tspan>
@@ -1331,7 +1523,7 @@ text, tspan {white-space: pre;}
 <tspan x="16" y="462.65"><tspan fill="#C15F3C">                         ^+^0</tspan></tspan>
 <tspan x="16" y="476.86"><tspan fill="#C15F3C"></tspan></tspan>
 </text></g>
-<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.64062;0.65625" dur="7.04s" calcMode="discrete" repeatCount="indefinite"/>
+<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.61842;0.63158" dur="8.36s" calcMode="discrete" repeatCount="indefinite"/>
 <tspan x="16" y="64.57"><tspan fill="#C15F3C">              %1~|=             *~</tspan></tspan>
 <tspan x="16" y="78.79"><tspan fill="#C15F3C">             &lt;=1&gt;@:/           -$^1</tspan></tspan>
 <tspan x="16" y="93.00"><tspan fill="#C15F3C">             0|&lt;-$$@&lt;         &gt;^*^&lt;</tspan></tspan>
@@ -1363,7 +1555,7 @@ text, tspan {white-space: pre;}
 <tspan x="16" y="462.65"><tspan fill="#C15F3C">                         $~0&gt;</tspan></tspan>
 <tspan x="16" y="476.86"><tspan fill="#C15F3C"></tspan></tspan>
 </text></g>
-<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.65625;0.67188" dur="7.04s" calcMode="discrete" repeatCount="indefinite"/>
+<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.63158;0.64474" dur="8.36s" calcMode="discrete" repeatCount="indefinite"/>
 <tspan x="16" y="64.57"><tspan fill="#C15F3C">              ~?%=&gt;             %?</tspan></tspan>
 <tspan x="16" y="78.79"><tspan fill="#C15F3C">             \:&amp;^%#*           #==$</tspan></tspan>
 <tspan x="16" y="93.00"><tspan fill="#C15F3C">             #0&gt;+.-&lt;1         -=#%*</tspan></tspan>
@@ -1395,7 +1587,7 @@ text, tspan {white-space: pre;}
 <tspan x="16" y="462.65"><tspan fill="#C15F3C">                         =*.@</tspan></tspan>
 <tspan x="16" y="476.86"><tspan fill="#C15F3C"></tspan></tspan>
 </text></g>
-<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.67188;0.68750" dur="7.04s" calcMode="discrete" repeatCount="indefinite"/>
+<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.64474;0.65789" dur="8.36s" calcMode="discrete" repeatCount="indefinite"/>
 <tspan x="16" y="64.57"><tspan fill="#C15F3C">              \~.|*             00</tspan></tspan>
 <tspan x="16" y="78.79"><tspan fill="#C15F3C">             ?+1*&gt;:1           ++:&amp;</tspan></tspan>
 <tspan x="16" y="93.00"><tspan fill="#C15F3C">             |/&amp;~%&gt;-:         $^#11</tspan></tspan>
@@ -1427,7 +1619,7 @@ text, tspan {white-space: pre;}
 <tspan x="16" y="462.65"><tspan fill="#C15F3C">                         ^%+|</tspan></tspan>
 <tspan x="16" y="476.86"><tspan fill="#C15F3C"></tspan></tspan>
 </text></g>
-<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.68750;0.70312" dur="7.04s" calcMode="discrete" repeatCount="indefinite"/>
+<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.65789;0.67105" dur="8.36s" calcMode="discrete" repeatCount="indefinite"/>
 <tspan x="16" y="64.57"><tspan fill="#C15F3C">              ++|.%             @%</tspan></tspan>
 <tspan x="16" y="78.79"><tspan fill="#C15F3C">             &lt;1\|.+:           +\|=</tspan></tspan>
 <tspan x="16" y="93.00"><tspan fill="#C15F3C">             -0/^|@|&amp;         ^|.&amp;1</tspan></tspan>
@@ -1459,7 +1651,7 @@ text, tspan {white-space: pre;}
 <tspan x="16" y="462.65"><tspan fill="#C15F3C">                         #0#\</tspan></tspan>
 <tspan x="16" y="476.86"><tspan fill="#C15F3C"></tspan></tspan>
 </text></g>
-<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.70312;0.71875" dur="7.04s" calcMode="discrete" repeatCount="indefinite"/>
+<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.67105;0.68421" dur="8.36s" calcMode="discrete" repeatCount="indefinite"/>
 <tspan x="16" y="64.57"><tspan fill="#C15F3C">              ^@?#&gt;             %#</tspan></tspan>
 <tspan x="16" y="78.79"><tspan fill="#C15F3C">             /#%0^&gt;@           ..+-</tspan></tspan>
 <tspan x="16" y="93.00"><tspan fill="#C15F3C">             /^+^&lt;..$         +$#:&gt;</tspan></tspan>
@@ -1491,7 +1683,7 @@ text, tspan {white-space: pre;}
 <tspan x="16" y="462.65"><tspan fill="#C15F3C">                         .*.&amp;</tspan></tspan>
 <tspan x="16" y="476.86"><tspan fill="#C15F3C"></tspan></tspan>
 </text></g>
-<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.71875;0.73438" dur="7.04s" calcMode="discrete" repeatCount="indefinite"/>
+<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.68421;0.69737" dur="8.36s" calcMode="discrete" repeatCount="indefinite"/>
 <tspan x="16" y="64.57"><tspan fill="#C15F3C">              =$-&amp;&lt;             |#</tspan></tspan>
 <tspan x="16" y="78.79"><tspan fill="#C15F3C">             @&amp;=#1::           .&gt;%^</tspan></tspan>
 <tspan x="16" y="93.00"><tspan fill="#C15F3C">             &amp;=.1*=0%         1?:~@</tspan></tspan>
@@ -1523,7 +1715,7 @@ text, tspan {white-space: pre;}
 <tspan x="16" y="462.65"><tspan fill="#C15F3C">                         =1.-</tspan></tspan>
 <tspan x="16" y="476.86"><tspan fill="#C15F3C"></tspan></tspan>
 </text></g>
-<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.73438;0.75000" dur="7.04s" calcMode="discrete" repeatCount="indefinite"/>
+<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.69737;0.71053" dur="8.36s" calcMode="discrete" repeatCount="indefinite"/>
 <tspan x="16" y="64.57"><tspan fill="#C15F3C">              :@\\-             @=</tspan></tspan>
 <tspan x="16" y="78.79"><tspan fill="#C15F3C">             &gt;@*&gt;?1&lt;           @\?\</tspan></tspan>
 <tspan x="16" y="93.00"><tspan fill="#C15F3C">             $\@&amp;%-0%         #.*/0</tspan></tspan>
@@ -1555,7 +1747,103 @@ text, tspan {white-space: pre;}
 <tspan x="16" y="462.65"><tspan fill="#C15F3C">                         ^1|$</tspan></tspan>
 <tspan x="16" y="476.86"><tspan fill="#C15F3C"></tspan></tspan>
 </text></g>
-<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.75000;0.76563" dur="7.04s" calcMode="discrete" repeatCount="indefinite"/>
+<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.71053;0.72368" dur="8.36s" calcMode="discrete" repeatCount="indefinite"/>
+<tspan x="16" y="64.57"><tspan fill="#8c959f">.~= ? # .&gt; :&lt; &gt;0:0 @= 0.: |  &amp;0  |+.   1  ^*?&amp;  &gt;~   |</tspan></tspan>
+<tspan x="16" y="78.79"><tspan fill="#8c959f">  ^1&gt;&gt;?     * ^    \%   =|   %0/ -| |  +~ = | % @      %</tspan></tspan>
+<tspan x="16" y="93.00"><tspan fill="#8c959f">  $:      .::&gt;1 @    &amp; =* ?#  |  ? #%&lt; $     ?    |  &amp;??</tspan></tspan>
+<tspan x="16" y="107.22"><tspan fill="#8c959f">&lt;  ^~&amp;#  &lt;~ %@ % 00       $# +%*$1 1&gt;- $-%^1. # \-~#|  %</tspan></tspan>
+<tspan x="16" y="121.44"><tspan fill="#8c959f">=? -   0&lt;   ? 0  &lt; $1  -$ $/$    &amp;. +1&gt; |~&amp;*=    ==  + $</tspan></tspan>
+<tspan x="16" y="135.65"><tspan fill="#8c959f">  &lt; &gt;^  .      %   &amp;  \^| &gt; ^  ^* .      @  \    #?   1&gt;</tspan></tspan>
+<tspan x="16" y="149.87"><tspan fill="#8c959f"> &gt; +  $|    &amp;:-+/     :.\|       &lt;  /.     .:</tspan></tspan>
+<tspan x="16" y="164.09"><tspan fill="#8c959f">  * /     | ?  &gt;| . &amp;+ - #&amp; :  +   1:&lt;.  *   ?$ % #~?</tspan></tspan>
+<tspan x="16" y="178.31"><tspan fill="#8c959f">   ?.# &gt;@:/  = &gt; ^1 &amp;1+  0 ^@\  0     :?#  //  :  &lt;  .</tspan></tspan>
+<tspan x="16" y="192.52"><tspan fill="#8c959f">-: $ &lt;%  0    &amp;       % @    *  +&gt;&lt;   +  |#? / /  @= =:</tspan></tspan>
+<tspan x="16" y="206.74"><tspan fill="#8c959f">01::1 &lt; &lt;0 @ |&gt;$~    0.0~/.0&gt;   % &amp;.   &lt;+*   \ *+$ 00&gt;</tspan></tspan>
+<tspan x="16" y="220.96"><tspan fill="#8c959f"> .\\* \/ : *  :&gt;  @= |  */  .&amp;?01\    =$  0*\ @  &amp;</tspan></tspan>
+<tspan x="16" y="235.17"><tspan fill="#8c959f">0   /   *    :?=# =  /&lt;$?  ?    +   - ?# * + /        :</tspan></tspan>
+<tspan x="16" y="249.39"><tspan fill="#8c959f"> = @0 @%        ? 1  0    .-/^$1     @     /?=   ?0  .</tspan></tspan>
+<tspan x="16" y="263.61"><tspan fill="#8c959f">:&lt;  *#&lt;=% :   1 &amp; *   |%.$  | &gt;^ .  $/  -*@  &lt; /=  \1  &lt;</tspan></tspan>
+<tspan x="16" y="277.82"><tspan fill="#8c959f">%    &gt;      ~   :1  =:  $ =&lt;   --#/   &gt;  .        \+&lt;</tspan></tspan>
+<tspan x="16" y="292.04"><tspan fill="#8c959f">^  *=&amp;#  0$ /=@# #+ : \#@#$@+ 1==^/      \/  .       0^&amp;</tspan></tspan>
+<tspan x="16" y="306.26"><tspan fill="#8c959f"> /:~ -  *@*0  /  /     \--- +%  /     %. +&gt; :     | &gt;</tspan></tspan>
+<tspan x="16" y="320.48"><tspan fill="#8c959f">^      1  &amp;-@ &amp;     ~@ #   &gt;1?  : 0 + &gt;  ?  0&gt;|^/ \</tspan></tspan>
+<tspan x="16" y="334.69"><tspan fill="#8c959f">     ^ ||&amp; &lt;     =$   ^0   =   &gt;.*   | ^#   1  #\= &lt;</tspan></tspan>
+<tspan x="16" y="348.91"><tspan fill="#8c959f">&gt;     ~  ~0.     @   :  \           -     /  /   ^=.</tspan></tspan>
+<tspan x="16" y="363.13"><tspan fill="#8c959f">   /?  &lt;&gt;  + |:&lt; ~  -=. :@ =&gt;@  \   /1*1 #     &gt;  /    .</tspan></tspan>
+<tspan x="16" y="377.34"><tspan fill="#8c959f">    =&amp;     -  #   0$&lt;  0 * #|\~ : \1  0  ?.~   |  /   |\</tspan></tspan>
+<tspan x="16" y="391.56"><tspan fill="#8c959f">?   @  &lt;^0  &gt;= /  ^  ^--&gt;#+  .  # =1 $ ^  $-^ *  #* =#?</tspan></tspan>
+<tspan x="16" y="405.78"><tspan fill="#8c959f">+  = &lt; |  -0&gt; $   1~ 1==       #*^ &amp;- : *&amp;^^^$.@$  $   &gt;</tspan></tspan>
+<tspan x="16" y="419.99"><tspan fill="#8c959f">        # +       = ~|*&amp; &lt; @  .  &amp; / #  | -?? **  0  $^\</tspan></tspan>
+<tspan x="16" y="434.21"><tspan fill="#8c959f"> &amp; @@  +#^      :?  ?^      +  ~= % +0   ^ .    =+0*++</tspan></tspan>
+<tspan x="16" y="448.43"><tspan fill="#8c959f">/1~ #    =   $ 1&amp;  \.:.*=0$  1# |*: @  =: @ ? 1|  -    /</tspan></tspan>
+<tspan x="16" y="462.65"><tspan fill="#8c959f">1  1  &lt;/ # @@               #  0 ?&gt; |  \ %    \@ ?.   &gt;</tspan></tspan>
+<tspan x="16" y="476.86"><tspan fill="#8c959f">&lt;    @&amp; 0*    ~    #   /~ &amp;0= &gt;&lt; =   -%     &lt;   |#=%~  @</tspan></tspan>
+</text></g>
+<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.72368;0.73684" dur="8.36s" calcMode="discrete" repeatCount="indefinite"/>
+<tspan x="16" y="64.57"><tspan fill="#8c959f">:= |=%  0  0@ ..~@ 1 #=/00&lt;|&lt; &amp;1  % *=  ^* ? ^  0~  #@=@</tspan></tspan>
+<tspan x="16" y="78.79"><tspan fill="#8c959f">$ $ +&amp;:&lt; &lt;~0 \|-#     /|=^\@ #0: &gt; -%  @&amp;? %1 | *|0/ |&gt;?</tspan></tspan>
+<tspan x="16" y="93.00"><tspan fill="#8c959f">/&gt;#  =.0^ &lt;\%|  =  % -*%#0~0=/&amp; * ^ 0\.~=&lt;~  / =  ^@ = &amp;</tspan></tspan>
+<tspan x="16" y="107.22"><tspan fill="#8c959f"> $ ^&lt;&amp;%*&lt;   &lt;+1 *^:|   +-=%| &lt;@1  ? -:.\?~*?1=+   @$ 1</tspan></tspan>
+<tspan x="16" y="121.44"><tspan fill="#8c959f">~*    =@:&lt; .  +   ?~&lt;&amp; @:&gt;#@+ /?\&gt;?=|0*-=|:&gt;   &lt;~ -&gt; -:|</tspan></tspan>
+<tspan x="16" y="135.65"><tspan fill="#8c959f"> /   *$0^1#      //&gt;^.: %$^&lt;   \1 0 $  -*%=&amp;%&lt; + #0 &amp;&gt;</tspan></tspan>
+<tspan x="16" y="149.87"><tspan fill="#8c959f">= : %=   $/#$* ~1:~&amp;01  1   \&gt;\|\?\&lt; * ~1 :- @%+@ * # .$</tspan></tspan>
+<tspan x="16" y="164.09"><tspan fill="#8c959f"> &lt;~@$\  $% &lt; &gt;  0 1 &amp; %$| %&gt;#  / #&lt;. ^:  #&amp; %%| ^ /@   ^</tspan></tspan>
+<tspan x="16" y="178.31"><tspan fill="#8c959f">|. =#*+&amp;.  $=#=0~  1/&gt;*= #&lt;  - |  .  |*+  #  0%?&gt; &gt;: 0 &gt;</tspan></tspan>
+<tspan x="16" y="192.52"><tspan fill="#8c959f"> \~   &gt;%|0&gt;$ =:~\~. 0:~ #1   - 1 ~. ~|\.&amp; /0&lt;\1  \   &lt;$</tspan></tspan>
+<tspan x="16" y="206.74"><tspan fill="#8c959f">@%.%&lt;&gt;  *0&lt;  = =.&gt; &lt;|@%0\^ . +  .&lt;/$:%&lt; \:  @|~0   .#  ?</tspan></tspan>
+<tspan x="16" y="220.96"><tspan fill="#8c959f">= .# ~# ~^&lt;0 %&lt; &gt; &lt; 0.:% :1  1 / @0@ |= ^ = %  ^?|/%  /$</tspan></tspan>
+<tspan x="16" y="235.17"><tspan fill="#8c959f">    + ~=&amp;&gt;@/  ? ~.:\= : .  +::  ? +      @\ %|&amp;&amp;?-&lt; @? %</tspan></tspan>
+<tspan x="16" y="249.39"><tspan fill="#8c959f"> ^    =  /&amp;&amp; 1./ #   : 1  \&lt; @&amp; # /% + \: @: + /|0+&lt; \%$</tspan></tspan>
+<tspan x="16" y="263.61"><tspan fill="#8c959f">.*&gt;1 --   #| &lt;&gt;\    1#?  - &gt;:0@ -=0@&lt;?  &lt;&gt; -11~&amp; %  ~\=</tspan></tspan>
+<tspan x="16" y="277.82"><tspan fill="#8c959f">|$1:   @|+   \  .%*1&amp;@  ~ ..*%*?&gt;$|?&gt;  ~%    / %*|&gt;$ +|#</tspan></tspan>
+<tspan x="16" y="292.04"><tspan fill="#8c959f">|/ .| .?@^  # . ?+&gt;  &amp;1&lt;?   \.&lt;? \ ^  1 /=   +0 0&amp;%&gt;%&gt;&gt;</tspan></tspan>
+<tspan x="16" y="306.26"><tspan fill="#8c959f">~@-0&gt; &gt;|&gt;  1 1 @/+|%~~ &lt;^  *@= @+&gt;#1-%&lt;  =@+$  00-1^01\</tspan></tspan>
+<tspan x="16" y="320.48"><tspan fill="#8c959f">= =/?   %: &lt;% &gt;&lt;+%  \=$   #&amp; :?  =. 1   &lt;*@-?  &amp;.|~  &lt;&amp;?</tspan></tspan>
+<tspan x="16" y="334.69"><tspan fill="#8c959f">  %#  @* :.\  $ .&lt;%  #    : ^ 1%#+-\^%\%\?\ 1/? ^&lt; :&gt; \</tspan></tspan>
+<tspan x="16" y="348.91"><tspan fill="#8c959f"> $$@0+-+ ~ 1~ +&amp; ~&gt; \ &amp; /=*@   % |$$-%=::  +  =*  ~:+ ^~</tspan></tspan>
+<tspan x="16" y="363.13"><tspan fill="#8c959f">  \ &lt;@  ..*&amp;  ~^- /&lt;#&lt; \# ^?.-= . 0^  &gt; &amp;^   =  - ?  \:|</tspan></tspan>
+<tspan x="16" y="377.34"><tspan fill="#8c959f">#&gt; \%^./*= @&lt; #= -&amp;~0@# $0 ~&amp;0&gt;@+ 0-/# -=##*0 %?+1=~ ~@0</tspan></tspan>
+<tspan x="16" y="391.56"><tspan fill="#8c959f">$.$ :    0|+\ ~&amp;0 &gt;- -  ^   :   ~  ? ?   %&amp;%:0| &gt; *: &gt;</tspan></tspan>
+<tspan x="16" y="405.78"><tspan fill="#8c959f">  &amp;1 $   |* @~= &lt; +::$|.&lt;$- @ $1 \ |  ^$=^#.% @ 1% #.&amp;-</tspan></tspan>
+<tspan x="16" y="419.99"><tspan fill="#8c959f">&amp; + :|  $ ^? ~ \ .1  #&lt; =1^&gt; . &gt;1  -^ &amp;  ++.*@  \1:  &gt;\$</tspan></tspan>
+<tspan x="16" y="434.21"><tspan fill="#8c959f"> -^ 0 &lt;= &gt;  /\@/.%+@/     $&lt; ^&gt; %\1&gt;  1^ -*%$? ~ @=@ : \</tspan></tspan>
+<tspan x="16" y="448.43"><tspan fill="#8c959f">/1=% 0$=  :   =^~   &gt;$-+-.:=&lt; %| $ #%&gt; ?#%.\^  /$  %&gt;.~0</tspan></tspan>
+<tspan x="16" y="462.65"><tspan fill="#8c959f">+\  ?  -#* &gt;  1 &amp; * = \\+/$ 1   $\0 |$       0|&lt;  -/ \</tspan></tspan>
+<tspan x="16" y="476.86"><tspan fill="#8c959f">~%&lt;     ?&gt;?% ~ # : /: .~|1.=  &gt;&gt;0\%  &amp; $*::&gt;0 @=\ /-?  @</tspan></tspan>
+</text></g>
+<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.73684;0.75000" dur="8.36s" calcMode="discrete" repeatCount="indefinite"/>
+<tspan x="16" y="64.57"><tspan fill="#8c959f"> :1~#:=0.?~#$=&amp;0%/? 1\+%-$@0~&lt;&gt;$  1+-1 &amp;~&amp;-|=#.=\&gt;@%*-?&lt;</tspan></tspan>
+<tspan x="16" y="78.79"><tspan fill="#8c959f">$1.&amp;*$$: &amp;@~?^:&lt; ~0|+  |*=?..^  |0&lt;-/~  | $- ^&amp;? ^@?~@$#</tspan></tspan>
+<tspan x="16" y="93.00"><tspan fill="#8c959f">#~-1  &amp;\? * &gt;#/+$\/ ^$&lt;:$1 -\?@^/?^ #^:\:%1&amp;%+ ?~0 ~.=~|</tspan></tspan>
+<tspan x="16" y="107.22"><tspan fill="#8c959f">#&amp;=  ^\\|0&gt;%:|%?+?&gt;0#@\%@@?- &gt;&amp;.+/|&lt;~% ^:^#1$%% &gt;\- / &lt;@</tspan></tspan>
+<tspan x="16" y="121.44"><tspan fill="#8c959f">0/%+&gt; 0=  ~+# ~^\&lt;&gt;&gt;|~&amp;/11&amp;&lt;@^^ + *%@&amp;11$  #0~ %#$+$.%&amp;</tspan></tspan>
+<tspan x="16" y="135.65"><tspan fill="#8c959f">:\:*/1/&lt;  &lt; 11&gt;:^ $@@|%0|# -&gt;??=&amp;#&amp;#\%*&amp;-\%#/0%~:#\\|--/</tspan></tspan>
+<tspan x="16" y="149.87"><tspan fill="#8c959f">$|%^@/&lt;&amp;&gt;|1+ #= %&amp;1+ ==~. 0. ^1 #///- *.+\/%1$ ..=:$ 0#\</tspan></tspan>
+<tspan x="16" y="164.09"><tspan fill="#8c959f">&gt; ^$&gt;? 1=1*.?-:$1:- -&amp; :&amp;&gt; *|1= =$ ^ 0==1^^-%&gt;\=/&lt; ~:?@/</tspan></tspan>
+<tspan x="16" y="178.31"><tspan fill="#8c959f">~?   @~=# =.1&gt; $:&amp;^&amp; %1:#@&gt; #?  ^ 1\/&lt;  ?^ ^0 +&gt;#?~#1\~~</tspan></tspan>
+<tspan x="16" y="192.52"><tspan fill="#8c959f">^ ? : 1.&amp;$ $#@01 =:\?&lt; +$0&lt;1#*$ *= .$%1@&amp;  %*#~&amp;1+=.+&gt;:-</tspan></tspan>
+<tspan x="16" y="206.74"><tspan fill="#8c959f">/&gt; |1= $&lt;+?&gt;- ^|^&gt; ~+~1&amp; 1$^--@ &amp; =:^\|\*| $*.&gt;&lt;?1&lt; $~+:</tspan></tspan>
+<tspan x="16" y="220.96"><tspan fill="#8c959f"> 0@-@@1 0&lt; @ &amp; /|\: @*?.%0..=%@&amp;  ~\|&lt; \ &lt;/\0  -?.#=&gt;%\</tspan></tspan>
+<tspan x="16" y="235.17"><tspan fill="#8c959f">*1@+\ +?:+=00&lt;-^&lt;  @@~100- ~|^+~\\^0||%| *&amp;#. 1&lt;\# ?@ \*</tspan></tspan>
+<tspan x="16" y="249.39"><tspan fill="#8c959f">\@&gt;\|+&gt;%^  //  ~% =*--|+0&amp;&amp;%%\ =??.~%\$ ^&lt;1-#=|-=&gt;\@ :^+</tspan></tspan>
+<tspan x="16" y="263.61"><tspan fill="#8c959f"> \ -~/=%~ #$+&lt;1|%#0&lt;/?%/&lt;0  %@ =1^##%$ /.~# @ :^|&amp;/ @. |</tspan></tspan>
+<tspan x="16" y="277.82"><tspan fill="#8c959f">  =-&lt;*@ 0 $1 #&amp;@&lt;:&amp;|&amp;-&gt;&lt;=1@* +$~  -@&amp; /^$ ~1/?&lt;:1^?=&gt;\/</tspan></tspan>
+<tspan x="16" y="292.04"><tspan fill="#8c959f"> : \:$:&amp;#@1|&amp;? &gt;??~^@+.~1|#&lt;&lt;0%1&lt;\%-*%+  &amp; -+ ~-&lt;/+%@$ &lt;</tspan></tspan>
+<tspan x="16" y="306.26"><tspan fill="#8c959f">&amp;.-&amp;&gt; .+#*|+@\1&amp;0\*^&lt;~$ 0^..:0~$^/\~ 1&lt;$ @ #*10*@:1^^:&lt;@</tspan></tspan>
+<tspan x="16" y="320.48"><tspan fill="#8c959f">-~&amp;$+ /&amp;&gt; .1#&lt; \.@^ 0^: / @:^1*:| **&amp;#\+\\/:\%?+&amp;$|+ ?=/</tspan></tspan>
+<tspan x="16" y="334.69"><tspan fill="#8c959f">:$+ $+\1||*~. | &gt;::&amp;?*1?@ .=^0. * |#$$? /?: + :|0:~ 0/ &lt;</tspan></tspan>
+<tspan x="16" y="348.91"><tspan fill="#8c959f">##&lt;||\&amp;@ $:%|&gt;=|?/&gt;&gt; ~\.-0=?+ +^.+-?~.+.:  &amp;&amp;=?0$|#|^  ~</tspan></tspan>
+<tspan x="16" y="363.13"><tspan fill="#8c959f">%&gt;1&amp;+%&amp; &amp;%^ $ .=&gt;*1$?:?*&lt; --?.#.   *=  \:  ?*-&amp;&gt;/#=1-&lt; +</tspan></tspan>
+<tspan x="16" y="377.34"><tspan fill="#8c959f">&lt;\?\# %.. 0?\@-$.- &gt;~&amp;%#.@ %&gt;@*&gt;&gt;=#$&lt;*=|0\=&amp;\-~~=~$~@. ^</tspan></tspan>
+<tspan x="16" y="391.56"><tspan fill="#8c959f">%|1%0|1&gt;\%&lt;&lt;@  -&lt;@ *   1+- ** =-^* &gt;:+::0 |$&gt; :@/$^^^0&gt;</tspan></tspan>
+<tspan x="16" y="405.78"><tspan fill="#8c959f">~-=^^^/ :+&gt;&amp;+--&amp;?=$-#%&gt;.*1@ 1&amp;=&gt;&amp;.0&lt;$&lt;+~/:&amp;%* @#|:?:&amp;+1-</tspan></tspan>
+<tspan x="16" y="419.99"><tspan fill="#8c959f">=: ::$1&amp;.&lt;&amp;^1??|&gt;1 &lt;+%+.=%&lt;$ $&gt;&gt;?1\&gt;&gt;0..&gt;~$ / *&amp;\:$$%? &amp;</tspan></tspan>
+<tspan x="16" y="434.21"><tspan fill="#8c959f">@$^ |&gt;&lt;$&amp;?&gt;$+^~#% %/-=$^-&amp;+\1@  *=/+/@ -^   ^&lt; +--\ 0.1=</tspan></tspan>
+<tspan x="16" y="448.43"><tspan fill="#8c959f">0&gt;#^=*+0$/@-^\\|&amp;.? &lt;?.&lt;&gt;\.1 1 *#%-@|+*% 1&lt;$&gt;&lt;~&amp;1| #.^ ~</tspan></tspan>
+<tspan x="16" y="462.65"><tspan fill="#8c959f">+ $&lt;&gt;^?*$% ^#&amp;&lt;. : %^ :. ~|* &amp;- $  &lt;@-.~*&lt;/&gt;:- 0-$$&gt;#~@@</tspan></tspan>
+<tspan x="16" y="476.86"><tspan fill="#8c959f">= ~% ?-+~-$#0~.?$%/-\+:&lt;$ -#..~/&lt;&amp;$*#-/?./+&amp;&amp;*&lt;/@%&amp;+$$%&amp;</tspan></tspan>
+</text></g>
+<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.75000;0.76316" dur="8.36s" calcMode="discrete" repeatCount="indefinite"/>
 <tspan x="16" y="64.57"><tspan fill="#34A853">              </tspan><tspan fill="#4285F4">                            </tspan><tspan fill="#EA4335"></tspan></tspan>
 <tspan x="16" y="78.79"><tspan fill="#34A853">               </tspan><tspan fill="#4285F4">                          </tspan><tspan fill="#EA4335"></tspan></tspan>
 <tspan x="16" y="93.00"><tspan fill="#34A853">                </tspan><tspan fill="#4285F4">           &lt;^           </tspan><tspan fill="#EA4335"></tspan></tspan>
@@ -1587,7 +1875,7 @@ text, tspan {white-space: pre;}
 <tspan x="16" y="462.65"><tspan fill="#34A853">               </tspan><tspan fill="#FBBC05">                          </tspan><tspan fill="#EA4335"></tspan></tspan>
 <tspan x="16" y="476.86"><tspan fill="#34A853">              </tspan><tspan fill="#FBBC05">                            </tspan><tspan fill="#EA4335"></tspan></tspan>
 </text></g>
-<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.76563;0.78125" dur="7.04s" calcMode="discrete" repeatCount="indefinite"/>
+<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.76316;0.77632" dur="8.36s" calcMode="discrete" repeatCount="indefinite"/>
 <tspan x="16" y="64.57"><tspan fill="#34A853">              </tspan><tspan fill="#4285F4">                            </tspan><tspan fill="#EA4335"></tspan></tspan>
 <tspan x="16" y="78.79"><tspan fill="#34A853">               </tspan><tspan fill="#4285F4">                          </tspan><tspan fill="#EA4335"></tspan></tspan>
 <tspan x="16" y="93.00"><tspan fill="#34A853">                </tspan><tspan fill="#4285F4">           ?&amp;           </tspan><tspan fill="#EA4335"></tspan></tspan>
@@ -1619,7 +1907,7 @@ text, tspan {white-space: pre;}
 <tspan x="16" y="462.65"><tspan fill="#34A853">               </tspan><tspan fill="#FBBC05">                          </tspan><tspan fill="#EA4335"></tspan></tspan>
 <tspan x="16" y="476.86"><tspan fill="#34A853">              </tspan><tspan fill="#FBBC05">                            </tspan><tspan fill="#EA4335"></tspan></tspan>
 </text></g>
-<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.78125;0.79688" dur="7.04s" calcMode="discrete" repeatCount="indefinite"/>
+<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.77632;0.78947" dur="8.36s" calcMode="discrete" repeatCount="indefinite"/>
 <tspan x="16" y="64.57"><tspan fill="#34A853">              </tspan><tspan fill="#4285F4">                            </tspan><tspan fill="#EA4335"></tspan></tspan>
 <tspan x="16" y="78.79"><tspan fill="#34A853">               </tspan><tspan fill="#4285F4">                          </tspan><tspan fill="#EA4335"></tspan></tspan>
 <tspan x="16" y="93.00"><tspan fill="#34A853">                </tspan><tspan fill="#4285F4">           |:           </tspan><tspan fill="#EA4335"></tspan></tspan>
@@ -1651,7 +1939,7 @@ text, tspan {white-space: pre;}
 <tspan x="16" y="462.65"><tspan fill="#34A853">               </tspan><tspan fill="#FBBC05">                          </tspan><tspan fill="#EA4335"></tspan></tspan>
 <tspan x="16" y="476.86"><tspan fill="#34A853">              </tspan><tspan fill="#FBBC05">                            </tspan><tspan fill="#EA4335"></tspan></tspan>
 </text></g>
-<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.79688;0.81250" dur="7.04s" calcMode="discrete" repeatCount="indefinite"/>
+<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.78947;0.80263" dur="8.36s" calcMode="discrete" repeatCount="indefinite"/>
 <tspan x="16" y="64.57"><tspan fill="#34A853">              </tspan><tspan fill="#4285F4">                            </tspan><tspan fill="#EA4335"></tspan></tspan>
 <tspan x="16" y="78.79"><tspan fill="#34A853">               </tspan><tspan fill="#4285F4">                          </tspan><tspan fill="#EA4335"></tspan></tspan>
 <tspan x="16" y="93.00"><tspan fill="#34A853">                </tspan><tspan fill="#4285F4">           .*           </tspan><tspan fill="#EA4335"></tspan></tspan>
@@ -1683,7 +1971,7 @@ text, tspan {white-space: pre;}
 <tspan x="16" y="462.65"><tspan fill="#34A853">               </tspan><tspan fill="#FBBC05">                          </tspan><tspan fill="#EA4335"></tspan></tspan>
 <tspan x="16" y="476.86"><tspan fill="#34A853">              </tspan><tspan fill="#FBBC05">                            </tspan><tspan fill="#EA4335"></tspan></tspan>
 </text></g>
-<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.81250;0.82813" dur="7.04s" calcMode="discrete" repeatCount="indefinite"/>
+<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.80263;0.81579" dur="8.36s" calcMode="discrete" repeatCount="indefinite"/>
 <tspan x="16" y="64.57"><tspan fill="#34A853">              </tspan><tspan fill="#4285F4">                            </tspan><tspan fill="#EA4335"></tspan></tspan>
 <tspan x="16" y="78.79"><tspan fill="#34A853">               </tspan><tspan fill="#4285F4">                          </tspan><tspan fill="#EA4335"></tspan></tspan>
 <tspan x="16" y="93.00"><tspan fill="#34A853">                </tspan><tspan fill="#4285F4">           &amp;0           </tspan><tspan fill="#EA4335"></tspan></tspan>
@@ -1715,7 +2003,7 @@ text, tspan {white-space: pre;}
 <tspan x="16" y="462.65"><tspan fill="#34A853">               </tspan><tspan fill="#FBBC05">                          </tspan><tspan fill="#EA4335"></tspan></tspan>
 <tspan x="16" y="476.86"><tspan fill="#34A853">              </tspan><tspan fill="#FBBC05">                            </tspan><tspan fill="#EA4335"></tspan></tspan>
 </text></g>
-<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.82812;0.84375" dur="7.04s" calcMode="discrete" repeatCount="indefinite"/>
+<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.81579;0.82895" dur="8.36s" calcMode="discrete" repeatCount="indefinite"/>
 <tspan x="16" y="64.57"><tspan fill="#34A853">              </tspan><tspan fill="#4285F4">                            </tspan><tspan fill="#EA4335"></tspan></tspan>
 <tspan x="16" y="78.79"><tspan fill="#34A853">               </tspan><tspan fill="#4285F4">                          </tspan><tspan fill="#EA4335"></tspan></tspan>
 <tspan x="16" y="93.00"><tspan fill="#34A853">                </tspan><tspan fill="#4285F4">           .0           </tspan><tspan fill="#EA4335"></tspan></tspan>
@@ -1747,7 +2035,7 @@ text, tspan {white-space: pre;}
 <tspan x="16" y="462.65"><tspan fill="#34A853">               </tspan><tspan fill="#FBBC05">                          </tspan><tspan fill="#EA4335"></tspan></tspan>
 <tspan x="16" y="476.86"><tspan fill="#34A853">              </tspan><tspan fill="#FBBC05">                            </tspan><tspan fill="#EA4335"></tspan></tspan>
 </text></g>
-<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.84375;0.85938" dur="7.04s" calcMode="discrete" repeatCount="indefinite"/>
+<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.82895;0.84211" dur="8.36s" calcMode="discrete" repeatCount="indefinite"/>
 <tspan x="16" y="64.57"><tspan fill="#34A853">              </tspan><tspan fill="#4285F4">                            </tspan><tspan fill="#EA4335"></tspan></tspan>
 <tspan x="16" y="78.79"><tspan fill="#34A853">               </tspan><tspan fill="#4285F4">                          </tspan><tspan fill="#EA4335"></tspan></tspan>
 <tspan x="16" y="93.00"><tspan fill="#34A853">                </tspan><tspan fill="#4285F4">           #$           </tspan><tspan fill="#EA4335"></tspan></tspan>
@@ -1779,7 +2067,7 @@ text, tspan {white-space: pre;}
 <tspan x="16" y="462.65"><tspan fill="#34A853">               </tspan><tspan fill="#FBBC05">                          </tspan><tspan fill="#EA4335"></tspan></tspan>
 <tspan x="16" y="476.86"><tspan fill="#34A853">              </tspan><tspan fill="#FBBC05">                            </tspan><tspan fill="#EA4335"></tspan></tspan>
 </text></g>
-<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.85938;0.87500" dur="7.04s" calcMode="discrete" repeatCount="indefinite"/>
+<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.84211;0.85526" dur="8.36s" calcMode="discrete" repeatCount="indefinite"/>
 <tspan x="16" y="64.57"><tspan fill="#34A853">              </tspan><tspan fill="#4285F4">                            </tspan><tspan fill="#EA4335"></tspan></tspan>
 <tspan x="16" y="78.79"><tspan fill="#34A853">               </tspan><tspan fill="#4285F4">                          </tspan><tspan fill="#EA4335"></tspan></tspan>
 <tspan x="16" y="93.00"><tspan fill="#34A853">                </tspan><tspan fill="#4285F4">           %0           </tspan><tspan fill="#EA4335"></tspan></tspan>
@@ -1811,7 +2099,7 @@ text, tspan {white-space: pre;}
 <tspan x="16" y="462.65"><tspan fill="#34A853">               </tspan><tspan fill="#FBBC05">                          </tspan><tspan fill="#EA4335"></tspan></tspan>
 <tspan x="16" y="476.86"><tspan fill="#34A853">              </tspan><tspan fill="#FBBC05">                            </tspan><tspan fill="#EA4335"></tspan></tspan>
 </text></g>
-<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.87500;0.89063" dur="7.04s" calcMode="discrete" repeatCount="indefinite"/>
+<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.85526;0.86842" dur="8.36s" calcMode="discrete" repeatCount="indefinite"/>
 <tspan x="16" y="64.57"><tspan fill="#34A853">              </tspan><tspan fill="#4285F4">                            </tspan><tspan fill="#EA4335"></tspan></tspan>
 <tspan x="16" y="78.79"><tspan fill="#34A853">               </tspan><tspan fill="#4285F4">                          </tspan><tspan fill="#EA4335"></tspan></tspan>
 <tspan x="16" y="93.00"><tspan fill="#34A853">                </tspan><tspan fill="#4285F4">           :/           </tspan><tspan fill="#EA4335"></tspan></tspan>
@@ -1843,7 +2131,7 @@ text, tspan {white-space: pre;}
 <tspan x="16" y="462.65"><tspan fill="#34A853">               </tspan><tspan fill="#FBBC05">                          </tspan><tspan fill="#EA4335"></tspan></tspan>
 <tspan x="16" y="476.86"><tspan fill="#34A853">              </tspan><tspan fill="#FBBC05">                            </tspan><tspan fill="#EA4335"></tspan></tspan>
 </text></g>
-<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.89063;0.90625" dur="7.04s" calcMode="discrete" repeatCount="indefinite"/>
+<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.86842;0.88158" dur="8.36s" calcMode="discrete" repeatCount="indefinite"/>
 <tspan x="16" y="64.57"><tspan fill="#34A853">              </tspan><tspan fill="#4285F4">                            </tspan><tspan fill="#EA4335"></tspan></tspan>
 <tspan x="16" y="78.79"><tspan fill="#34A853">               </tspan><tspan fill="#4285F4">                          </tspan><tspan fill="#EA4335"></tspan></tspan>
 <tspan x="16" y="93.00"><tspan fill="#34A853">                </tspan><tspan fill="#4285F4">           |=           </tspan><tspan fill="#EA4335"></tspan></tspan>
@@ -1875,7 +2163,7 @@ text, tspan {white-space: pre;}
 <tspan x="16" y="462.65"><tspan fill="#34A853">               </tspan><tspan fill="#FBBC05">                          </tspan><tspan fill="#EA4335"></tspan></tspan>
 <tspan x="16" y="476.86"><tspan fill="#34A853">              </tspan><tspan fill="#FBBC05">                            </tspan><tspan fill="#EA4335"></tspan></tspan>
 </text></g>
-<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.90625;0.92188" dur="7.04s" calcMode="discrete" repeatCount="indefinite"/>
+<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.88158;0.89474" dur="8.36s" calcMode="discrete" repeatCount="indefinite"/>
 <tspan x="16" y="64.57"><tspan fill="#34A853">              </tspan><tspan fill="#4285F4">                            </tspan><tspan fill="#EA4335"></tspan></tspan>
 <tspan x="16" y="78.79"><tspan fill="#34A853">               </tspan><tspan fill="#4285F4">                          </tspan><tspan fill="#EA4335"></tspan></tspan>
 <tspan x="16" y="93.00"><tspan fill="#34A853">                </tspan><tspan fill="#4285F4">           %0           </tspan><tspan fill="#EA4335"></tspan></tspan>
@@ -1907,7 +2195,7 @@ text, tspan {white-space: pre;}
 <tspan x="16" y="462.65"><tspan fill="#34A853">               </tspan><tspan fill="#FBBC05">                          </tspan><tspan fill="#EA4335"></tspan></tspan>
 <tspan x="16" y="476.86"><tspan fill="#34A853">              </tspan><tspan fill="#FBBC05">                            </tspan><tspan fill="#EA4335"></tspan></tspan>
 </text></g>
-<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.92188;0.93750" dur="7.04s" calcMode="discrete" repeatCount="indefinite"/>
+<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.89474;0.90789" dur="8.36s" calcMode="discrete" repeatCount="indefinite"/>
 <tspan x="16" y="64.57"><tspan fill="#34A853">              </tspan><tspan fill="#4285F4">                            </tspan><tspan fill="#EA4335"></tspan></tspan>
 <tspan x="16" y="78.79"><tspan fill="#34A853">               </tspan><tspan fill="#4285F4">                          </tspan><tspan fill="#EA4335"></tspan></tspan>
 <tspan x="16" y="93.00"><tspan fill="#34A853">                </tspan><tspan fill="#4285F4">           @\           </tspan><tspan fill="#EA4335"></tspan></tspan>
@@ -1939,7 +2227,7 @@ text, tspan {white-space: pre;}
 <tspan x="16" y="462.65"><tspan fill="#34A853">               </tspan><tspan fill="#FBBC05">                          </tspan><tspan fill="#EA4335"></tspan></tspan>
 <tspan x="16" y="476.86"><tspan fill="#34A853">              </tspan><tspan fill="#FBBC05">                            </tspan><tspan fill="#EA4335"></tspan></tspan>
 </text></g>
-<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.93750;0.95313" dur="7.04s" calcMode="discrete" repeatCount="indefinite"/>
+<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.90789;0.92105" dur="8.36s" calcMode="discrete" repeatCount="indefinite"/>
 <tspan x="16" y="64.57"><tspan fill="#34A853">              </tspan><tspan fill="#4285F4">                            </tspan><tspan fill="#EA4335"></tspan></tspan>
 <tspan x="16" y="78.79"><tspan fill="#34A853">               </tspan><tspan fill="#4285F4">                          </tspan><tspan fill="#EA4335"></tspan></tspan>
 <tspan x="16" y="93.00"><tspan fill="#34A853">                </tspan><tspan fill="#4285F4">           0&lt;           </tspan><tspan fill="#EA4335"></tspan></tspan>
@@ -1971,7 +2259,7 @@ text, tspan {white-space: pre;}
 <tspan x="16" y="462.65"><tspan fill="#34A853">               </tspan><tspan fill="#FBBC05">                          </tspan><tspan fill="#EA4335"></tspan></tspan>
 <tspan x="16" y="476.86"><tspan fill="#34A853">              </tspan><tspan fill="#FBBC05">                            </tspan><tspan fill="#EA4335"></tspan></tspan>
 </text></g>
-<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.95312;0.96875" dur="7.04s" calcMode="discrete" repeatCount="indefinite"/>
+<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.92105;0.93421" dur="8.36s" calcMode="discrete" repeatCount="indefinite"/>
 <tspan x="16" y="64.57"><tspan fill="#34A853">              </tspan><tspan fill="#4285F4">                            </tspan><tspan fill="#EA4335"></tspan></tspan>
 <tspan x="16" y="78.79"><tspan fill="#34A853">               </tspan><tspan fill="#4285F4">                          </tspan><tspan fill="#EA4335"></tspan></tspan>
 <tspan x="16" y="93.00"><tspan fill="#34A853">                </tspan><tspan fill="#4285F4">           ^&amp;           </tspan><tspan fill="#EA4335"></tspan></tspan>
@@ -2003,7 +2291,7 @@ text, tspan {white-space: pre;}
 <tspan x="16" y="462.65"><tspan fill="#34A853">               </tspan><tspan fill="#FBBC05">                          </tspan><tspan fill="#EA4335"></tspan></tspan>
 <tspan x="16" y="476.86"><tspan fill="#34A853">              </tspan><tspan fill="#FBBC05">                            </tspan><tspan fill="#EA4335"></tspan></tspan>
 </text></g>
-<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.96875;0.98438" dur="7.04s" calcMode="discrete" repeatCount="indefinite"/>
+<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.93421;0.94737" dur="8.36s" calcMode="discrete" repeatCount="indefinite"/>
 <tspan x="16" y="64.57"><tspan fill="#34A853">              </tspan><tspan fill="#4285F4">                            </tspan><tspan fill="#EA4335"></tspan></tspan>
 <tspan x="16" y="78.79"><tspan fill="#34A853">               </tspan><tspan fill="#4285F4">                          </tspan><tspan fill="#EA4335"></tspan></tspan>
 <tspan x="16" y="93.00"><tspan fill="#34A853">                </tspan><tspan fill="#4285F4">           ?%           </tspan><tspan fill="#EA4335"></tspan></tspan>
@@ -2035,7 +2323,7 @@ text, tspan {white-space: pre;}
 <tspan x="16" y="462.65"><tspan fill="#34A853">               </tspan><tspan fill="#FBBC05">                          </tspan><tspan fill="#EA4335"></tspan></tspan>
 <tspan x="16" y="476.86"><tspan fill="#34A853">              </tspan><tspan fill="#FBBC05">                            </tspan><tspan fill="#EA4335"></tspan></tspan>
 </text></g>
-<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible" keyTimes="0.00000;0.98438" dur="7.04s" calcMode="discrete" repeatCount="indefinite"/>
+<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.94737;0.96053" dur="8.36s" calcMode="discrete" repeatCount="indefinite"/>
 <tspan x="16" y="64.57"><tspan fill="#34A853">              </tspan><tspan fill="#4285F4">                            </tspan><tspan fill="#EA4335"></tspan></tspan>
 <tspan x="16" y="78.79"><tspan fill="#34A853">               </tspan><tspan fill="#4285F4">                          </tspan><tspan fill="#EA4335"></tspan></tspan>
 <tspan x="16" y="93.00"><tspan fill="#34A853">                </tspan><tspan fill="#4285F4">           &amp;%           </tspan><tspan fill="#EA4335"></tspan></tspan>
@@ -2066,6 +2354,102 @@ text, tspan {white-space: pre;}
 <tspan x="16" y="448.43"><tspan fill="#34A853">                </tspan><tspan fill="#FBBC05">                        </tspan><tspan fill="#EA4335"></tspan></tspan>
 <tspan x="16" y="462.65"><tspan fill="#34A853">               </tspan><tspan fill="#FBBC05">                          </tspan><tspan fill="#EA4335"></tspan></tspan>
 <tspan x="16" y="476.86"><tspan fill="#34A853">              </tspan><tspan fill="#FBBC05">                            </tspan><tspan fill="#EA4335"></tspan></tspan>
+</text></g>
+<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.96053;0.97368" dur="8.36s" calcMode="discrete" repeatCount="indefinite"/>
+<tspan x="16" y="64.57"><tspan fill="#8c959f">@ \  ~   ?     ?@     +%-\|?  &gt;0: * |  # %&amp; /^ ?  &amp;</tspan></tspan>
+<tspan x="16" y="78.79"><tspan fill="#8c959f"> # &amp;  /          % &gt;    ?   :&lt;:+    @   ~&amp;\  . * %/    ~</tspan></tspan>
+<tspan x="16" y="93.00"><tspan fill="#8c959f">&gt;   &gt; +\ - /  ^|$ .#  0^   -   :  ^   +^ %*    ~.$&gt;  &amp; @</tspan></tspan>
+<tspan x="16" y="107.22"><tspan fill="#8c959f">  $$000  ~   /    1&gt;% +/  ^&amp; -/1.   0:\ @ | &gt;  :  /-^  @</tspan></tspan>
+<tspan x="16" y="121.44"><tspan fill="#8c959f">   %:     . @  \   .^   .*  @ +*&amp;/ @? |? +| ^ ~  $  = :</tspan></tspan>
+<tspan x="16" y="135.65"><tspan fill="#8c959f">%$  @   # / @:  \   =    -|   &gt;  .     =     ~       #&lt;</tspan></tspan>
+<tspan x="16" y="149.87"><tspan fill="#8c959f">:  0 &gt;   &gt;: +~@ ./  : .  #-+ :@?1\  %# \        %=&gt;+. 1?</tspan></tspan>
+<tspan x="16" y="164.09"><tspan fill="#8c959f">   % &lt; / =&amp;  *\  .  %\$  1 ~  =  =#%    ?..&amp;  ?    : @</tspan></tspan>
+<tspan x="16" y="178.31"><tspan fill="#8c959f"> ** / --?+  \ *    |&amp;  &amp; 0@&amp;#   -$@ -  -@? @      &amp; / \&gt;</tspan></tspan>
+<tspan x="16" y="192.52"><tspan fill="#8c959f">&amp; :   #\:&gt;      #      %  10          1 ~  #  &amp;   |% &lt;-</tspan></tspan>
+<tspan x="16" y="206.74"><tspan fill="#8c959f">-&gt;  0       .  : : #=$       0       \   / 0=$   ~&lt;</tspan></tspan>
+<tspan x="16" y="220.96"><tspan fill="#8c959f"> 0\@00.  ~    ? &gt;1&gt;  # #* &gt;+ ~^ +|/  &amp;.%\| ?/ 0 &gt;</tspan></tspan>
+<tspan x="16" y="235.17"><tspan fill="#8c959f"> \\  &gt;    0#  $    ?%/1/&lt;~    :0   |  ~       &lt;-^  .0001</tspan></tspan>
+<tspan x="16" y="249.39"><tspan fill="#8c959f">/|* = @~&gt;0/^ .0= &amp; : &amp;@   =   -* 1 %\  @  &lt;   \ /| $  :</tspan></tspan>
+<tspan x="16" y="263.61"><tspan fill="#8c959f">     $ $ &amp;   $ &gt; +&lt;^   0@&lt;$+.$&gt;  &lt; %  +1&amp;0?    \\ : -  :</tspan></tspan>
+<tspan x="16" y="277.82"><tspan fill="#8c959f">1     1  $ :  1- -\$ =&gt;$@1&amp;  1 *  1  % 0-   ^ ^ / 0 /:</tspan></tspan>
+<tspan x="16" y="292.04"><tspan fill="#8c959f">#  =   &gt;    .     @ :  &amp;% |\    @= \   | ? \ &gt;&lt;    = @ 0</tspan></tspan>
+<tspan x="16" y="306.26"><tspan fill="#8c959f">&amp;+ #? ^? \/ &gt; \    . &gt;    &gt;    0        ~   ++*  1     &lt;</tspan></tspan>
+<tspan x="16" y="320.48"><tspan fill="#8c959f">  = *?~   = . $     100 $&lt;#&gt; %?   */ @ 1   # :.+?&gt;\ &lt;  0</tspan></tspan>
+<tspan x="16" y="334.69"><tspan fill="#8c959f"> : :  :*    |.  %? $$   .\.*/&gt;   01  0\ +1 = &gt;&amp;^= - @  0</tspan></tspan>
+<tspan x="16" y="348.91"><tspan fill="#8c959f">  &gt;:    &amp;^  ^ 0 =    /  ^~  $ * \  0   =  ?        1*- &gt;</tspan></tspan>
+<tspan x="16" y="363.13"><tspan fill="#8c959f">  #*  $?  #0 ? ^1  $ ~  &amp;^ ^ .   1  ^ % &amp;#+  $\ # ? @ +</tspan></tspan>
+<tspan x="16" y="377.34"><tspan fill="#8c959f">$% $/    *  0%.    &amp; &amp;  =:?- &lt; &gt;   1# #          &amp;*  &gt;\/</tspan></tspan>
+<tspan x="16" y="391.56"><tspan fill="#8c959f">  ^        ~1% #.&amp; |   *   :\== @      ..+ &amp;| %  &lt;^-@=~</tspan></tspan>
+<tspan x="16" y="405.78"><tspan fill="#8c959f"> &lt; /1\^   $/@@*    #:&gt;   $   ~  @/  .       &gt;@@  ~&amp;   \&lt;</tspan></tspan>
+<tspan x="16" y="419.99"><tspan fill="#8c959f"> &amp;#~ &amp; - %    /  / &gt;~\%      + ~   ^/? %   &gt;*      == &lt;-</tspan></tspan>
+<tspan x="16" y="434.21"><tspan fill="#8c959f"> .. /~%*  *@^ = 1 # &gt;?#&gt; # +1  | %   ~+&amp;?  ~/ \@ :#    1</tspan></tspan>
+<tspan x="16" y="448.43"><tspan fill="#8c959f">1  1&amp;&gt;0  1 += ?  -| $* - ^     &amp; @   @ \:  +*^  /$$^  &amp;1</tspan></tspan>
+<tspan x="16" y="462.65"><tspan fill="#8c959f">|  .~ ~#= &gt;%| . &lt;^  0/.  $.  |    &gt;=-| ^::  % \ \^#</tspan></tspan>
+<tspan x="16" y="476.86"><tspan fill="#8c959f">: &amp; #*&lt; :&gt; ||?- &gt;+1 0  |&amp;  &lt;  &amp;=&amp; &lt;=   #/^   ~       . 0</tspan></tspan>
+</text></g>
+<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.97368;0.98684" dur="8.36s" calcMode="discrete" repeatCount="indefinite"/>
+<tspan x="16" y="64.57"><tspan fill="#8c959f">&lt; 1: |1  +@-0*00~+.$ \ # $*    $&amp;$  ?**^\&amp; |0+ /~   #&amp;&amp;@</tspan></tspan>
+<tspan x="16" y="78.79"><tspan fill="#8c959f">? . ?:\    0-  &amp;&lt;0/ 1 @1&lt;*+1+ 1 &gt;#+|^^ * ^??. % \|  &gt; :</tspan></tspan>
+<tspan x="16" y="93.00"><tspan fill="#8c959f">~   \  \~ &lt;%|  ~ &amp;\  #%^?1&gt;?$0* #=0&amp;1\//%  ^ $ @0 $ .  \</tspan></tspan>
+<tspan x="16" y="107.22"><tspan fill="#8c959f">:0&lt;+&lt;=   /.#&lt;   00 -$? 0~%^   =~ ?*$ 0-|.#|\ @| ?// =.</tspan></tspan>
+<tspan x="16" y="121.44"><tspan fill="#8c959f"> @   - ^ =&lt;0 &amp;?&lt;#%*^^\+\-~    :-| .&gt;&gt;#-1=^.   ~ #^ &lt;^  *</tspan></tspan>
+<tspan x="16" y="135.65"><tspan fill="#8c959f">*.\+0$ ~\ % *|=\1/ =&lt;:  ~1-^ :^  +@ &lt; ||^%=|%  &lt;  &amp;* /</tspan></tspan>
+<tspan x="16" y="149.87"><tspan fill="#8c959f">@*&amp;  @ # %@| &lt;&gt;&lt;@  | | - ^ /1/0$@&lt;1&lt; &gt;  1|&amp; =\ %# &amp;1*=-1</tspan></tspan>
+<tspan x="16" y="164.09"><tspan fill="#8c959f">  &amp;1%  ~:@\ = %+1\ 1~0 ??\@=0^&gt; &gt;:&lt;:? : &gt;-&lt;*\* &amp; &amp;&lt;  .?&gt;</tspan></tspan>
+<tspan x="16" y="178.31"><tspan fill="#8c959f">^\$&amp; * &gt;^/#@*1\. &gt;^% :~~ $~    &lt;~1&gt;^=1  =   =~  =  +|&lt;&gt;&lt;</tspan></tspan>
+<tspan x="16" y="192.52"><tspan fill="#8c959f">|\0/-   @ *  &gt;| *  &amp;&amp;. -* &gt;= %%/.| %&amp; ^1:-/\0 %@\?  &lt; 0&lt;</tspan></tspan>
+<tspan x="16" y="206.74"><tspan fill="#8c959f">### +^ - /?0%  ? -1*$  &gt; 0 &amp;?-&amp;*\  =\^ @  0@=      &lt;$%</tspan></tspan>
+<tspan x="16" y="220.96"><tspan fill="#8c959f">#&amp; &lt;#%%+- +1: / / # $: &lt;%&amp;=@  %&lt;1/~~:  @   0 ?   - &amp;$|&amp;@</tspan></tspan>
+<tspan x="16" y="235.17"><tspan fill="#8c959f">^1&amp; @ &lt;&lt;  /\/#$%\=? &lt; #&amp;*  ?# =#+-\% .1#*: ~|*? #0  ? ~0</tspan></tspan>
+<tspan x="16" y="249.39"><tspan fill="#8c959f">:^/*:\ # |/^% 0$\~ %/\ @ &lt;-.@:^/. . * @   11*1\  &lt;^ 0|1^</tspan></tspan>
+<tspan x="16" y="263.61"><tspan fill="#8c959f">  @\ &lt; #^ .&amp;0=@/ 0&lt;=+|+^\ - \ $%^ -~$~::0  @|?| $ . &amp;  #</tspan></tspan>
+<tspan x="16" y="277.82"><tspan fill="#8c959f">%@\=|1+ +=1?1 ^$?/ -&amp;|~ ?  % * /? ? $+:&lt;: ^ |/ - &gt;#%\~@0</tspan></tspan>
+<tspan x="16" y="292.04"><tspan fill="#8c959f"> .?&gt; -&gt;/1  \\&amp;   ? : ~0 $/*#1:1$&gt; @   .\ %1   # @#^1&lt; &amp;~</tspan></tspan>
+<tspan x="16" y="306.26"><tspan fill="#8c959f">^*1 $  = :  % ~:-&lt;\1\: ?:&gt;// =~ -   *^   =^|:/ #.    1+?</tspan></tspan>
+<tspan x="16" y="320.48"><tspan fill="#8c959f">1&gt;$^.0*@:/  ^-*&gt;^1 &amp;  0\ + ^ &lt;= 1.%$ ../.1?  *@   &lt;|+ /</tspan></tspan>
+<tspan x="16" y="334.69"><tspan fill="#8c959f">~ #&gt;|&gt; \&lt; &amp;|% ? ~$%~ |&gt;* $1   1     +.: 0 &gt;| *=1/ + : &lt;*</tspan></tspan>
+<tspan x="16" y="348.91"><tspan fill="#8c959f"> 1/| &amp;0\ =+.  #^$%  /^-  $=/   /   &lt; *     &lt;:  /  $=|%#</tspan></tspan>
+<tspan x="16" y="363.13"><tspan fill="#8c959f"> &gt;*^$ |$&lt;  ^/@#&lt;0 0^   ?\ | %%-/: %+ @   &gt;|-  .&amp;: ?.|= &gt;</tspan></tspan>
+<tspan x="16" y="377.34"><tspan fill="#8c959f">   | ^||= @ *~ &gt; ?*-&gt;$&lt; |% *-#==1-@-: #@/  ?-= &lt;&lt;  ~ ++:</tspan></tspan>
+<tspan x="16" y="391.56"><tspan fill="#8c959f"> $+ ?@ $~0^  **  ? |#   \   :\0. | %+ ?**% &gt; :+0/&lt;?@&amp;&gt; &gt;</tspan></tspan>
+<tspan x="16" y="405.78"><tspan fill="#8c959f">*|#- \= =   / +?*@  &amp;=|^ . /@ ^&gt;~ #\ % :=  |&amp;*=$|1&amp; |%@/</tspan></tspan>
+<tspan x="16" y="419.99"><tspan fill="#8c959f"> /&gt;--/ 1 :# 1 &gt; # + -^-@@-   ?/$?  |+ |:  &amp; =?| . % % $^</tspan></tspan>
+<tspan x="16" y="434.21"><tspan fill="#8c959f">-        : &amp;$+#1* . -#0/  :- |+/ ^| -&gt;     &amp;-# ~&amp;%%~ :/1</tspan></tspan>
+<tspan x="16" y="448.43"><tspan fill="#8c959f">#&lt;% %/*  11&gt;  :0 &amp;&amp; ~%#&amp;%0 &amp;-     :   &gt;   \*^ *%.%  &lt;/</tspan></tspan>
+<tspan x="16" y="462.65"><tspan fill="#8c959f">&lt;01&gt; @ ?-   # ~$:#?\: |^@: $ ~@\ \ ^ | + # -|&amp; &amp; |.%10^^</tspan></tspan>
+<tspan x="16" y="476.86"><tspan fill="#8c959f"> |@     &amp; @=?1   |&lt; $ ^0 =   ?*0&lt; 0= ^ ^&amp;+? 11 &amp;&gt;&amp; 0~&amp;</tspan></tspan>
+</text></g>
+<g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/><text font-size="12.33px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible" keyTimes="0.00000;0.98684" dur="8.36s" calcMode="discrete" repeatCount="indefinite"/>
+<tspan x="16" y="64.57"><tspan fill="#8c959f">0..?%\*.\+1*|*$-&lt;0:./? =&lt;^ /&gt;0+ -#\- @##/~%.@~/+%%*^*:&lt;=</tspan></tspan>
+<tspan x="16" y="78.79"><tspan fill="#8c959f"> |&lt; $^*@?. | - $@&lt;.~&lt;0&amp;&gt;| *+=&gt;~?#@=  ~1 &lt;&amp;$^&lt;-|* ||%.1&amp;~</tspan></tspan>
+<tspan x="16" y="93.00"><tspan fill="#8c959f">*&gt;* + ^#0000#&gt;%$ .+: /-^@&lt;--@@|^*&lt;@\/=  0@~+%.\|# .- &amp;@</tspan></tspan>
+<tspan x="16" y="107.22"><tspan fill="#8c959f">\?%% :?.~%&amp;~/.&lt; /*&lt;&amp;&gt;  ?  :$~ @./*= -\+::?&lt;+*&gt;|&gt;+\ ~%~-=</tspan></tspan>
+<tspan x="16" y="121.44"><tspan fill="#8c959f"> :-&gt;0  0-@+ $ $+ 1&lt;.$&gt;*&gt;&amp;|&amp;&gt;~:.+% 0:&amp;1 | |@&amp;0 |1* 1 &gt;\ &lt;</tspan></tspan>
+<tspan x="16" y="135.65"><tspan fill="#8c959f">#&gt;#0&gt;-&lt;^\$ ^.  .#+$\ $&lt; 0/&amp;|  &gt;&amp;   +:&lt;&amp;~&amp;  \\ #+ 0/\| ?%</tspan></tspan>
+<tspan x="16" y="149.87"><tspan fill="#8c959f">0@:/ ?= ~ .=*@@= ::1~@|1. %@ ::~:* @.1-=^\.*-@* ?%/ /= :</tspan></tspan>
+<tspan x="16" y="164.09"><tspan fill="#8c959f"> ?+ 0\*0:&amp;/#-|.$/.1-\@/~ \#@*:&gt;#*+-1$|*# %|$=#* &lt;#$ *=/|</tspan></tspan>
+<tspan x="16" y="178.31"><tspan fill="#8c959f">&gt;?-. -?#/#+#.&lt;&lt;.&lt;=+:#|^&amp; -?%#?0&amp;?&gt; &amp; 1+&lt;$0:\+&gt; +#% ~\+^</tspan></tspan>
+<tspan x="16" y="192.52"><tspan fill="#8c959f">$&lt;&lt;~  |:&lt;&amp;$.&gt;&amp;?-=..&gt;+ :+.:  &lt;&lt;&amp;=-@\?*+|~: #/+&lt;- +| &gt;/ -@</tspan></tspan>
+<tspan x="16" y="206.74"><tspan fill="#8c959f">- .+=*^++ . =/+&amp;--&amp;#?.. ~1%0= $+$&gt;#%%%@@1?%0\*+| ~@^$/+~</tspan></tspan>
+<tspan x="16" y="220.96"><tspan fill="#8c959f">|$  @@^*:=$% +:?/&amp; &gt;~@ :@+ 1%* ?*%*#^%.+&gt;0 &gt;^:=###1\&lt;@.:</tspan></tspan>
+<tspan x="16" y="235.17"><tspan fill="#8c959f">+0.&gt;/&lt;#^  +    :&amp;#&amp;&lt;?&gt;$|=\? . #@|~^=$ 0 + \|$@+&gt;-.&amp;=@-0|</tspan></tspan>
+<tspan x="16" y="249.39"><tspan fill="#8c959f">~\&gt;=&lt;%&amp;-~&lt; &gt;@ &lt;#. -&lt;&gt;$^@ :=^1:-:| 1| - /%%%+ :1&lt; *=0 .=\</tspan></tspan>
+<tspan x="16" y="263.61"><tspan fill="#8c959f">? ^  +*.\&amp;0^~??::1+^ ?+.+&amp;$: +\|&gt;==&amp;&gt;/&gt;&gt;&amp;1 %.=  /?&gt;+$ -/</tspan></tspan>
+<tspan x="16" y="277.82"><tspan fill="#8c959f">0$ =&amp;$%$1:^$~\ %/^ .$1*\%.&gt;/ $=|-0: ?. &amp;&lt;#$#=@-/=$&amp;=\ &amp;*</tspan></tspan>
+<tspan x="16" y="292.04"><tspan fill="#8c959f">: : ##-&gt;\*&lt;&gt;^?$*01+0*~/\$^@\@ &gt;-&lt;\|-+? 1 0^  %=.\:?/-&gt;+.</tspan></tspan>
+<tspan x="16" y="306.26"><tspan fill="#8c959f">$ *%^^1*+/~&amp;/^ @% * &gt;~$?|&lt;$&lt; ~$==&amp; @#=^.@=&lt;:1&gt;~\  .&amp;/^1&gt;</tspan></tspan>
+<tspan x="16" y="320.48"><tspan fill="#8c959f">*~|&gt;&lt;/  =*$&gt;1 %&lt;?1..?0*/+&lt; ~%| %/~&gt;@ &lt;@~%*+=~-:?#=1&gt;=1\^</tspan></tspan>
+<tspan x="16" y="334.69"><tspan fill="#8c959f">:?: ~|$#.0/  |0+:  -%\. ~1&gt;= 0. :%.-?*=0*=$\?/&amp;&amp; ?:+.^.-</tspan></tspan>
+<tspan x="16" y="348.91"><tspan fill="#8c959f">:=&lt;~&amp;1  \  -:: *&gt;%|&gt;&lt;# \~=0?1%?$/* |*/1/&amp;1+:=+~$@+. \ |.</tspan></tspan>
+<tspan x="16" y="363.13"><tspan fill="#8c959f">~:/   \&amp;&lt;0-|$?:&amp;&gt;~?&gt;:*1%  - ?~0|&gt;?%#$1. &lt; 0^@ ~@*@|:\  *</tspan></tspan>
+<tspan x="16" y="377.34"><tspan fill="#8c959f">/|@:%&amp;0 0@*.+^ @*-%.|&gt;.-&lt;*&amp; &amp;~?1.\^@$ 0 -:*.   &amp;\&gt;#:=&amp;@*</tspan></tspan>
+<tspan x="16" y="391.56"><tspan fill="#8c959f">/ / - //||?^%&amp;-&gt;++&gt;*+-=-&gt;&gt; 1\&gt;+01 0$=#-@%&gt;.:#&amp; +* / 0/ /</tspan></tspan>
+<tspan x="16" y="405.78"><tspan fill="#8c959f">@  ?+\|&lt;1.-=.@$=#*&amp; ^&gt;=1*0| 1%@@&gt;# @1&amp;|/|+/^1&gt;1+^&lt;$  &gt;=&amp;</tspan></tspan>
+<tspan x="16" y="419.99"><tspan fill="#8c959f">-&amp; ?$ $ :~\?+~ &amp;1^&gt; ~#&gt;\-\ \.%/@:@*&gt;=$&amp; =^1?&amp;-^=*1=^+&gt;~</tspan></tspan>
+<tspan x="16" y="434.21"><tspan fill="#8c959f">@?%   \#-##$1 - |&amp;^~&amp;-&gt;*$^ ##^- #-\ &lt;&gt;&lt;|~= : |^%*~|+/@0+</tspan></tspan>
+<tspan x="16" y="448.43"><tspan fill="#8c959f">~ :+ $.   ^-0^&lt;.+&gt;^$&amp; *^= &gt;. *&gt;&amp; ^  /~~-+ @@@-?&lt; -+==?%+</tspan></tspan>
+<tspan x="16" y="462.65"><tspan fill="#8c959f"> $&amp;*?^:=$-\$0+. ~ $$/-@/?*\-&gt;:/&lt;$%:~&gt;/^#10 &gt;0&gt;~ &gt;&lt;:.$&amp;$@</tspan></tspan>
+<tspan x="16" y="476.86"><tspan fill="#8c959f">#$@&lt;/ #|:%.:/\  0:  ==:0.@~ *0&lt;&lt;&lt; |\*\|+0*#&amp;:1?&gt;~|&amp;&gt;#@*0</tspan></tspan>
 </text></g>
 <text fill="#24292f" font-size="16px">
 <tspan x="450" y="32"><tspan class="title">memorial@coder</tspan> -<tspan class="cc">—————————————————————————————————————————</tspan>-</tspan>

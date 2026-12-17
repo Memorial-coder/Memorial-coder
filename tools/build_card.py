@@ -63,6 +63,7 @@ MATRIX_ROWS = 30
 MATRIX_POOL = "@#$%&*+=<>/\\|01?^~:-."
 MATRIX_FLICKER = 0.11        # s per random frame
 MATRIX_FRAMES_PER = 16       # frames per logo before the next takes over
+MATRIX_NOISE_FRAMES = 3      # full-rect static between two logos
 LOGO_COLORS = {
     "whale": {"dark": "#6E97FF", "light": "#4D6BFE"},
     "openai": {"dark": "#ffffff", "light": "#24292f"},
@@ -183,20 +184,35 @@ def matrix_text(cell_rows: list[list[tuple[str, str]]], font: float, y0: float,
 
 def build_logo_matrix_art(theme_name: str, logos: list[str], font: float,
                           y0: float, line_h: float) -> str:
+    """Per logo: flicker frames, then full-rect static that thickens frame by
+    frame and dissolves into the next logo's shape."""
     parts = []
-    per_logo = MATRIX_FLICKER * MATRIX_FRAMES_PER
-    period = per_logo * len(logos)
+    dots = THEMES[theme_name]["dots"]
+    seg_frames = MATRIX_FRAMES_PER + MATRIX_NOISE_FRAMES
+    total_frames = seg_frames * len(logos)
+    period = total_frames * MATRIX_FLICKER
+    tick = 0
     for k, name in enumerate(logos):
         png = "whale-render.png" if name == "whale" else f"icon-{name}-render.png"
         grid = logo_cells(png, MATRIX_COLS, MATRIX_ROWS)
-        for index in range(MATRIX_FRAMES_PER):
+        color_fn = color_fn_for(name, theme_name)
+        for _ in range(MATRIX_FRAMES_PER):
+            index = tick % seg_frames
             frame_rng = random.Random(f"{name}:{index}")
-            start = k * per_logo + index * MATRIX_FLICKER
-            end = (period if k == len(logos) - 1 and index == MATRIX_FRAMES_PER - 1
-                   else start + MATRIX_FLICKER)
-            color_fn = color_fn_for(name, theme_name)
+            start = tick * MATRIX_FLICKER
+            tick += 1
+            end = period if tick == total_frames else start + MATRIX_FLICKER
             cell_rows = [[(frame_rng.choice(MATRIX_POOL) if cell else " ", color_fn(i, j))
                           for i, cell in enumerate(row)] for j, row in enumerate(grid)]
+            parts.append(matrix_text(cell_rows, font, y0, line_h, [(start, end)], period))
+        for n in range(MATRIX_NOISE_FRAMES):
+            rng = random.Random(f"static:{k}:{n}")
+            density = 0.45 + 0.2 * n
+            cell_rows = [[(rng.choice(MATRIX_POOL) if rng.random() < density else " ", dots)
+                          for _ in range(MATRIX_COLS)] for _ in range(MATRIX_ROWS)]
+            start = tick * MATRIX_FLICKER
+            tick += 1
+            end = period if tick == total_frames else start + MATRIX_FLICKER
             parts.append(matrix_text(cell_rows, font, y0, line_h, [(start, end)], period))
     return "\n".join(parts)
 

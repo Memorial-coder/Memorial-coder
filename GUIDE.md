@@ -55,7 +55,7 @@ python tools/build_pacman.py --character claude
 
 本地对比两版：`python tools/build_pacman.py --character claude --suffix _claude` 会生成 `pacman_claude_*.svg`（已 gitignore），浏览器打开 `compare.html` 即可 A/B 对比。
 
-头像字符画是「清晰帧 2.6 秒 + 三档乱码闪烁约 0.5 秒」的循环动画；乱码帧由 `tools/image_to_ascii.py` 一并生成，比例在 `GLITCH_RATIOS`，节奏在 `tools/build_card.py` 的 `ART_WINDOWS`。
+卡片左侧字符画默认是 `logo-matrix` 模式：`profile.json` 里 `logos` 列表的标志（DeepSeek 鲸鱼、OpenAI、Claude、Gemini）轮流由随机字符闪动组成，标志之间插三帧全屏乱码过渡，整体带同步的上下跳动。轮播成员和顺序改 `logos`；节奏改 `tools/build_card.py` 顶部的 `MATRIX_FLICKER`（闪动速度）、`MATRIX_FRAMES_PER`（每个标志停留帧数）、`MATRIX_NOISE_FRAMES`（过渡乱码帧数）。想换回猫头像字符画，把 `profile.json` 的 `art` 改成其他任意值即可。
 
 字符画效果可调：`python tools/image_to_ascii.py --columns 96 --gamma 1.3`。
 `--columns` 控制精度（24-160），`--gamma` 大于 1 时中间调更暗、背景更干净。
