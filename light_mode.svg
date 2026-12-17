@@ -19,37 +19,7 @@ text, tspan {white-space: pre;}
 </style>
 <rect x="0.5" y="0.5" width="1017" height="532" rx="15"
       fill="#ffffff" stroke="#d0d7de"/>
-<text fill="#8c959f" font-size="9.59px" class="ascii" visibility="visible"><animate attributeName="visibility" values="visible;hidden" keyTimes="0.00000;0.25000" dur="3.6s" calcMode="discrete" repeatCount="indefinite"/>
-<tspan x="16" y="120.48">/#*  $?~= |&lt; \  =1 ~&gt; ?:   ^|- | ~?+ &lt; ~ -:#   ||* &gt;0|:-= $*&gt;  0 .1-/$0 </tspan>
-<tspan x="16" y="131.54">  /&gt;# @%&gt;1+?  #=~&amp;/0  0  /&lt;&gt;#  %- &gt;\= ^| \ &amp; |==. |  = | * ^^ ? \:1  &amp;  </tspan>
-<tspan x="16" y="142.59">.|-+:|: \ |0    $ \ 0 @ &gt;| &gt;0  * +\&lt;-% ?: $/#   -  @  :\&amp;#=&amp;  &lt; %@ %/*@:</tspan>
-<tspan x="16" y="153.65">&lt; \ ~ &gt;  #  =  ?| :~  %+% * \/*0% /  -  +&amp;&lt; $ ^@   @+?  /1   @-    .=   </tspan>
-<tspan x="16" y="164.71">/|  % $- - :+~&lt;:     +#~ ?$ %  ^$?$.:|&amp; | #./ +  &lt;   ^$ ^ ~/0 1:$\ 1# + </tspan>
-<tspan x="16" y="175.77">+  &lt; 0#~| &amp; #-#| @ -^&lt;+* %?  $&amp;&lt; = ^ $ &gt; - / =\ /%&lt;1$   @  #0 $&gt; | $  &gt;/</tspan>
-<tspan x="16" y="186.82">| &lt;&gt;$.0^$0&amp;?-  ^$#^$ -  ^&gt;%+- ^@  ?.  -&gt;@0+$=  .:\0  /#&amp; %&gt;@1 ^*1  &gt;? &lt; </tspan>
-<tspan x="16" y="197.88">  *?#\ #^* $/  ^1|  -+    / &amp;    :?  #    #   .0  &lt; &gt; |- ^ : $ &gt;&gt; .0  - </tspan>
-<tspan x="16" y="208.94">   :  ^ \?^. ? -+ |+  &amp;%1\    &gt;$ +1\  #? *0= \       ~  0|: /  \?  @   ?</tspan>
-<tspan x="16" y="220.00"> @ | %0 #-1# ~1 . \&amp; - /0\   *  # :  # ./   &amp; ^1  &lt; % : 00/ +$  ^   ~~/&gt;</tspan>
-<tspan x="16" y="231.06">\ *   =%&gt; &amp;- \#0&gt; 1#  &gt;1   .+ :  ~#    : /@?*- * #&gt;   ^&lt; :.0 \ ?\#?  +^%</tspan>
-<tspan x="16" y="242.11">%\# +$     @~\ +.+ |\%  +   ^ 0\| \= \  ? &gt;1  =   + &gt;^ %  - %$ &lt;  1? 0=|</tspan>
-<tspan x="16" y="253.17">  %  &amp;  1^ : ^^&amp;&lt;\==   #  *    *&amp; \ = $--  &gt;  0&lt;=%^^  |#+|  .. &amp; |0  + *</tspan>
-<tspan x="16" y="264.23">\-&gt;.  01. ^|:#@ .  1^#*@  -:$~  |+#.?$ &gt;   -~#    &lt;.   &gt;:% ? $%- $-/ *=%</tspan>
-<tspan x="16" y="275.29">|^^| &lt;* &gt; . #%1*1 =$ $ . &amp;\1  \  @&lt;+ \ &lt;&lt;-  %   ++&lt; ~   ^&gt; &amp;%:  .:1\ . =</tspan>
-<tspan x="16" y="286.34">     ~/  /|&amp;1$$|&gt;|   &lt; -\ +::  \:@&amp;  \1- ..    ^ $#&lt;      .~    #  *0:  </tspan>
-<tspan x="16" y="297.40">.&lt;=--  $^ &gt;  +  $^  &lt;+     - +     \&gt;=@    ?/    %*0\ 0  ^ &amp;$-^ \  0  |&lt;</tspan>
-<tspan x="16" y="308.46">$/   &gt;.    |\ *&gt;.$  .&gt; ?:      $ 1  $0\   $ + %?- :$ 1  ^#/&gt; &gt;      / = </tspan>
-<tspan x="16" y="319.52">&gt;  %  * % ~ ** :@\  / &gt; &amp; */&amp;| &amp; . $/ .   0\| \   .*   +:? + ^ &lt; &lt;=   0=</tspan>
-<tspan x="16" y="330.57"> :  11^ 0   **0~+ .  .%\$ \&lt;@*    $  |    &amp;   =~  0 \       ~$ @:=/  *&gt; </tspan>
-<tspan x="16" y="341.63">/  + ~# @.// ?#&lt;&lt;| |~#@* #+/  ~#%\ ~*0%|^|.  $%1: \= #&amp;# &gt;~    @    .  @</tspan>
-<tspan x="16" y="352.69">|^* =&amp; &gt; 1=+?=#1#- :? * \ ?&amp;    &amp;@= ^%0:$&lt; &gt;/ ^\ /^  0+0$0 $ ? # @  ./~:</tspan>
-<tspan x="16" y="363.75">0\ \ @~:\  | #+ - ^    /  /-&amp;   //|&lt;   -+  &amp;= -  @ &lt; ~~&lt;*~ .1 #  :=#?   </tspan>
-<tspan x="16" y="374.81"> .     0 |/1^&amp;|  1~^. /#=$@ ?     *\   ~$@:? +\ &lt;1/:- *  . ~&lt; 0?%0 0  ==</tspan>
-<tspan x="16" y="385.86">-    \  0 &amp; #\   -%$^    -&gt;?--    @|    &gt; ^~ - @:1 #+# ^  #        ^    </tspan>
-<tspan x="16" y="396.92">-0    &amp;  \  -&gt;  =%./|  1     +/&amp; &lt; &lt;0 &amp;\ &gt;@$@ ?^&lt;#=  . $   \ | \=#~+$@ ?</tspan>
-<tspan x="16" y="407.98"> ?^=0   |+1* # /- ^#  +% %  @&gt;\% &gt;/@  %#* 0  1 \% ^:?  :&lt;+  @\*    | ** </tspan>
-<tspan x="16" y="419.04">0: %=^.?~  =\\\+%*#^?&gt;- \&lt;      &lt;  &amp; *|?:1-* #$?%  ~ &lt; /~?~  ^  |^    $ </tspan>
-</text>
-<text fill="#4D6BFE" font-size="9.59px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.25000;0.27500" dur="3.6s" calcMode="discrete" repeatCount="indefinite"/>
+<text fill="#4D6BFE" font-size="9.59px" class="ascii" visibility="visible"><animate attributeName="visibility" values="visible;hidden" keyTimes="0.00000;0.05000" dur="1.8s" calcMode="discrete" repeatCount="indefinite"/>
 <tspan x="16" y="120.48">                                                 ?0                     </tspan>
 <tspan x="16" y="131.54">                             :.:0-|*:*          &amp;&lt;|#                    </tspan>
 <tspan x="16" y="142.59">            *^&lt;/-##^~-?0#/.%^.=&lt;~~&gt;@            -#*&amp;@~                .#</tspan>
@@ -79,7 +49,7 @@ text, tspan {white-space: pre;}
 <tspan x="16" y="407.98">                ~^+?1|@=/|$$&amp;~~&amp;|&amp;?&amp;*%%1*                               </tspan>
 <tspan x="16" y="419.04">                    ~&gt;/\1\$:1%@$#\0#&gt;                                   </tspan>
 </text>
-<text fill="#4D6BFE" font-size="9.59px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.27500;0.30000" dur="3.6s" calcMode="discrete" repeatCount="indefinite"/>
+<text fill="#4D6BFE" font-size="9.59px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.05000;0.10000" dur="1.8s" calcMode="discrete" repeatCount="indefinite"/>
 <tspan x="16" y="120.48">                                                 =*                     </tspan>
 <tspan x="16" y="131.54">                             =*+0$$^?1          %=?.                    </tspan>
 <tspan x="16" y="142.59">            1&gt;&amp;$&lt;=~0^~0&gt;$&gt;0$^&amp;$*=@+&gt;            $+1~+/                $/</tspan>
@@ -109,7 +79,7 @@ text, tspan {white-space: pre;}
 <tspan x="16" y="407.98">                +&amp;&lt;~$%~~\&amp;#^/11&amp;=01@~+\?&gt;                               </tspan>
 <tspan x="16" y="419.04">                    +&lt;&amp;#?+&lt;$%&lt;/-#@.*&amp;                                   </tspan>
 </text>
-<text fill="#4D6BFE" font-size="9.59px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.30000;0.32500" dur="3.6s" calcMode="discrete" repeatCount="indefinite"/>
+<text fill="#4D6BFE" font-size="9.59px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.10000;0.15000" dur="1.8s" calcMode="discrete" repeatCount="indefinite"/>
 <tspan x="16" y="120.48">                                                 &lt;$                     </tspan>
 <tspan x="16" y="131.54">                             %0?~&lt;%|*~          ^.~1                    </tspan>
 <tspan x="16" y="142.59">            &gt;:&amp;+0#&lt;\\%~&lt;&amp;&amp;11--\=&amp;:?@            *^?:=/                :&amp;</tspan>
@@ -139,7 +109,7 @@ text, tspan {white-space: pre;}
 <tspan x="16" y="407.98">                *\/1&gt;#*\&amp;?&lt;.&amp;|---=$\@&lt;--:                               </tspan>
 <tspan x="16" y="419.04">                    #:%&gt;$&amp;~|&amp;@?&lt;@&lt;\^^                                   </tspan>
 </text>
-<text fill="#4D6BFE" font-size="9.59px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.32500;0.35000" dur="3.6s" calcMode="discrete" repeatCount="indefinite"/>
+<text fill="#4D6BFE" font-size="9.59px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.15000;0.20000" dur="1.8s" calcMode="discrete" repeatCount="indefinite"/>
 <tspan x="16" y="120.48">                                                 &lt;$                     </tspan>
 <tspan x="16" y="131.54">                             :#$&amp;%//$\          0/+@                    </tspan>
 <tspan x="16" y="142.59">            ?=*:0%#%^+@%&amp;%|&amp;01#*~@^?            =1&gt;1?&amp;                =0</tspan>
@@ -169,7 +139,7 @@ text, tspan {white-space: pre;}
 <tspan x="16" y="407.98">                1$~#&gt;%/?@:@.+0%&lt;&gt;:^10&lt;.~|                               </tspan>
 <tspan x="16" y="419.04">                    @:|=|&lt;@+&amp;1@&amp;&gt;&gt;&lt;-#                                   </tspan>
 </text>
-<text fill="#4D6BFE" font-size="9.59px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.35000;0.37500" dur="3.6s" calcMode="discrete" repeatCount="indefinite"/>
+<text fill="#4D6BFE" font-size="9.59px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.20000;0.25000" dur="1.8s" calcMode="discrete" repeatCount="indefinite"/>
 <tspan x="16" y="120.48">                                                 --                     </tspan>
 <tspan x="16" y="131.54">                             &lt;@#~.=1?:          *|@~                    </tspan>
 <tspan x="16" y="142.59">            /:$:|:$^:&lt;&amp;\&lt;/&gt;&lt;..#*/0&amp;@            |/%#|\                %@</tspan>
@@ -199,7 +169,7 @@ text, tspan {white-space: pre;}
 <tspan x="16" y="407.98">                &lt;01\0&gt;\+&gt;\\\0*%-&amp;|@*=#+?:                               </tspan>
 <tspan x="16" y="419.04">                    *&gt;%@~%\.=~@:1^-*-                                   </tspan>
 </text>
-<text fill="#4D6BFE" font-size="9.59px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.37500;0.40000" dur="3.6s" calcMode="discrete" repeatCount="indefinite"/>
+<text fill="#4D6BFE" font-size="9.59px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.25000;0.30000" dur="1.8s" calcMode="discrete" repeatCount="indefinite"/>
 <tspan x="16" y="120.48">                                                 -&lt;                     </tspan>
 <tspan x="16" y="131.54">                             +?&lt;$:|&lt;?:          @~0#                    </tspan>
 <tspan x="16" y="142.59">            0\%-&amp;%?^%~+:+@\1&amp;/0\:~.$            &lt;&gt;$$:*                #-</tspan>
@@ -229,7 +199,7 @@ text, tspan {white-space: pre;}
 <tspan x="16" y="407.98">                ?$1*--:+|*@&gt;+&gt;^/~&lt;1$%\.&amp;1                               </tspan>
 <tspan x="16" y="419.04">                    *&lt;^&gt;/&amp;#$&gt;=?.&gt;=?&amp;$                                   </tspan>
 </text>
-<text fill="#4D6BFE" font-size="9.59px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.40000;0.42500" dur="3.6s" calcMode="discrete" repeatCount="indefinite"/>
+<text fill="#4D6BFE" font-size="9.59px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.30000;0.35000" dur="1.8s" calcMode="discrete" repeatCount="indefinite"/>
 <tspan x="16" y="120.48">                                                 $|                     </tspan>
 <tspan x="16" y="131.54">                             ?+*&gt;^=/|$          .+-~                    </tspan>
 <tspan x="16" y="142.59">            %~$&amp;10|&gt;@:0?#/&gt;&gt;$*^&amp;\~#/            .#-%1.                =1</tspan>
@@ -259,7 +229,7 @@ text, tspan {white-space: pre;}
 <tspan x="16" y="407.98">                :$=&gt;&gt;/.%:-+/&amp;&gt;&gt;$&gt;:0#?&amp;=*:                               </tspan>
 <tspan x="16" y="419.04">                    =|#0::./?&amp;0-^*&lt;^$                                   </tspan>
 </text>
-<text fill="#4D6BFE" font-size="9.59px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.42500;0.45000" dur="3.6s" calcMode="discrete" repeatCount="indefinite"/>
+<text fill="#4D6BFE" font-size="9.59px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.35000;0.40000" dur="1.8s" calcMode="discrete" repeatCount="indefinite"/>
 <tspan x="16" y="120.48">                                                 \1                     </tspan>
 <tspan x="16" y="131.54">                             /#:.@:$$0          |#\$                    </tspan>
 <tspan x="16" y="142.59">            1|&amp;0+\|/?$&amp;|&amp;%$01#&gt;|\^&lt;0            ?0/+1%                @&amp;</tspan>
@@ -289,7 +259,7 @@ text, tspan {white-space: pre;}
 <tspan x="16" y="407.98">                /&amp;+.&lt;/=?&amp;&lt;&lt;..-?=&lt;:\^$&lt;**@                               </tspan>
 <tspan x="16" y="419.04">                    #+:+\@\-&gt;\&lt;#\|0|/                                   </tspan>
 </text>
-<text fill="#4D6BFE" font-size="9.59px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.45000;0.47500" dur="3.6s" calcMode="discrete" repeatCount="indefinite"/>
+<text fill="#4D6BFE" font-size="9.59px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.40000;0.45000" dur="1.8s" calcMode="discrete" repeatCount="indefinite"/>
 <tspan x="16" y="120.48">                                                 ^.                     </tspan>
 <tspan x="16" y="131.54">                             1+-?.&amp;\\$          \&gt;#-                    </tspan>
 <tspan x="16" y="142.59">            #0&amp;#~$+&amp;@%//1+.~+&lt;--\*+0            *.&amp;&gt;+~                @.</tspan>
@@ -319,7 +289,7 @@ text, tspan {white-space: pre;}
 <tspan x="16" y="407.98">                *@-\$@*&lt;&gt;#&gt;@&amp;&lt;-/+-@&lt;#/%\+                               </tspan>
 <tspan x="16" y="419.04">                    =*&gt;&gt;-#$0|@^-1#*^$                                   </tspan>
 </text>
-<text fill="#4D6BFE" font-size="9.59px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.47500;0.50000" dur="3.6s" calcMode="discrete" repeatCount="indefinite"/>
+<text fill="#4D6BFE" font-size="9.59px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.45000;0.50000" dur="1.8s" calcMode="discrete" repeatCount="indefinite"/>
 <tspan x="16" y="120.48">                                                 ~-                     </tspan>
 <tspan x="16" y="131.54">                             -/|*&amp;%&lt;+$          :-*+                    </tspan>
 <tspan x="16" y="142.59">            +~%.$&amp;%-#~@^~&amp;&amp;:0~&amp;&lt;?/$^            .@\/:&amp;                $.</tspan>
@@ -349,7 +319,7 @@ text, tspan {white-space: pre;}
 <tspan x="16" y="407.98">                ~|/*&amp;%#?=/?.\|~&gt;-=&gt;$?|%\=                               </tspan>
 <tspan x="16" y="419.04">                    0?.=1#+:*/%|-/&lt;/?                                   </tspan>
 </text>
-<text fill="#4D6BFE" font-size="9.59px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.50000;0.52500" dur="3.6s" calcMode="discrete" repeatCount="indefinite"/>
+<text fill="#4D6BFE" font-size="9.59px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.50000;0.55000" dur="1.8s" calcMode="discrete" repeatCount="indefinite"/>
 <tspan x="16" y="120.48">                                                 ?+                     </tspan>
 <tspan x="16" y="131.54">                             %1^=1++\|          %&amp;&lt;?                    </tspan>
 <tspan x="16" y="142.59">            =|*0@*&lt;.^?%:?:&lt;=-@*.**%&amp;            &gt;+/1$?                @&lt;</tspan>
@@ -379,7 +349,7 @@ text, tspan {white-space: pre;}
 <tspan x="16" y="407.98">                |0\=$**.&gt;-/.+??&gt;#1^=-*\|&amp;                               </tspan>
 <tspan x="16" y="419.04">                    &lt;/#~.-+:#.\@#/\&lt;:                                   </tspan>
 </text>
-<text fill="#4D6BFE" font-size="9.59px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.52500;0.55000" dur="3.6s" calcMode="discrete" repeatCount="indefinite"/>
+<text fill="#4D6BFE" font-size="9.59px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.55000;0.60000" dur="1.8s" calcMode="discrete" repeatCount="indefinite"/>
 <tspan x="16" y="120.48">                                                 @$                     </tspan>
 <tspan x="16" y="131.54">                             ###-%&lt;&lt;$&amp;          =~&lt;&lt;                    </tspan>
 <tspan x="16" y="142.59">            ~+%#$1|/--$-^0@###*&gt;%0^&gt;            ==$0\+                @.</tspan>
@@ -409,7 +379,7 @@ text, tspan {white-space: pre;}
 <tspan x="16" y="407.98">                \-##=|%@1~$+#0&amp;##||%$\\/^                               </tspan>
 <tspan x="16" y="419.04">                    .#&amp;\:\*/%-$|//+&gt;.                                   </tspan>
 </text>
-<text fill="#4D6BFE" font-size="9.59px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.55000;0.57500" dur="3.6s" calcMode="discrete" repeatCount="indefinite"/>
+<text fill="#4D6BFE" font-size="9.59px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.60000;0.65000" dur="1.8s" calcMode="discrete" repeatCount="indefinite"/>
 <tspan x="16" y="120.48">                                                 ^+                     </tspan>
 <tspan x="16" y="131.54">                             =.#$$$#^+          |%&amp;&gt;                    </tspan>
 <tspan x="16" y="142.59">            :&lt;-++-?$&lt;@*11=&gt;%\%-=??^\            ~1^+&amp;^                ^~</tspan>
@@ -439,7 +409,7 @@ text, tspan {white-space: pre;}
 <tspan x="16" y="407.98">                /|1*?\.?~%=@:@/-#*?0%/\$~                               </tspan>
 <tspan x="16" y="419.04">                    $^&lt;\-~:-?%~1::^.*                                   </tspan>
 </text>
-<text fill="#4D6BFE" font-size="9.59px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.57500;0.60000" dur="3.6s" calcMode="discrete" repeatCount="indefinite"/>
+<text fill="#4D6BFE" font-size="9.59px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.65000;0.70000" dur="1.8s" calcMode="discrete" repeatCount="indefinite"/>
 <tspan x="16" y="120.48">                                                 0%                     </tspan>
 <tspan x="16" y="131.54">                             &lt;0\+1&amp;+%~          ~+0&gt;                    </tspan>
 <tspan x="16" y="142.59">            &amp;.|/#-&amp;^=&amp;&amp;~$:~\\^.1---=            \&gt;0&lt;&lt;|                ?/</tspan>
@@ -469,7 +439,7 @@ text, tspan {white-space: pre;}
 <tspan x="16" y="407.98">                =\&lt;&amp;=|?\#-/&amp;&amp;@@$0*.@0&gt;1~/                               </tspan>
 <tspan x="16" y="419.04">                    %*@:|:.\&amp;-%0..?%/                                   </tspan>
 </text>
-<text fill="#4D6BFE" font-size="9.59px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.60000;0.62500" dur="3.6s" calcMode="discrete" repeatCount="indefinite"/>
+<text fill="#4D6BFE" font-size="9.59px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.70000;0.75000" dur="1.8s" calcMode="discrete" repeatCount="indefinite"/>
 <tspan x="16" y="120.48">                                                 :|                     </tspan>
 <tspan x="16" y="131.54">                             @.&amp;@:&gt;:*.          1./+                    </tspan>
 <tspan x="16" y="142.59">            /\$#&lt;@$./=\==|+*..0-$&amp;+&gt;            %:?$=|                |1</tspan>
@@ -499,7 +469,7 @@ text, tspan {white-space: pre;}
 <tspan x="16" y="407.98">                /$%\&amp;0+@/&amp;$??=%$/|/=*-+~^                               </tspan>
 <tspan x="16" y="419.04">                    #\#&gt;?||.#$+#@/0#-                                   </tspan>
 </text>
-<text fill="#4D6BFE" font-size="9.59px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.62500;0.65000" dur="3.6s" calcMode="discrete" repeatCount="indefinite"/>
+<text fill="#4D6BFE" font-size="9.59px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.75000;0.80000" dur="1.8s" calcMode="discrete" repeatCount="indefinite"/>
 <tspan x="16" y="120.48">                                                 #-                     </tspan>
 <tspan x="16" y="131.54">                             *=1?~~@|/          &lt;1-+                    </tspan>
 <tspan x="16" y="142.59">            /1~@+?.|/&lt;~&lt;$^1.+$&amp;?:@:=            $~0*$0                ^+</tspan>
@@ -529,7 +499,7 @@ text, tspan {white-space: pre;}
 <tspan x="16" y="407.98">                +&amp;#~//$0/=&gt;~*-0*@^1&gt;@%\00                               </tspan>
 <tspan x="16" y="419.04">                    1?&lt;1^&amp;?=|#+&amp;^&lt;&lt;?|                                   </tspan>
 </text>
-<text fill="#4D6BFE" font-size="9.59px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.65000;0.67500" dur="3.6s" calcMode="discrete" repeatCount="indefinite"/>
+<text fill="#4D6BFE" font-size="9.59px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.80000;0.85000" dur="1.8s" calcMode="discrete" repeatCount="indefinite"/>
 <tspan x="16" y="120.48">                                                 %@                     </tspan>
 <tspan x="16" y="131.54">                             :-.-|/=~0          1+&lt;%                    </tspan>
 <tspan x="16" y="142.59">            #*&lt;~?0%^&gt;\&gt;&amp;+^0~|&lt;&amp;+=*/@            1&gt;?#&lt;0                -:</tspan>
@@ -559,7 +529,7 @@ text, tspan {white-space: pre;}
 <tspan x="16" y="407.98">                @.0^+@@.-&lt;-=&amp;-/&gt;&gt;0.&gt;&gt;.:@&lt;                               </tspan>
 <tspan x="16" y="419.04">                    @.~|+$:#//&amp;?$&lt;^/~                                   </tspan>
 </text>
-<text fill="#4D6BFE" font-size="9.59px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.67500;0.70000" dur="3.6s" calcMode="discrete" repeatCount="indefinite"/>
+<text fill="#4D6BFE" font-size="9.59px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.85000;0.90000" dur="1.8s" calcMode="discrete" repeatCount="indefinite"/>
 <tspan x="16" y="120.48">                                                 1%                     </tspan>
 <tspan x="16" y="131.54">                             .&gt;%$-~~1.          ~\0$                    </tspan>
 <tspan x="16" y="142.59">            ~\@^?&gt;&lt;&amp;^*+%|^=~|&amp;:$&lt;^1$            ?*.-+&amp;                &amp;-</tspan>
@@ -589,7 +559,7 @@ text, tspan {white-space: pre;}
 <tspan x="16" y="407.98">                &gt;#+*-|^:1\+=^&lt;@+|=~&lt;-=-&gt;^                               </tspan>
 <tspan x="16" y="419.04">                    &lt;&amp;%.^:^-$%|:#|/&gt;:                                   </tspan>
 </text>
-<text fill="#4D6BFE" font-size="9.59px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.70000;0.72500" dur="3.6s" calcMode="discrete" repeatCount="indefinite"/>
+<text fill="#4D6BFE" font-size="9.59px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible;hidden" keyTimes="0.00000;0.90000;0.95000" dur="1.8s" calcMode="discrete" repeatCount="indefinite"/>
 <tspan x="16" y="120.48">                                                 =/                     </tspan>
 <tspan x="16" y="131.54">                             *&amp;$/.0./&amp;          #^?@                    </tspan>
 <tspan x="16" y="142.59">            @~:+:$-~|&lt;@*#&gt;%&gt;@+~:+?$&amp;            1##*~&amp;                $#</tspan>
@@ -619,7 +589,7 @@ text, tspan {white-space: pre;}
 <tspan x="16" y="407.98">                @^&gt;&lt;\?0@-+#~/@@/:&gt;0.%0~|#                               </tspan>
 <tspan x="16" y="419.04">                    ?^-|\\&gt;:?$0+*^+?&amp;                                   </tspan>
 </text>
-<text fill="#4D6BFE" font-size="9.59px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible" keyTimes="0.00000;0.72500" dur="3.6s" calcMode="discrete" repeatCount="indefinite"/>
+<text fill="#4D6BFE" font-size="9.59px" class="ascii" visibility="hidden"><animate attributeName="visibility" values="hidden;visible" keyTimes="0.00000;0.95000" dur="1.8s" calcMode="discrete" repeatCount="indefinite"/>
 <tspan x="16" y="120.48">                                                 *&lt;                     </tspan>
 <tspan x="16" y="131.54">                             ~&gt;#&lt;~?~&amp;/          /=\:                    </tspan>
 <tspan x="16" y="142.59">            -^00+&lt;0?*$&lt;-^/&amp;|@+//\#$?            .*:^?1                ^|</tspan>

@@ -60,10 +60,9 @@ THEMES = {
 # visibility switches on one master clock.
 MATRIX_COLS = 72
 MATRIX_POOL = "@#$%&*+=<>/\\|01?^~:-."
-MATRIX_PERIOD = 3.6          # s per loop
-MATRIX_NOISE_END = 0.9       # full-rect static noise before the shape forms
 MATRIX_FLICKER = 0.09        # s per random frame
 MATRIX_FRAMES = 20
+MATRIX_PERIOD = MATRIX_FLICKER * MATRIX_FRAMES   # continuous flicker loop
 WHALE_BLUE = {"dark": "#6E97FF", "light": "#4D6BFE"}
 
 
@@ -120,14 +119,10 @@ def matrix_text(lines: list[str], fill: str, font: float, y0: float, line_h: flo
 def build_matrix_art(theme_name: str, grid: list[list[bool]], font: float,
                      y0: float, line_h: float) -> str:
     cols, rows = len(grid[0]), len(grid)
-    rng = random.Random(20261217)
-    noise = ["".join(rng.choice(MATRIX_POOL) if rng.random() < 0.55 else " "
-                    for _ in range(cols)) for _ in range(rows)]
-    parts = [matrix_text(noise, THEMES[theme_name]["dots"], font, y0, line_h,
-                         [(0.0, MATRIX_NOISE_END)])]
+    parts = []
     for index in range(MATRIX_FRAMES):
         frame_rng = random.Random(20261217 * 31 + index)
-        start = MATRIX_NOISE_END + index * MATRIX_FLICKER
+        start = index * MATRIX_FLICKER
         end = MATRIX_PERIOD if index == MATRIX_FRAMES - 1 else start + MATRIX_FLICKER
         lines = ["".join(frame_rng.choice(MATRIX_POOL) if cell else " " for cell in row)
                  for row in grid]
