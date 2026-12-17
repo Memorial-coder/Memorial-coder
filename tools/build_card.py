@@ -19,6 +19,10 @@ STATS_SRC = ROOT / "cache" / "stats.json"
 # Consolas normally advances 0.55em. size-adjust:109% below makes its advance
 # match the generic 0.60em monospace fallback to avoid cross-platform drift.
 ADVANCE = 0.5995
+# Shared width: card, link row, contribution board.
+# build_links needs (CANVAS_W - 2*GAP)/3 to be a whole multiple of PX=3,
+# i.e. (CANVAS_W - 28) divisible by 9. 1018 satisfies this (990/9=110).
+CANVAS_W = 1018
 ART_COL_WIDTH = 414.0
 ART_CELL_ASPECT = 0.52
 PANEL_FONT = 16.0
@@ -207,7 +211,7 @@ def build(theme_name: str, profile: dict) -> str:
     panel_lines, _ = build_panel(profile, panel_x,
                                  axis - panel_span / 2 + LINE_MID * PANEL_FONT)
     art_y0 = axis - art_span / 2 + LINE_MID * art_font
-    width = round(panel_x + PANEL_COLS * PANEL_FONT * ADVANCE + MARGIN)
+    width = CANVAS_W
     height = round(2 * axis)
 
     art_tspans = "\n".join(

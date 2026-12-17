@@ -24,7 +24,8 @@ DEFAULT_LIGHT_OUT = ROOT / "assets" / "ascii-art-light.txt"
 DARK_RAMP = " .,:;'`^~-+=*!?%#$@"
 
 
-def convert(source: Path, columns: int, cell_aspect: float, gamma: float) -> list[str]:
+def convert(source: Path, columns: int, cell_aspect: float, gamma: float,
+            bg_cut: int = 26) -> list[str]:
     """Return a rectangular character grid without stripping spaces."""
     with Image.open(source) as original:
         image = ImageOps.exif_transpose(original).convert("L")
@@ -46,7 +47,8 @@ def convert(source: Path, columns: int, cell_aspect: float, gamma: float) -> lis
 
         last = len(DARK_RAMP) - 1
         return [
-            "".join(DARK_RAMP[int((pixel / 255) ** gamma * last)] for pixel in
+            "".join(" " if pixel < bg_cut else DARK_RAMP[int((pixel / 255) ** gamma * last)]
+                    for pixel in
                     [image.getpixel((x, y)) for x in range(columns)])
             for y in range(rows)
         ]
@@ -97,6 +99,8 @@ def main() -> None:
     parser.add_argument("--cell-aspect", type=float, default=0.52)
     parser.add_argument("--gamma", type=float, default=1.1,
                         help=">1 darkens midtones (quieter background), <1 brightens")
+    parser.add_argument("--bg-cut", type=int, default=26,
+                        help="Pixels below this remapped brightness become blank (0-80)")
     args = parser.parse_args()
 
     if not 24 <= args.columns <= 160:

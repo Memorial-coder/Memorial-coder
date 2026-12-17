@@ -25,6 +25,7 @@ PROFILE_SRC = ROOT / "profile.json"
 CACHE = ROOT / "cache"
 STATS_OUT = CACHE / "stats.json"
 LOC_CACHE = CACHE / "loc.json"
+CALENDAR_OUT = CACHE / "calendar.json"
 
 LOGIN = json.loads(PROFILE_SRC.read_text(encoding="utf-8"))["github_username"]
 ENDPOINT = "https://api.github.com/graphql"
@@ -83,6 +84,26 @@ query($login:String!) {
   }
 }
 """
+
+# The same last-year calendar GitHub draws on the profile, for the Pac-Man
+# board. Private contributions stay hidden unless the token can see them.
+CALENDAR_Q = """
+query($login:String!) {
+  user(login:$login) {
+    contributionsCollection {
+      contributionCalendar {
+        totalContributions
+        weeks {
+          contributionDays { date weekday contributionCount contributionLevel }
+        }
+      }
+    }
+  }
+}
+"""
+
+LEVELS = {"NONE": 0, "FIRST_QUARTILE": 1, "SECOND_QUARTILE": 2,
+          "THIRD_QUARTILE": 3, "FOURTH_QUARTILE": 4}
 
 COMMITS_Q = """
 query($login:String!, $from:DateTime!, $to:DateTime!) {
@@ -198,6 +219,22 @@ def fetch_loc(repos: list[dict], author_id: str) -> tuple[int, int]:
     return added, deleted
 
 
+def fetch_calendar() -> dict:
+    """Weeks as seven weekday slots (0 = Sunday), None where a day doesn't exist yet."""
+    cal = query(CALENDAR_Q, {"login": LOGIN})["user"]["contributionsCollection"]["contributionCalendar"]
+    weeks = []
+    for week in cal["weeks"]:
+        slots: list[dict | None] = [None] * 7
+        for day in week["contributionDays"]:
+            slots[day["weekday"]] = {
+                "date": day["date"],
+                "count": day["contributionCount"],
+                "level": LEVELS[day["contributionLevel"]],
+            }
+        weeks.append(slots)
+    return {"total": cal["total"], "weeks": weeks}
+
+
 def main() -> None:
     if not TOKEN:
         raise SystemExit("GITHUB_TOKEN is not set")
@@ -224,6 +261,10 @@ def main() -> None:
     CACHE.mkdir(exist_ok=True)
     STATS_OUT.write_text(json.dumps(stats, indent=2), encoding="utf-8")
     print(json.dumps(stats, indent=2))
+
+    calendar = fetch_calendar()
+    CALENDAR_OUT.write_text(json.dumps(calendar, indent=1), encoding="utf-8")
+    print(f"  calendar: {len(calendar['weeks'])} weeks, {calendar['total']} contributions")
 
 
 if __name__ == "__main__":
