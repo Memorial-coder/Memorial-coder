@@ -63,18 +63,37 @@ MATRIX_ROWS = 30
 MATRIX_POOL = "@#$%&*+=<>/\\|01?^~:-."
 MATRIX_FLICKER = 0.11        # s per random frame
 MATRIX_FRAMES_PER = 16       # frames per logo before the next takes over
-LOGO_BRAND = {
-    "whale": "#4D6BFE",        # DeepSeek mark
-    "openai": "#412991",
-    "claude": "#D97757",
-    "googlegemini": "#8E75B2",
+LOGO_COLORS = {
+    "whale": {"dark": "#6E97FF", "light": "#4D6BFE"},
+    "openai": {"dark": "#ffffff", "light": "#24292f"},
+    "claude": {"dark": "#D97757", "light": "#C15F3C"},
 }
 
+# The Gemini spark gets Google's four brand colours, one per quadrant,
+# meeting at the centre of the star.
+GEMINI_QUADS = {"up": "#4285F4", "right": "#EA4335", "down": "#FBBC05", "left": "#34A853"}
 
-def mix_hex(a: str, b: str, t: float) -> str:
-    ca = [int(a[i:i + 2], 16) for i in (1, 3, 5)]
-    cb = [int(b[i:i + 2], 16) for i in (1, 3, 5)]
-    return "#" + "".join(f"{round(x + (y - x) * t):02x}" for x, y in zip(ca, cb))
+
+def gemini_color(i: int, j: int, cols: int, rows: int) -> str:
+    dx = i - (cols - 1) / 2
+    dy = j - (rows - 1) / 2
+    if abs(dx) >= abs(dy):
+        return GEMINI_QUADS["right" if dx > 0 else "left"]
+    return GEMINI_QUADS["up" if dy < 0 else "down"]
+
+
+def color_fn_for(name: str, theme_name: str):
+    if name == "googlegemini":
+        return lambda i, j: gemini_color(i, j, MATRIX_COLS, MATRIX_ROWS)
+    base = LOGO_COLORS.get(name, {}).get(theme_name, "#c9d1d9")
+    return lambda i, j: base
+
+
+# One hop shared by every frame: all frame groups begin at t=0, so the phase
+# stays in lock-step no matter which frame is visible.
+BOUNCE = ('<animateTransform attributeName="transform" type="translate" '
+          'values="0,0;0,-4;0,0" keyTimes="0;0.4;1" calcMode="spline" '
+          'keySplines="0.3 0 0.2 1;0.6 0 0.4 1" dur="0.66s" repeatCount="indefinite"/>')
 
 
 def logo_cells(png: str, cols: int, rows: int) -> list[list[bool]]:
@@ -143,15 +162,23 @@ def visibility_anim(windows: list[tuple[float, float]], period: float) -> tuple[
     return initial, anim
 
 
-def matrix_text(lines: list[str], fill: str, font: float, y0: float, line_h: float,
-                windows: list[tuple[float, float]], period: float) -> str:
-    tspans = "\n".join(
-        f'<tspan x="{MARGIN}" y="{y0 + i * line_h:.2f}">{esc(line)}</tspan>'
-        for i, line in enumerate(lines)
-    )
+def matrix_text(cell_rows: list[list[tuple[str, str]]], font: float, y0: float,
+                line_h: float, windows: list[tuple[float, float]], period: float) -> str:
+    row_spans = []
+    for j, cells in enumerate(cell_rows):
+        runs: list[list[str]] = []
+        for ch, color in cells:
+            if runs and runs[-1][1] == color:
+                runs[-1][0] += ch
+            else:
+                runs.append([ch, color])
+        while runs and runs[-1][0].endswith(" "):
+            runs[-1][0] = runs[-1][0][:-1]
+        spans = "".join(f'<tspan fill="{color}">{esc(text)}</tspan>' for text, color in runs)
+        row_spans.append(f'<tspan x="{MARGIN}" y="{y0 + j * line_h:.2f}">{spans}</tspan>')
     initial, anim = visibility_anim(windows, period)
-    return (f'<text fill="{fill}" font-size="{font:.2f}px" class="ascii" '
-            f'visibility="{initial}">{anim}\n{tspans}\n</text>')
+    return (f'<g>{BOUNCE}<text font-size="{font:.2f}px" class="ascii" '
+            f'visibility="{initial}">{anim}\n{chr(10).join(row_spans)}\n</text></g>')
 
 
 def build_logo_matrix_art(theme_name: str, logos: list[str], font: float,
@@ -162,17 +189,15 @@ def build_logo_matrix_art(theme_name: str, logos: list[str], font: float,
     for k, name in enumerate(logos):
         png = "whale-render.png" if name == "whale" else f"icon-{name}-render.png"
         grid = logo_cells(png, MATRIX_COLS, MATRIX_ROWS)
-        brand = LOGO_BRAND.get(name, "#c9d1d9")
-        fill = (mix_hex(brand, "#ffffff", 0.42) if theme_name == "dark"
-                else mix_hex(brand, "#000000", 0.15))
         for index in range(MATRIX_FRAMES_PER):
             frame_rng = random.Random(f"{name}:{index}")
             start = k * per_logo + index * MATRIX_FLICKER
             end = (period if k == len(logos) - 1 and index == MATRIX_FRAMES_PER - 1
                    else start + MATRIX_FLICKER)
-            lines = ["".join(frame_rng.choice(MATRIX_POOL) if cell else " " for cell in row)
-                     for row in grid]
-            parts.append(matrix_text(lines, fill, font, y0, line_h, [(start, end)], period))
+            color_fn = color_fn_for(name, theme_name)
+            cell_rows = [[(frame_rng.choice(MATRIX_POOL) if cell else " ", color_fn(i, j))
+                          for i, cell in enumerate(row)] for j, row in enumerate(grid)]
+            parts.append(matrix_text(cell_rows, font, y0, line_h, [(start, end)], period))
     return "\n".join(parts)
 
 
