@@ -36,12 +36,14 @@ LINE_PAD = 0.65
 THEMES = {
     "dark": {
         "art_src": ROOT / "assets" / "ascii-art.txt",
+        "art_prefix": "ascii-art",
         "bg": "#0d1117", "fg": "#c9d1d9", "art": "#c9d1d9",
         "key": "#f76e0a", "value": "#a5d6ff", "dots": "#616e7f",
         "add": "#3fb950", "delete": "#f85149", "border": "#30363d",
     },
     "light": {
         "art_src": ROOT / "assets" / "ascii-art-light.txt",
+        "art_prefix": "ascii-art-light",
         "bg": "#ffffff", "fg": "#24292f", "art": "#24292f",
         "key": "#bc4c00", "value": "#0550ae", "dots": "#8c959f",
         "add": "#1a7f37", "delete": "#cf222e", "border": "#d0d7de",
@@ -152,6 +154,68 @@ def art_metrics(columns: int) -> tuple[float, float]:
     return font_size, font_size * ADVANCE / ART_CELL_ASPECT
 
 
+# --- Animated portrait ------------------------------------------------------
+# A clean frame holds, then three glitch frames flicker by and resolve back
+# to the portrait. All frames share one master clock; SMIL discrete visibility
+# switches are the only animation GitHub's <img> pipeline allows here.
+# Windows in seconds on the master clock:
+#   clean [0, 2.6)  g1 [2.6, 2.7)  g2 [2.7, 2.8)  g3 [2.8, 2.92)
+#   g2 again [2.92, 3.02)  g1 again [3.02, 3.12)  -> loop back to clean
+ART_PERIOD = 3.12
+ART_WINDOWS = {
+    0: [(0.0, 2.6)],                    # clean
+    1: [(2.6, 2.7), (3.02, ART_PERIOD)],
+    2: [(2.7, 2.8), (2.92, 3.02)],
+    3: [(2.8, 2.92)],
+}
+
+
+def art_text(lines: list[str], fill: str, font: float, y0: float, line_height: float,
+            frame_index: int | None = None) -> str:
+    """One <text> element; with frame_index, SMIL visibility for that frame."""
+    tspans = "\n".join(
+        f'<tspan x="{MARGIN}" y="{y0 + i * line_height:.2f}">{esc(line)}</tspan>'
+        for i, line in enumerate(lines)
+    )
+    if frame_index is None:
+        return f'<text fill="{fill}" font-size="{font:.2f}px" class="ascii">\n{tspans}\n</text>'
+
+    windows = ART_WINDOWS[frame_index]
+    values, times = [], [0.0]
+    visible_at_zero = windows[0][0] == 0.0
+    values.append("visible" if visible_at_zero else "hidden")
+    for start, end in windows:
+        if start > 0:
+            values.append("visible")
+            times.append(start)
+        if end < ART_PERIOD:
+            values.append("hidden")
+            times.append(end)
+    key_times = ";".join(f"{t / ART_PERIOD:.5f}" for t in times)
+    initial = "visible" if visible_at_zero else "hidden"
+    anim = (f'<animate attributeName="visibility" values="{";".join(values)}" '
+            f'keyTimes="{key_times}" dur="{ART_PERIOD:g}s" calcMode="discrete" '
+            f'repeatCount="indefinite"/>')
+    return (f'<text fill="{fill}" font-size="{font:.2f}px" class="ascii" '
+            f'visibility="{initial}">{anim}\n{tspans}\n</text>')
+
+
+def build_art(theme: dict, art: list[str], font: float, y0: float, line_height: float) -> str:
+    """Static portrait, or clean + glitch frames when those assets exist."""
+    frames = []
+    for index in (1, 2, 3):
+        path = ROOT / "assets" / f"{theme['art_prefix']}-glitch-{index}.txt"
+        if not path.exists():
+            return art_text(art, theme["art"], font, y0, line_height)
+        frames.append(load_art(path))
+    elements = [art_text(art, theme["art"], font, y0, line_height, frame_index=0)]
+    elements += [
+        art_text(frame, theme["art"], font, y0, line_height, frame_index=index)
+        for index, frame in zip((1, 2, 3), frames)
+    ]
+    return "\n".join(elements)
+
+
 def build_panel(profile: dict, x: float, y0: float) -> tuple[list[str], int]:
     stats = load_stats()
     rows: list[Row | None] = [rule_row(profile["title"], bold=True)]
@@ -214,10 +278,7 @@ def build(theme_name: str, profile: dict) -> str:
     width = CANVAS_W
     height = round(2 * axis)
 
-    art_tspans = "\n".join(
-        f'<tspan x="{MARGIN}" y="{art_y0 + index * art_line:.2f}">{esc(line)}</tspan>'
-        for index, line in enumerate(art)
-    )
+    art_svg = build_art(theme, art, art_font, art_y0, art_line)
 
     return f"""<?xml version='1.0' encoding='UTF-8'?>
 <svg xmlns="http://www.w3.org/2000/svg" width="{width}px" height="{height}px"
@@ -240,9 +301,7 @@ text, tspan {{white-space: pre;}}
 </style>
 <rect x="0.5" y="0.5" width="{width - 1}" height="{height - 1}" rx="15"
       fill="{theme['bg']}" stroke="{theme['border']}"/>
-<text fill="{theme['art']}" font-size="{art_font:.2f}px" class="ascii">
-{art_tspans}
-</text>
+{art_svg}
 <text fill="{theme['fg']}" font-size="{PANEL_FONT:g}px">
 {chr(10).join(panel_lines)}
 </text>

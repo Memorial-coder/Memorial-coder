@@ -10,6 +10,7 @@ The light card uses dark glyphs, so dark source pixels get dense glyphs.
 from __future__ import annotations
 
 import argparse
+import random
 import statistics
 from pathlib import Path
 
@@ -92,6 +93,27 @@ def save(path: Path, lines: list[str]) -> None:
     print(f"wrote {path.relative_to(ROOT)} ({len(lines[0])} cols x {len(lines)} rows)")
 
 
+# Glitch frames swap a share of the visible glyphs for random ASCII noise.
+# The noise pool stays inside DARK_RAMP so invert() still works for the light
+# theme, and blank backdrop cells are never touched, keeping the silhouette.
+NOISE_POOL = "@%$#?!=+*^~-;:"
+GLITCH_RATIOS = (0.35, 0.55, 0.75)
+
+
+def glitch(lines: list[str], ratio: float, seed: int) -> list[str]:
+    rng = random.Random(seed)
+    out = []
+    for line in lines:
+        chars = []
+        for ch in line:
+            if ch != " " and rng.random() < ratio:
+                chars.append(rng.choice(NOISE_POOL))
+            else:
+                chars.append(ch)
+        out.append("".join(chars))
+    return out
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("source", nargs="?", type=Path, default=DEFAULT_SOURCE)
@@ -112,6 +134,11 @@ def main() -> None:
     dark = trim_blank(dark)
     save(DEFAULT_DARK_OUT, dark)
     save(DEFAULT_LIGHT_OUT, invert(dark))
+
+    for index, ratio in enumerate(GLITCH_RATIOS, start=1):
+        frame = glitch(dark, ratio, seed=20261217 + index)
+        save(ROOT / "assets" / f"ascii-art-glitch-{index}.txt", frame)
+        save(ROOT / "assets" / f"ascii-art-light-glitch-{index}.txt", invert(frame))
 
 
 if __name__ == "__main__":
