@@ -1,12 +1,11 @@
 {
-  "repos": 10,
-  "contrib": "--",
+  "repos": 9,
+  "contrib": 1,
   "stars": 116,
-  "commits": "--",
+  "commits": 3721,
   "followers": 3,
-  "loc": "--",
-  "added": "--",
-  "deleted": "--",
-  "updated": "2026-12-17T04:00:00+00:00",
-  "note": "Manual snapshot from public API; tools/fetch_stats.py overwrites this via GitHub GraphQL."
+  "loc": 311053,
+  "added": 369841,
+  "deleted": 58788,
+  "updated": "2026-12-17T04:44:51+00:00"
 }

@@ -1,0 +1,47 @@
+{
+  "Memorial-coder/Memorial-coder": {
+    "added": 1039,
+    "deleted": 0,
+    "oid": "cc5deb79c4b75597bd47f055cc47e66cb9cc4398"
+  },
+  "Memorial-coder/astrbot_plugin_lottery": {
+    "added": 712,
+    "deleted": 0,
+    "oid": "b63dd54a0276c0829ff13af8ddb6595559c4770a"
+  },
+  "Memorial-coder/claude-remote": {
+    "added": 27818,
+    "deleted": 973,
+    "oid": "c11c6a966c257f1f22a9b8b6962df89eadb14333"
+  },
+  "Memorial-coder/dingzhi": {
+    "added": 2117,
+    "deleted": 63,
+    "oid": "6106fd751cf008d73b53b07ba020f8eea082bf6b"
+  },
+  "Memorial-coder/dsh-remote-plugin": {
+    "added": 74503,
+    "deleted": 23223,
+    "oid": "fa3059f69d1c9b772b4e68936b44eea62d5b2b86"
+  },
+  "Memorial-coder/music-2026": {
+    "added": 2209,
+    "deleted": 41,
+    "oid": "408941dfe60fcc6883001f18890af6cd56eb9fae"
+  },
+  "Memorial-coder/newapi--": {
+    "added": 0,
+    "deleted": 0,
+    "oid": "4730ec3fc02c1ec3c93fa9f09d7bc72879a187ef"
+  },
+  "Memorial-coder/portfolio-blog": {
+    "added": 8542,
+    "deleted": 642,
+    "oid": "e6986e3a3cd04ea301ec670238ded8c9390e48b5"
+  },
+  "Memorial-coder/taoyuan-duli": {
+    "added": 252901,
+    "deleted": 33846,
+    "oid": "e1883018d54d897fa1f2876075233b3d5e113f0c"
+  }
+}
