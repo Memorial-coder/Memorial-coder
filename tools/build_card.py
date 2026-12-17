@@ -53,17 +53,55 @@ THEMES = {
     },
 }
 
-# --- Matrix whale -----------------------------------------------------------
-# profile.json sets "art": "whale-matrix" to replace the portrait with the
-# DeepSeek whale rendered as flickering random characters. All frames are
-# precomputed here (SMIL cannot randomise), then cycled with discrete
-# visibility switches on one master clock.
-MATRIX_COLS = 72
+# --- Matrix logos -----------------------------------------------------------
+# profile.json sets "art": "logo-matrix" with a "logos" list. Each logo is
+# drawn as flickering random characters in its brand colour for a while, then
+# the next one takes over. All frames are precomputed here (SMIL cannot
+# randomise) and cycled with discrete visibility switches on one master clock.
+MATRIX_COLS = 56
+MATRIX_ROWS = 30
 MATRIX_POOL = "@#$%&*+=<>/\\|01?^~:-."
-MATRIX_FLICKER = 0.09        # s per random frame
-MATRIX_FRAMES = 20
-MATRIX_PERIOD = MATRIX_FLICKER * MATRIX_FRAMES   # continuous flicker loop
-WHALE_BLUE = {"dark": "#6E97FF", "light": "#4D6BFE"}
+MATRIX_FLICKER = 0.11        # s per random frame
+MATRIX_FRAMES_PER = 16       # frames per logo before the next takes over
+LOGO_BRAND = {
+    "whale": "#4D6BFE",        # DeepSeek mark
+    "openai": "#412991",
+    "claude": "#D97757",
+    "googlegemini": "#8E75B2",
+}
+
+
+def mix_hex(a: str, b: str, t: float) -> str:
+    ca = [int(a[i:i + 2], 16) for i in (1, 3, 5)]
+    cb = [int(b[i:i + 2], 16) for i in (1, 3, 5)]
+    return "#" + "".join(f"{round(x + (y - x) * t):02x}" for x, y in zip(ca, cb))
+
+
+def logo_cells(png: str, cols: int, rows: int) -> list[list[bool]]:
+    """Boolean grid of a glyph bitmap, aspect-preserved and centred."""
+    with Image.open(ROOT / "assets" / png) as img:
+        gray = img.convert("L")
+    mask = gray.point(lambda p: 255 if p < 200 else 0)
+    bbox = mask.getbbox()
+    if not bbox:
+        raise SystemExit(f"{png}: glyph not found (blank render?)")
+    mask = mask.crop(bbox)
+    aspect = mask.height / mask.width
+    gw = cols
+    gh = round(gw * aspect * 0.52)
+    if gh > rows:
+        gh = rows
+        gw = max(1, min(cols, round(gh / (aspect * 0.52))))
+    small = mask.resize((gw, gh), Image.Resampling.LANCZOS)
+    sp = small.load()
+    canvas = [[False] * cols for _ in range(rows)]
+    x_off = (cols - gw) // 2
+    y_off = (rows - gh) // 2
+    for j in range(gh):
+        for i in range(gw):
+            if sp[i, j] >= 110:
+                canvas[y_off + j][x_off + i] = True
+    return canvas
 
 
 def whale_grid(cols: int) -> list[list[bool]]:
@@ -106,28 +144,35 @@ def visibility_anim(windows: list[tuple[float, float]], period: float) -> tuple[
 
 
 def matrix_text(lines: list[str], fill: str, font: float, y0: float, line_h: float,
-                windows: list[tuple[float, float]]) -> str:
+                windows: list[tuple[float, float]], period: float) -> str:
     tspans = "\n".join(
         f'<tspan x="{MARGIN}" y="{y0 + i * line_h:.2f}">{esc(line)}</tspan>'
         for i, line in enumerate(lines)
     )
-    initial, anim = visibility_anim(windows, MATRIX_PERIOD)
+    initial, anim = visibility_anim(windows, period)
     return (f'<text fill="{fill}" font-size="{font:.2f}px" class="ascii" '
             f'visibility="{initial}">{anim}\n{tspans}\n</text>')
 
 
-def build_matrix_art(theme_name: str, grid: list[list[bool]], font: float,
-                     y0: float, line_h: float) -> str:
-    cols, rows = len(grid[0]), len(grid)
+def build_logo_matrix_art(theme_name: str, logos: list[str], font: float,
+                          y0: float, line_h: float) -> str:
     parts = []
-    for index in range(MATRIX_FRAMES):
-        frame_rng = random.Random(20261217 * 31 + index)
-        start = index * MATRIX_FLICKER
-        end = MATRIX_PERIOD if index == MATRIX_FRAMES - 1 else start + MATRIX_FLICKER
-        lines = ["".join(frame_rng.choice(MATRIX_POOL) if cell else " " for cell in row)
-                 for row in grid]
-        parts.append(matrix_text(lines, WHALE_BLUE[theme_name], font, y0, line_h,
-                                 [(start, end)]))
+    per_logo = MATRIX_FLICKER * MATRIX_FRAMES_PER
+    period = per_logo * len(logos)
+    for k, name in enumerate(logos):
+        png = "whale-render.png" if name == "whale" else f"icon-{name}-render.png"
+        grid = logo_cells(png, MATRIX_COLS, MATRIX_ROWS)
+        brand = LOGO_BRAND.get(name, "#c9d1d9")
+        fill = (mix_hex(brand, "#ffffff", 0.42) if theme_name == "dark"
+                else mix_hex(brand, "#000000", 0.15))
+        for index in range(MATRIX_FRAMES_PER):
+            frame_rng = random.Random(f"{name}:{index}")
+            start = k * per_logo + index * MATRIX_FLICKER
+            end = (period if k == len(logos) - 1 and index == MATRIX_FRAMES_PER - 1
+                   else start + MATRIX_FLICKER)
+            lines = ["".join(frame_rng.choice(MATRIX_POOL) if cell else " " for cell in row)
+                     for row in grid]
+            parts.append(matrix_text(lines, fill, font, y0, line_h, [(start, end)], period))
     return "\n".join(parts)
 
 
@@ -342,10 +387,10 @@ def build_panel(profile: dict, x: float, y0: float) -> tuple[list[str], int]:
 
 def build(theme_name: str, profile: dict) -> str:
     theme = THEMES[theme_name]
-    matrix_mode = profile.get("art") == "whale-matrix"
+    matrix_mode = profile.get("art") == "logo-matrix"
+    logos = profile.get("logos", ["whale"])
     if matrix_mode:
-        grid = whale_grid(MATRIX_COLS)
-        art_rows, art_cols = len(grid), MATRIX_COLS
+        art_rows, art_cols = MATRIX_ROWS, MATRIX_COLS
     else:
         art = load_art(theme["art_src"])
         art_rows, art_cols = len(art), max(len(line) for line in art)
@@ -365,7 +410,7 @@ def build(theme_name: str, profile: dict) -> str:
     height = round(2 * axis)
 
     if matrix_mode:
-        art_svg = build_matrix_art(theme_name, grid, art_font, art_y0, art_line)
+        art_svg = build_logo_matrix_art(theme_name, logos, art_font, art_y0, art_line)
     else:
         art_svg = build_art(theme, art, art_font, art_y0, art_line)
 

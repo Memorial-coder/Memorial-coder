@@ -1,7 +1,8 @@
 {
   "github_username": "Memorial-coder",
   "title": "memorial@coder",
-  "art": "whale-matrix",
+  "art": "logo-matrix",
+  "logos": ["whale", "openai", "claude", "googlegemini"],
   "info": [
     ["OS", "Windows, Android, Linux"],
     ["Host", "remote.ymzcc.com"],
